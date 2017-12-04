@@ -61,12 +61,11 @@ TODO: please remove obsolete stuff. It should be enough to say for the last vers
  * Compilation on Linux
  * Windows Build Instructions
  * Compilation on Mac OS X
- * Building and Developing Plugins
 
 ### coding
  * Coding standard (off-wiki)
- * File and directory structure (off-wiki)
- * Merge proposal review guideline
+ * Building and Developing Plugins
+ * Pull requests guideline
  * Release Schedule
 
 ### developers mailing list
