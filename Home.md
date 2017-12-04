@@ -9,7 +9,6 @@ The stellarium wiki is in migration from our old [mediawiki server](http://stell
 
 TODO: create one page for each section, obsolete sections from old wiki where suppressed
 
- * What is Stellarium?
  * Installation
  * Quickstart guide
  * User Guide
