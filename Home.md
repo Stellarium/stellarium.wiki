@@ -42,10 +42,10 @@ TODO: please remove obsolete stuff. It should be enough to say for the last vers
 
 ## Advanced topics
 
-### Stellarium in Planetariums
+### stellarium in Planetariums
  * Dome projection with a spheric mirror
 
-### Telescope control
+### telescope control
  * Control your telescope
  * Telescope control compatibility
 
@@ -65,6 +65,7 @@ TODO: please remove obsolete stuff. It should be enough to say for the last vers
  * Coding standard (off-wiki)
  * Building and Developing Plugins
  * Pull requests guideline
+ * [[Branching strategy|Branching-Strategy]]
  * Release Schedule
 
 ### developers mailing list
