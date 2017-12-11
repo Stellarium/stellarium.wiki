@@ -64,7 +64,7 @@ TODO: please remove obsolete stuff. It should be enough to say for the last vers
 ### coding
  * [Coding standard (off-wiki)](http://stellarium.org/doc/0.16/codingStyle.html)
  * Building and Developing Plugins
- * Pull requests guideline
+ * [[Pull requests guideline|Git-Contributor-Workflow]]
  * [[Branching strategy|Branching-Strategy]]
  * Release Schedule
 
