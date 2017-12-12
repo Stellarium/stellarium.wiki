@@ -41,3 +41,10 @@ If all went well, push your changes to your remote fork.
 git push origin myBranchName
 ```
 Now that your changes are on GitHub, create a pull request with a good title and description.
+
+#### After your Pull Request is accepted and merged
+If your Pull Request was accepted and is merged into the main repository, you can now delete your topic branch (`myBranchName`).
+```
+git branch -d myBranchName
+git push origin :myBranchName
+```
