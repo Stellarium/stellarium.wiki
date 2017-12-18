@@ -7,7 +7,7 @@ The stellarium wiki is in migration from our old [mediawiki server](http://stell
 
 ## Getting started
 
-TODO: create one page for each section, obsolete sections from old wiki where suppressed
+TODO: this is already part of the User Guide, need to add proper links once we have an HTML version
 
  * Installation
  * Quickstart guide
@@ -27,6 +27,24 @@ TODO: please remove obsolete stuff. It should be enough to say for the last vers
  * Scripts
  * Solar System Objects
  * Sky cultures: See how people across the world look at the heavens above.
+
+## Developers
+
+### compiling
+ * Getting Stellarium's source code
+ * Compilation on Linux
+ * Windows Build Instructions
+ * Compilation on Mac OS X
+
+### coding
+ * [Coding standard (off-wiki)](http://stellarium.org/doc/0.16/codingStyle.html)
+ * Building and Developing Plugins
+ * [[Pull requests guideline|Git-Contributor-Workflow]]
+ * [[Branching strategy|Branching-Strategy]]
+ * Release Schedule
+
+### developers mailing list
+Follow what's going on by reading our [developers mailing list](https://groups.google.com/group/stellarium)
 
 ## Help us
 
@@ -52,21 +70,3 @@ TODO: please remove obsolete stuff. It should be enough to say for the last vers
 ### research and education
  * Research
  * Education Resources
-
-## Developers
-
-### compiling
- * Getting Stellarium's source code
- * Compilation on Linux
- * Windows Build Instructions
- * Compilation on Mac OS X
-
-### coding
- * [Coding standard (off-wiki)](http://stellarium.org/doc/0.16/codingStyle.html)
- * Building and Developing Plugins
- * [[Pull requests guideline|Git-Contributor-Workflow]]
- * [[Branching strategy|Branching-Strategy]]
- * Release Schedule
-
-### developers mailing list
-Follow what's going on by reading our public development mailing list. You can send e-mail to this list, but it will be moderated before it appears.
