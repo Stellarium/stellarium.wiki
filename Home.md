@@ -33,7 +33,7 @@ TODO: please remove obsolete stuff. It should be enough to say for the last vers
 ### compiling
  * Getting Stellarium's source code
  * Compilation on Linux
- * Windows Build Instructions
+ * Compilation on Windows
  * Compilation on Mac OS X
 
 ### coding
