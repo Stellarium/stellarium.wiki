@@ -14,20 +14,6 @@ TODO: this is already part of the User Guide, need to add proper links once we h
  * User Guide
  * FAQ
 
-## Extensions & Extras files
-
-TODO: please remove obsolete stuff. It should be enough to say for the last version only how to install the files, and list the available files with URL where to download them
-
- * Plugins
- * Stars
- * Variable Stars
- * Landscapes
- * Textures
- * Nebula images
- * Scripts
- * Solar System Objects
- * Sky cultures: See how people across the world look at the heavens above.
-
 ## Developers
 
 ### compiling
@@ -70,3 +56,17 @@ Follow what's going on by reading our [developers mailing list](https://groups.g
 ### research and education
  * Research
  * Education Resources
+
+### Extensions & Extras files
+
+TODO: please remove obsolete stuff. It should be enough to say for the last version only how to install the files, and list the available files with URL where to download them
+
+ * Plugins
+ * Stars
+ * Variable Stars
+ * Landscapes
+ * Textures
+ * Nebula images
+ * Scripts
+ * Solar System Objects
+ * Sky cultures: See how people across the world look at the heavens above.
