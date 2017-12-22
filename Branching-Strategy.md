@@ -7,3 +7,31 @@
 # Try to keep a linear git history on master
  * merge commits to master should be avoided. Rebase your feature branches before pushing them to master
  * if you need to merge some fixes from a maintenance branch to master, it is better to cherry pick the patches instead of merging
+
+# Various tips and tricks
+
+## Oops - forgot branching
+Sometimes it can happen that you start to add some changes in your master without making a branch first. "Just try out something". Then you are interrupted and should continue elsewhere. You can stash your work and unstash it into a new branch.
+```
+git stash
+git stash branch my_little_changes_which_need_more_thoughts
+```
+This also switches to the new branch. To continue in the master branch (just to compile it cleanly), `git checkout master` again. You will also see the new branch listed via `git branch`.
+
+## I am coming from the older BZR repository. What are critical differences?
+
+In BZR we usually had one complete Checkout per branch. Before committing into a commonly developed branch, we did
+```
+bzr update                        [ update from Launchpad, auto-merge with currently edited files ]
+<maybe resolve merge conflicts>
+bzr commit -m "fixed bug LP:4563" [ send changes to Launchpad ]
+```
+With git, we commit our changes into the local repository, and only then pull in updates from the remote repository. 
+In order to achieve a clean history, we must rebase our local changes.
+``` 
+git stage
+git commit 
+git pull --rebase
+<resolve any merge conflicts>
+git push
+```
