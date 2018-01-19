@@ -34,20 +34,25 @@ Follow what's going on by reading our [developers mailing list](https://groups.g
 
 ## Help us
 
+### Translation
+We are using Transifex: https://www.transifex.com/stellarium/stellarium/dashboard/
+
+There you can 
+ * Translate Stellarium in your language
+ * Translate the homepage in your language
+
 ### Summer of Code
 
- * Summer of Code in Space 2017
+ * ESA Summer of Code in Space 2018?
 
 ### Specific things you can do
 
- * Translate Stellarium in your language
- * Translate the homepage in your language
  * Tips for editing the wiki
 
 ## Advanced topics
 
-### stellarium in Planetariums
- * Dome projection with a spheric mirror
+### Stellarium in Planetariums
+ * Dome projection with a spherical mirror
 
 ### telescope control
  * Control your telescope
