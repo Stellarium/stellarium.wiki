@@ -52,7 +52,7 @@ There you can
 ## Advanced topics
 
 ### Stellarium in Planetariums
- * Dome projection with a spherical mirror
+ * Dome projection with a spherical mirror: http://paulbourke.net/dome/stellarium/
 
 ### telescope control
  * Control your telescope
