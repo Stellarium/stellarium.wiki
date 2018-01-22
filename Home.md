@@ -23,7 +23,7 @@ TODO: this is already part of the User Guide, need to add proper links once we h
  * Compilation on Mac OS X
 
 ### coding
- * [Coding standard (off-wiki)](http://stellarium.org/doc/0.16/codingStyle.html)
+ * [Coding standard (off-wiki)](http://stellarium.org/doc/0.17/codingStyle.html)
  * Building and Developing Plugins
  * [[Pull requests guideline|Git-Contributor-Workflow]]
  * [[Branching strategy|Branching-Strategy]]
