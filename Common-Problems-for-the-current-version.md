@@ -6,4 +6,8 @@ If you are new to Stellarium: we were hosted at Launchpad until December of 2017
 
 ## Recent issues
 ### Lunar eclipse 2018-01-31 crashes
+Reported in #63, #66, #92, #93. Solved after #63.
+
 In fact, any lunar eclipse crashes version 0.17.0 because in the move to Github a texture was lost. Please find latest beta version at http://stellarium.org
+
+Yes it is true, this is a bug. Please do not report again. 
