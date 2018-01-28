@@ -10,4 +10,4 @@ Reported in #63, #66, #92, #93. Solved after #63.
 
 In fact, any lunar eclipse crashes version 0.17.0 because in the move to Github a texture was lost. Please find latest beta version at http://stellarium.org
 
-Yes it is true, this is a bug. Please do not report again. 
+Yes it is true, this WAS a bug. Please do not report again. 
