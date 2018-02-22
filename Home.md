@@ -69,7 +69,7 @@ TODO: please remove obsolete stuff. It should be enough to say for the last vers
  * Plugins
  * Stars
  * Variable Stars
- * Landscapes
+ * [[Landscapes]]
  * Textures
  * Nebula images
  * Scripts
