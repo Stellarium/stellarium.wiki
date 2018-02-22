@@ -12,7 +12,7 @@ TODO: this is already part of the User Guide, need to add proper links once we h
  * Installation
  * Quickstart guide
  * User Guide
- * FAQ
+ * [[FAQ]]
 
 ## Developers
 
