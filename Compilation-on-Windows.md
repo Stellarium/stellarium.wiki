@@ -99,7 +99,7 @@ This will place all the compiled files in <tt>C:\stellarium</tt>. From where the
 
 ## Doing a test run
 If the build was successful, you can run the program without installing it, just to test everything is OK.  
-Make sure your folder like <code>C:\Qt\Qt5.9.0\5.9\msvc2015_64\bin</code> is in PATH, so that the Qt DLLs will be found.
+Make sure your folder like <code>C:\Qt\Qt5.9.0\5.9\msvc2015_64\bin</code> is in PATH, so that the Qt DLLs will be found. Then add a Link from the code directory to <code>&lt;build-dir&gt;\src\stellarium.exe</code> which executes inside the source directory.
 
 
 ## Installing to your system
