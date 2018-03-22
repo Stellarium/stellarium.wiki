@@ -36,6 +36,15 @@ Debian/Ubuntu users can install all these dependencies in one go by running this
       libqt5positioning5 libqt5positioning5-plugins
 </nowiki></pre>
 
+On CentOS 7.4 (First tries 2018-March! Unfinished yet. No libgps? -- sorry):
+<pre><nowiki>
+sudo yum install cmake gcc \
+     graphviz doxygen gettext git \
+     qt5-qttools-devel.x86_64 qt5-qtscript-devel.x86_64 
+     qt5-qtdeclarative-devel.x86_64 qt5-qtmultimedia-devel.x86_64 qt5-qtserialport-devel.x86_64 
+     qt5-qtlocation-devel.x86_64 
+</nowiki></pre>
+
 ## Latest Qt Libraries for Linux distros which don't have them in the repos
 
 Stellarium tracks the recent Qt releases fairly closely and as such many Linux distribution repositories do not contain an up-to-date enough version for building Stellarium.  In the case of Ubuntu, the ''backports'' repository is often good enough, but there may be a need to install it "outside" your package manager.   Here's how.
