@@ -36,14 +36,15 @@ Debian/Ubuntu users can install all these dependencies in one go by running this
       libqt5positioning5 libqt5positioning5-plugins
 </nowiki></pre>
 
-On CentOS 7.4 (First tries 2018-March! Unfinished yet. No libgps? -- sorry):
+On CentOS 7.4 (First attempt 2018/March! Unfinished yet. No libgps? -- sorry):
 <pre><nowiki>
 sudo yum install cmake gcc \
      graphviz doxygen gettext git \
      qt5-qttools-devel.x86_64 qt5-qtscript-devel.x86_64 
-     qt5-qtdeclarative-devel.x86_64 qt5-qtmultimedia-devel.x86_64 qt5-qtserialport-devel.x86_64 
-     qt5-qtlocation-devel.x86_64 
+     qt5-qtdeclarative-devel.x86_64 qt5-qtmultimedia-devel.x86_64 \
+     qt5-qtserialport-devel.x86_64 qt5-qtlocation-devel.x86_64 
 </nowiki></pre>
+LibINDI complains about some missing C99 flag. You may need to disable Telescope plugin in the CMakeFile.txt, or solve this and report your solution please. Also note that qDebug() reporting fails giving information about OpenGL on this system. 
 
 ## Latest Qt Libraries for Linux distros which don't have them in the repos
 
