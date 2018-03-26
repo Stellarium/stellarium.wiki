@@ -29,7 +29,7 @@ Every few days we have a question along the lines of saying "I tried to install 
 
 What does such a message say to us?
 
-"I have some kind of computer, bought likely 1995-2015, consisting of some box with keyboard and screen, and some operating system that allows me to go online and download software. Some version of Stellarium does not work here."
+"I have some kind of computer, bought likely 1995-2017, consisting of some box with keyboard and screen, and some operating system that allows me to go online and download software. Some version of Stellarium does not work here."
 
 What do you think we can do with such a report? Yes, NOTHING! We have to ask for more information. This takes lots of our (spare) time and energy we could otherwise use for improving the software.
 
@@ -43,6 +43,17 @@ When reporting a crash, please list:
 * If crash was not immediately at startup, actions that lead to it. (Keypress sequence, some scenario to reliably recreate the crash.)
 
 Please don't expect further help if sending very incomplete reports. Thanks for your understanding.
+
+===Logfile has no details===
+Some Linux systems have a system-wide Qt configuration which inhibits most of our logfile debug messages. If you want to report an error and the logfile does not contain a box with the sentence "This is Stellarium &lt;version number&gt;", please do the following:
+
+Add a file '''~/.config/QtProject/qtlogging.ini''' with the contents:
+
+ [Rules]
+ *.debug=true
+ qt.*.debug=false
+
+With these settings, the logfile will have the required details to identify many problems. 
 
 ==Installing Stellarium==
 
@@ -64,7 +75,7 @@ System requirements for version 0.13.3:
 * 1.5 GiB on disk
 
 ===How do I install Stellarium?===
-For Windows users, run the downloaded file &quot;setup.exe&quot; and follow the instructions.
+For Windows users, run the downloaded file &quot;stellarium-0.18.0-win64.exe&quot; (or similar) and follow the instructions.
 For Linux users, the easiest is to find a pre-compiled package for your distribution.
 But it is also possible to compile the program yourself: detailed compilation instructions for Linux, Posix, Cygwin and MacOSX are available in the &quot;INSTALL&quot; file. Mac OSX users should download the dmg file, double click on it to open, the application is contained inside, drag the application to your Applications folder.
 
@@ -92,10 +103,7 @@ But it is also possible to compile the program yourself: detailed compilation in
 You are running Stellarium on one of those fancy widescreen laptops, and there is no option specifying your screen resolution in the menu. In that case, just open the config.ini file with a text editor, and find the screen_w and screen_h values. Set the numbers to the desired dimensions, save the file and restart Stellarium: enjoy the view!
 
 ===Is there a user's guide to Stellarium?===
-Yes. Find out everything you want to know about Stellarium, and the astronomic principles you see demonstrated in the program. Essential reading. [[:Category:User's_Guide|See here for more information]]
-
-===How do I use the Satellites/Ocular/Telescope control plugin?===
-See the the [[Plugins]] page for more information.
+Yes. Find out everything you want to know about Stellarium, and the astronomic principles you see demonstrated in the program. Essential reading. It comes packed with the Windows installation file or as separate download from https://stellarium.org.
 
 ==Customization==
 
@@ -103,7 +111,7 @@ See the the [[Plugins]] page for more information.
 Want to use other drawings than the ones included in Stellarium, like your own drawings, or antique drawings from the Uranographia?
 
 You will need to change the constellation textures, and possibly adjust their coordinates in the constellationsart.fab file.
-If they're not burdened by restrictive copyrights, you can share the set you made with the rest of the community.
+If they're not burdened by restrictive copyrights, you can share the set you made with the rest of the community. See the User Guide for details.
 
 ===Is it possible to show more stars?===
 Stellarium uses the Hipparcos catalog, which contains over 120000 stars. It is currently not possible to use other star catalogs.  Additional stars allowed in Stellarium may be found at the sourceforge download site:
@@ -118,7 +126,7 @@ An explanation about how to enable the Solar System Editor plug-in and add a com
 1. Get the latest Stellarium, 0.11.0 (version 0.10.6 will also do, but its bookmarks are out of date because the Minor Planet Center changed their website)
 
 2. Enable the Solar System editor plug-in if it hasn't been enabled:
-2.1. Open the "Configruation window" and go to "Plugins";
+2.1. Open the "Configuration window" and go to "Plugins";
 2.2. Select "Solar System Editor" in the left column (the plug-in's description should appear);
 2.3. If the "load at startup" box is not checked, check it and restart Stellarium.
 
@@ -143,7 +151,40 @@ Format your file in TLE format, similar to http://celestrak.com/NORAD/elements/v
 
 Use a browser to navigate to this file with a URL with the scheme "file:///...". Copy that URL and paste it into the Configuration dialog at "Configuration->Plugins->Satellites->Configure->Sources". Click on "Settings->Update now". "Save settings as default".
 
-==Common problems in series==
+
+==Common problems==
+
+===Stellarium running very slowly===
+On Windows this indicates your system is running in "Mesa Mode" and happens when hardware rendering is disabled because of missing drivers, or if you don't have hardware-accelerated graphics at all. If you have a 3D video card or at least modern processor with built-in capabilities, make sure that your OpenGL drivers are installed and up to date.
+
+You can download up-to-date drivers for:
+* nVidia cards from site: http://www.nvidia.com/Download/index.aspx?lang=en
+* ATI/AMD cards from site: http://support.amd.com/us/Pages/AMDSupportHub.aspx
+* Intel cards from site: http://downloadcenter.intel.com/default.aspx?iid=gg_support-EN_01+home_downloadctr
+
+===Mouse cursor invisible===
+This is a known long-time defect for the default OpenGL mode on Windows when you have Mouse Trails enabled or another reason to use a "software cursor", like f.lux screen color temperature modifier.
+
+Workaround (1) Use ANGLE mode when you need mouse trails or f.lux.
+
+Workaround (2) Make sure to switch off mouse trails to avoid this problem.
+
+===High DPI screens===
+
+If you are lucky enough to have a High DPI screen (4k or similar), you may find the GUI fonts are too small. We received an anonymous hint with a solution (untested by us) that may work at least on Windows:
+
+ >here is the solution to the problem....
+ >
+ >http://www.danantonielli.com/adobe-app-scaling-on-high-dpi-displays-fix/
+ >
+ >I tried this on my Hi DPI machine and it works great with Stellarium 14!
+
+===Color settings dialog hidden===
+On Windows and with some older models of NVidia GeForce (reported for 580M, 770), the color settings dialog in the gridline panel and ArchaeoLines plugin hides when Stellarium is running in Fullscreen and OpenGL mode. The color dialog works in ANGLE mode. On a GeForce GTX 960M we see no problem.
+
+We interpret this as NVidia driver issue. If you are affected, run Stellarium in ANGLE mode.
+
+
 ===Common problems with version 0.12===
 To remove 90% of the common problems like strange graphics effects after an update to 0.12, or stars rendered as triangles, upside-down sky, strange text characters, off-center or distorted appearance of the sky sphere and other effects:
 # Make sure you have the LATEST DRIVERS for your graphics card installed.
@@ -197,7 +238,7 @@ It appears that on some hardware even the MESA version which should emulate a pr
 ====OS X====
 We have reports that upgrading to El Capitan solved graphic issues.
 
-===Common problems with version 0.16===
+===Common problems with version 0.16/0.17===
 ====General graphics issues====
 Hardware requirements have not changed since V0.13 (see [[FAQ#Common_problems_with_version_0.13|Common problems with 0.13]]). Stellarium should work on most computers from 2010 and later, and on older computers equipped with dedicated graphics cards from around 2008 or later, when drivers are up-to-date.
 
@@ -205,19 +246,15 @@ For old computers, we keep a branch of the last series based on Qt4 still alive.
 
 If you are new to Stellarium and are in doubt that something may not work as expected, please see [[FAQ#Common_problems_with_version_0.13|Common problems with 0.13]]) and [[FAQ#Common_problems_with_version_0.14/0.15|Common problems with 0.14/0.15]]).
 
-====Color settings dialog hidden====
-On Windows and with some older models of NVidia GeForce (reported for 580M, 770), the color settings dialog in the gridline panel and ArchaeoLines plugin hides when Stellarium is running in Fullscreen and OpenGL mode. The color dialog works in ANGLE mode. On a GeForce GTX 960M we see no problem.
-
-We interpret this as NVidia driver issue. If you are affected, run Stellarium in ANGLE mode.
-
 ====Mac OS X problems====
 We received reports about slowdown of Mac systems compared to 0.15.0. We do however not have enough qualified reports to identify the problem or identify a group of affected systems (e.g. GPU hardware families).
 
-One more detailed report has indicated that only trackpad interaction is slow while mouse works as fast as it has worked previously.
+One more detailed report has indicated that only trackpad interaction is slow while mouse works as fast as it has worked previously. This helped to narrow the problem. It seems the problem has been largely improved in version 0.18.0.
 
-Unfortunately we do not have any developer with a Mac system. Any help, working patches, hardware donations, etc. welcome.
 
-==Problems==
+==Old Problems (0.11 and earlier)==
+
+These questions were moved from the older wiki, and many are kept here for historical reasons only. Most issues should be superseded.
 
 ===I can't install Stellarium.===
 Read the installation instructions contained in the &quot;INSTALL&quot; file, which comes with Stellarium.
@@ -245,9 +282,6 @@ If stellarium does not start, and you see this message on the console:
 
 Try setting the LC_ALL environment variable to "C" and re-run.
 
-===I experience very slow rendering, very low framerates on my computer.===
-This happens when hardware rendering is disabled. If you have a 3D video card, make sure that your OpenGL drivers are installed and up to date.
-
 ===Stellarium crashes after it has been running for a while.===
 Stellarium is pretty processor intensive. This means things can get quite warm inside your computer. If you experience freezes or computer crashes, you might have a heat problem. If this is the case, other processor intensive tasks such as mp3 encoding should lead to the same problem.  In the newest versions, a frame rate limiter is present.  That should solve your problem.
 
@@ -269,7 +303,7 @@ Problems range from missing parts in the Stellarium interface, text display prob
 Many GUI enhancement, theme engine and skinning programs for Windows can cause problems with  OpenGL applications including Stellarium.  Please try disabling these if you have them running: WindowBlinds, WindowFX, ObjectDock, IconPackager and Entbloess (and similar programs).
 
 ===I can't record scripts (on Windows)===
-:'''''Note:''' Since version 0.10.1, Stellarium has a new scripting engine. The text bellow applies to versions prior to that.''
+:'''''Note:''' Since version 0.10.1, Stellarium has a new scripting engine. The text below applies to versions prior to that.''
 Stellarium attempts to save a Stellarium script file (.sts) in your user directory.  On international versions of Windows, this doesn't work perfectly yet, as the program is looking for the English "Documents and Settings" folder.  Workaround: open the stderr.txt file in the Stellarium directory to see where Stellarium is trying to write, create that folder, and you should be able to record scripts now.
 
 ===When in full screen mode, I still see some of my desktop (on Windows)===
@@ -296,30 +330,6 @@ Try starting Stellarium from a console with the following command:
 On Mac OS X:
 Try the same solution as with Linux, though it may turn out to be necessary to specify the full path to Stellarium's executable file (the application bundle, "stellarium.app").
 
-===Stellarium running very slowly===
-This happens when hardware rendering is disabled. If you have a 3D video card, make sure that your OpenGL drivers are installed and up to date.
-
-You can download up-to-date drivers for:
-* nVidia cards from site: http://www.nvidia.com/Download/index.aspx?lang=en
-* ATI/AMD cards from site: http://support.amd.com/us/Pages/AMDSupportHub.aspx
-* Intel cards from site: http://downloadcenter.intel.com/default.aspx?iid=gg_support-EN_01+home_downloadctr
-
-===Mouse cursor invisible===
-This is a known long-time defect for the default OpenGL mode on Windows when you have Mouse Trails enabled or another reason to use a "software cursor", like f.lux screen color temperature modifier.
-
-Workaround (1) Use ANGLE mode when you need mouse trails or f.lux.
-
-Workaround (2) Make sure to switch off mouse trails to avoid this problem.
-
-===High DPI screens===
-
-If you are lucky enough to have a High DPI screen (4k or similar), you may find the GUI fonts are too small. We received an anonymous hint with a solution (untested by us) that may work at least on Windows:
-
- >here is the solution to the problem....
- >
- >http://www.danantonielli.com/adobe-app-scaling-on-high-dpi-displays-fix/
- >
- >I tried this on my Hi DPI machine and it works great with Stellarium 14!
 
 ==Other platforms==
 ===Stellarium for Blackberry Playbook===
