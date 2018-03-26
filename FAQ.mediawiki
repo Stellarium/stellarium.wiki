@@ -63,7 +63,7 @@ A graphics card capable of rendering OpenGL 3.1. Stellarium is also fairly proce
 System requirements for version 0.13.3:
 
 '''Minimal'''
-* Linux/Unix; Windows 7 and above; OS X 10.7.4 and above
+* Linux/Unix; Windows 7 and above (still on XP? Try the "classic" version!); OS X 10.7.4 and above
 * 3D graphics card which supports OpenGL 3.1
 * 512 MiB RAM
 * 250 MiB on disk
@@ -91,16 +91,16 @@ But it is also possible to compile the program yourself: detailed compilation in
 ==Using Stellarium==
 
 ===How do I start using Stellarium?===
-*Set your location first! The default location is Paris, France. You can click on your location on the map in the configuration window, or enter coordinates manually. Don't forget to save the changes. Do that by clicking &quot;set as default&quot;. From now on, the sky will look exactly as it looks where you live when you run Stellarium. If you take Stellarium along on a trip with a laptop, you will need to adjust your location of course.
+*Set your location first! The default location is Paris, France, but on startup an IP-based lookup tries to guess your approximate location. You can click on your location on the map in the location window, or enter coordinates manually. Don't forget to save the changes. Do that by clicking &quot;set as default&quot;, and switch off the automatic lookup. From now on, the sky will look exactly as it looks where you live when you run Stellarium. If you take Stellarium along on a trip with a laptop, you will need to adjust your location of course (or activate the IP-based lookup).
 *Use the mouse or arrow keys to look around.
 *Use the page up and page down keys to zoom in and out.
 *Use the left mouse button to select an object, the right button to deselect the object and middle mouse button or spacebar to center on the selected object.
 *Zooming on nebulas or planets is very interesting...
 *J slows down or reverses speed, L increases time speed, and K makes time return to normal speed.
-*Press the H key for help.
+*Press the F1 key for help.
 
-===How do I change the screen resolution to one that isn't specified in the menu?===
-You are running Stellarium on one of those fancy widescreen laptops, and there is no option specifying your screen resolution in the menu. In that case, just open the config.ini file with a text editor, and find the screen_w and screen_h values. Set the numbers to the desired dimensions, save the file and restart Stellarium: enjoy the view!
+===How do I change the default window size?===
+There is no GUI option specifying your default window size in the menu, in case you don't run fullscreen mode. Resize the window by dragging a lower corner (you must grab accurately!) and press "Save Settings" in the configuration window. Alternatively, you can open the config.ini file with a text editor, and find the screen_w and screen_h values. Set the numbers to the desired dimensions, save the file and restart Stellarium: enjoy the view!
 
 ===Is there a user's guide to Stellarium?===
 Yes. Find out everything you want to know about Stellarium, and the astronomic principles you see demonstrated in the program. Essential reading. It comes packed with the Windows installation file or as separate download from https://stellarium.org.
@@ -317,15 +317,16 @@ Vista doesn't allow most user programs to write to the Desktop directory.  You c
 In version 0.10.1, the screenshot save directory can be set via the GUI, in the ''Tools'' tab of the ''Configuration'' window.
 
 ===Object information in the upper left corner is unreadable===
-In Stellarium 0.10.5, on some systems the information field that appears in the upper left corner when an object is selected is unreadable - the characters are garbled or missing.
+In Stellarium 0.10-0.12, and still in rare occasions later, on some systems the information field that appears in the upper left corner when an object is selected is unreadable - the characters are garbled or missing. 
 
 On Windows:
 Try starting Stellarium from the "Stellarium (no OpenGL2)" shortcut in Stellarium's Start menu folder. If it works, you can copy it to the desktop and replace the original shortcut.
 
 On Linux:
-Try starting Stellarium from a console with the following command:
+Try starting Stellarium from a console with one of the following commands:
 
   stellarium --safe-mode
+  stellarium --fix-text        (V0.15 and later only)
 
 On Mac OS X:
 Try the same solution as with Linux, though it may turn out to be necessary to specify the full path to Stellarium's executable file (the application bundle, "stellarium.app").
