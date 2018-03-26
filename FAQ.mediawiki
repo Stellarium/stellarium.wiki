@@ -348,7 +348,7 @@ The README file in the program folder contains all known credits, references and
 ==="There is no year 0", or "BC dates are a year out"===
 Stellarium 0.9.1 and later uses [http://en.wikipedia.org/wiki/Astronomical_year_numbering astronomical year numbering]. 
 
-The conventional BC/AD (or BCE/CE) scheme has no year 0 because at the time of it's creation, Europeans were widely ignorant of the concept of the number zero, thus the year before 1 AD is 1 BC.  This makes arithmetic awkward, and for this reason astronomers often use a different scheme, referring to AD dates as a positive integer, and re-designating 1 BC/BCE as the year 0.  Thus:
+The conventional BC/AD (or BCE/CE) scheme has no year 0 because at the time of its creation, historians and chronologists were widely ignorant of the concept of the number zero, thus the year before 1 AD is 1 BC.  This makes arithmetic awkward, and for this reason astronomers often use a different scheme, referring to AD dates as a positive integer, and re-designating 1 BC/BCE as the year 0.  Thus:
 
 {| class="wikitable"  cellspacing="8" style="text-align:center"
 |-
