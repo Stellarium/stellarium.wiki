@@ -19,7 +19,7 @@ The Stellarium project was started by Fabien Chéreau during the summer of 2001 
 Yes! Stellarium is open source software. Anyone has the right to download and use the software for free, to distribute it without modifying to other people, or modify the source code, all of this under the terms of the [http://www.gnu.org/copyleft/gpl.html GNU General Public License (GPL)].
 
 ===Where can I download Stellarium?===
-Via the [[Download|download page]]. Stellarium is hosted on Sourceforge servers. After clicking on the right link of the download page, you will be taken to a list of Sourceforge servers, each with their location. Click on the file icon of the one geographically closest to you, it ensures a speedy download.
+Via the top icons on the [http://www.stellarium.org homepage] or here on the [https://github.com/Stellarium/stellarium/releases/ releases page]. Stellarium is now hosted on Github servers. 
 
 ===Where can I provide feedback?===
 Your ideas and comments are invaluable to Stellarium. Have a look at [http://www.stellarium.org the homepage] to see where you can get personal support, ask for new features, report bugs and even submit your own patches.
@@ -185,7 +185,7 @@ https://github.com/Stellarium/stellarium/issues/127
 You can reduce text label size requirements a bit by reducing [gui]/base_font_size in config.ini. But a 600 pixel screen is really very narrow, we need some space for the many options. More people complained about the tiny GUI on their 4k screens...
 
 Some other software titles reject to start with less than 768 lines of screen space.
-There may be a screen driver setting that allowed setting 768 lines which are then squeezed back to the 600 physical display lines. Of course this distorts the view vertically. To compensate, you can use a startup.ssc script in your scripts folder:
+There may be a screen driver setting that allows setting 768 lines which are then squeezed back to the 600 physical display lines. This enables you to use those programs, but of course this distorts the view vertically. To compensate the distortion in Stellarium, you can use a startup.ssc script in your scripts folder:
 
  // Startup.ssc for netbook screen setup.
  // Author: Georg Zotti
@@ -194,7 +194,7 @@ There may be a screen driver setting that allowed setting 768 lines which are th
  // The distortion caused by this setting will be compensated by this script.
  core.setViewportStretch(600/768);
 
-Note that this only distorts the projected sky, not any GUI panels. These will still require their pixel sizes, which is often a bit more than 600 lines.
+Note that this only (un-)distorts the projected sky, not any GUI panels. These will still require their pixel sizes, which is often a bit more than 600 lines, but the program thinks it is running in 768 lines and the panels should now fit. Legibility of some labels may suffer a bit, though.
 
 ===Color settings dialog hidden===
 On Windows and with some older models of NVidia GeForce (reported for 580M, 770), the color settings dialog in the gridline panel and ArchaeoLines plugin hides when Stellarium is running in Fullscreen and OpenGL mode. The color dialog works in ANGLE mode. On a GeForce GTX 960M we see no problem.
