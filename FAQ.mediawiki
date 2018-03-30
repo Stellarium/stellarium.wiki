@@ -179,6 +179,23 @@ If you are lucky enough to have a High DPI screen (4k or similar), you may find 
  >
  >I tried this on my Hi DPI machine and it works great with Stellarium 14!
 
+===Netbook with only 1024x600 screen===
+https://github.com/Stellarium/stellarium/issues/127
+
+You can reduce text label size requirements a bit by reducing [gui]/base_font_size in config.ini. But a 600 pixel screen is really very narrow, we need some space for the many options. More people complained about the tiny GUI on their 4k screens...
+
+Some other software titles reject to start with less than 768 lines of screen space.
+There may be a screen driver setting that allowed setting 768 lines which are then squeezed back to the 600 physical display lines. Of course this distorts the view vertically. To compensate, you can use a startup.ssc script in your scripts folder:
+
+ // Startup.ssc for netbook screen setup.
+ // Author: Georg Zotti
+ // This is usable on a netbook with physical 1024x600 screen with a display driver set to
+ // 1024x768 resolution. GUI panels may be better accessible with such setting.
+ // The distortion caused by this setting will be compensated by this script.
+ core.setViewportStretch(600/768);
+
+Note that this only distorts the projected sky, not any GUI panels. These will still require their pixel sizes, which is often a bit more than 600 lines.
+
 ===Color settings dialog hidden===
 On Windows and with some older models of NVidia GeForce (reported for 580M, 770), the color settings dialog in the gridline panel and ArchaeoLines plugin hides when Stellarium is running in Fullscreen and OpenGL mode. The color dialog works in ANGLE mode. On a GeForce GTX 960M we see no problem.
 
