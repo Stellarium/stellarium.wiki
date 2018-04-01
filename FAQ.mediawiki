@@ -154,6 +154,14 @@ Use a browser to navigate to this file with a URL with the scheme "file:///...".
 
 ==Common problems==
 
+===Unsigned installer: Dangerous to Download? Malware?===
+
+Some operating systems, web browsers or malware protection systems claim that downloading or installing Stellarium may be dangerous because the publisher is unknown, or the installer has not been signed with some security certificate.
+
+Apart from addictively stealing your time observing Stellarium's sky rendition, Stellarium is not dangerous and should not harm anything or anybody (but please read the GPL disclaimer about no guarantee or non-fitness for particular purpose etc.). The browser or install warning panel should offer some way to accept this warning and continue the download or installation if you are comfortable.
+
+However, make sure to download Stellarium from stellarium.org, github.com, launchpad.net or sourceforge.net, and not some repackaged installation from freeware sites which may pack extra software or adware into their own installers or wrap our ready-made package into "safe downloader apps" (which usually add adware) or may change browser settings (change default browser, modify default search engine, ...) or other things you don't want and we cannot control.
+
 ===Stellarium running very slowly===
 On Windows this indicates your system is running in "Mesa Mode" and happens when hardware rendering is disabled because of missing drivers, or if you don't have hardware-accelerated graphics at all. If you have a 3D video card or at least modern processor with built-in capabilities, make sure that your OpenGL drivers are installed and up to date.
 
