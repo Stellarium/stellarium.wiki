@@ -57,6 +57,7 @@ There you can
 ### telescope control
  * Control your telescope
  * Telescope control compatibility
+ * A nice external tutorial to set up ASCOM telescopes: http://www.lightvortexastronomy.com/tutorial-setting-up-an-equatorial-mount-on-ascom-with-eqmod-stellarium-and-cartes-du-ciel.html
 
 ### research and education
  * Research
