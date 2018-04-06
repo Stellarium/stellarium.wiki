@@ -82,11 +82,11 @@ But it is also possible to compile the program yourself: detailed compilation in
 ===How do I uninstall Stellarium?===
 * For Windows users, uninstall Stellarium using the &quot;Add or Remove Programs&quot; applet in the Windows control panel.
 * For Linux users, use your package manager if you installed a pre-compiled version.
-* If you compiled yourself you can uninstall by typing "make uninstall" in the compilation directory.
+* If you compiled yourself you can uninstall by typing ''make uninstall'' in the compilation directory.
 * If you compiled yourself, ran make install as root afterwards, and removed the compilation directory
 ** First redownload (if necessary) and extract '''the source of the version that is installed'''
-*** To see what version you've installed run: <code>stellarium --version</code>
-** Then run: <code>./configure && sudo make uninstall</code>
+** To see what version you've installed run: ''stellarium --version''
+** Then run:  ''mkdir build; cd build; cmake ..; sudo make uninstall'' 
 
 ==Using Stellarium==
 
