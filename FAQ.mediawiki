@@ -19,7 +19,7 @@ The Stellarium project was started by Fabien Chéreau during the summer of 2001 
 Yes! Stellarium is open source software. Anyone has the right to download and use the software for free, to distribute it without modifying to other people, or modify the source code, all of this under the terms of the [http://www.gnu.org/copyleft/gpl.html GNU General Public License (GPL)].
 
 ===Where can I download Stellarium?===
-Via the top icons on the [http://www.stellarium.org homepage] or here on the [https://github.com/Stellarium/stellarium/releases/ releases page]. Stellarium is now hosted on Github servers. 
+Via the top icons on the [http://www.stellarium.org homepage] or here on the [https://github.com/Stellarium/stellarium/releases/ releases page]. Stellarium is now hosted on Github servers. Do not download from freeloader sites who may add "safe downloader" apps with adware. And do not fall into the trap of some dealers on ebay who sell rebranded software. Such individuals betray developers and deceive their customers. 
 
 ===Where can I provide feedback?===
 Your ideas and comments are invaluable to Stellarium. Have a look at [http://www.stellarium.org the homepage] to see where you can get personal support, ask for new features, report bugs and even submit your own patches.
