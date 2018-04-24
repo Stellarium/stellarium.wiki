@@ -4,7 +4,7 @@
 * Feature branches: short-lived branches used e.g. for Pull Requests
 ```
 git checkout -b my-new-feature-branch
-git add <files>
+git stage <files>
 git commit
 git push --set-upstream origin my-new-feature-branch
 ```
