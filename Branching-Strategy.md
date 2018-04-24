@@ -2,6 +2,13 @@
 
 * Master branch: branch used for producing releases. Commits in this branch should not break compilation or introduce bugs.
 * Feature branches: short-lived branches used e.g. for Pull Requests
+```
+git checkout -b my-new-feature-branch
+git add <files>
+git commit
+git push --set-upstream origin my-new-feature-branch
+```
+
 * Maintenance branches, named after the stable release series e.g. "0.15". They are used to maintain older series of Stellarium, mostly to fix bugs
 
 # Try to keep a linear git history on master
