@@ -6,19 +6,19 @@ This is the instruction for building Windows 32/64-bit version of Stellarium usi
 For building Stellarium from source code you need some required tools and libraries.
 
 ### Microsoft Visual Studio 2013
-You need to download and install [https://www.microsoft.com/en-US/download/details.aspx?id=44914 VS Express 2013 for Desktop] (or "better" - e.g. Professional) from Microsoft website.
+You need to download and install [VS Express 2013 for Desktop](https://www.microsoft.com/en-US/download/details.aspx?id=44914) (or "better" - e.g. Professional) from Microsoft website.
 
 ### Git
 
 To get the source code of Stellarium you need to install some git environment. Git for Windows seems ok, or the Git Bash and Git GUI, whatever seems suitable for you.
 
 ### Qt5
-Stellarium needs Qt5 for building. You can get latest version of Qt from website of [http://www.qt.io/ Qt Project]. We recommend to use Qt 5.5.1 or later, now in the archives section, which you can get [http://download.qt.io/official_releases/qt/5.5/5.5.1/qt-opensource-windows-x86-msvc2013-5.5.1.exe here] - Qt 5.5.1 (VS 2013) for 32-bit Windows or [http://download.qt.io/official_releases/qt/5.5/5.5.1/qt-opensource-windows-x86-msvc2013_64-5.5.1.exe here] - Qt 5.5.1 (VS 2013) for 64-bit Windows.
+Stellarium needs Qt5 for building. You can get latest version of Qt from website of [Qt Project](http://www.qt.io/). We recommend to use Qt 5.6.3 or later, now in the archives section, which you can get [here](http://download.qt.io/official_releases/qt/5.6/5.6.3/qt-opensource-windows-x86-msvc2013-5.6.3.exe) - Qt 5.6.3 (VS 2013) for 32-bit Windows or [here](http://download.qt.io/official_releases/qt/5.6/5.6.3/qt-opensource-windows-x86-msvc2013_64-5.6.3.exe) - Qt 5.6.3 (VS 2013) for 64-bit Windows.
 
 ''Note:'' for following steps we will use path <tt>C:\Qt5</tt> as directory with installed Qt5 framework.
 
 ### CMake
-Stellarium uses [http://cmake.org/ CMake] for configuration of the project and we recommended use [http://cmake.org/cmake/resources/software.html CMake 3.4.1 or better].
+Stellarium uses [CMake](http://cmake.org/) for configuration of the project and we recommended use [CMake 3.4.1 or better](http://cmake.org/cmake/resources/software.html).
 
 ## Configuring the build environment
 
@@ -33,7 +33,7 @@ Add <tt>C:\Qt5</tt> to PATH variable - you should add string <tt>C:\Qt5\5.5\msvc
 
 You can download the source code for the release versions from the sourceforge or github download area.  Save the file to the <tt>C:/Devel</tt> directory as example. The file name should be <tt>stellarium-0.15.2.tar.gz</tt> or similar. 
  
-You will need a decompression program installed in Windows, for example [http://www.7-zip.org/ 7-Zip].
+You will need a decompression program installed in Windows, for example [7-Zip](http://www.7-zip.org/).
 
 The root of the source tree will be <tt>C:/Devel/stellarium</tt> for simplicity.
 
