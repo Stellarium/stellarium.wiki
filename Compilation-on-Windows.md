@@ -15,7 +15,7 @@ To get the source code of Stellarium you need to install some git environment. G
 ### Qt5
 Stellarium needs Qt5 for building. You can get latest version of Qt from website of [Qt Project](http://www.qt.io/). We recommend to use Qt 5.6.3 or later, now in the archives section, which you can get [here](http://download.qt.io/official_releases/qt/5.6/5.6.3/qt-opensource-windows-x86-msvc2013-5.6.3.exe) - Qt 5.6.3 (VS 2013) for 32-bit Windows or [here](http://download.qt.io/official_releases/qt/5.6/5.6.3/qt-opensource-windows-x86-msvc2013_64-5.6.3.exe) - Qt 5.6.3 (VS 2013) for 64-bit Windows.
 
-''Note:'' for following steps we will use path <tt>C:\Qt5</tt> as directory with installed Qt5 framework.
+**Note:** for following steps we will use path <tt>C:\Qt5</tt> as directory with installed Qt5 framework.
 
 ### CMake
 Stellarium uses [CMake](http://cmake.org/) for configuration of the project and we recommended use [CMake 3.4.1 or better](http://cmake.org/cmake/resources/software.html).
@@ -26,7 +26,7 @@ After installing all required libraries and tools you should configure the build
 
 Add <tt>C:\Qt5</tt> to PATH variable - you should add string <tt>C:\Qt5\5.5\msvc2013\;C:\Qt5\5.5\msvc2013\bin;C:\Qt5\5.5\msvc2013\lib;C:\Qt5\5.5\msvc2013\include</tt> for 32-bit or <tt>C:\Qt5\5.5\msvc2013_64\;C:\Qt5\5.5\msvc2013_64\bin;C:\Qt5\5.5\msvc2013_64\lib;C:\Qt5\5.5\msvc2013_64\include</tt> for 64-bit to PATH variable. 
 
-''Note:'' After changes to the <tt>PATH</tt> variable you should reboot the computer to apply those changes.
+**Note:** After changes to the <tt>PATH</tt> variable you should reboot the computer to apply those changes.
 
 ## Getting source code
 ### Release versions
@@ -45,16 +45,11 @@ The root of the source tree typically will be <tt>C:\Devel\stellarium</tt>.
 
 You will first need to get the source code. 
 
-<pre>
-C:\Devel\stellarium> git clone https://github.com/Stellarium/stellarium
-</pre>
+`C:\Devel\stellarium> git clone https://github.com/Stellarium/stellarium`
 
 When the source code has been loaded into your <code>C:\Devel\stellarium\stellarium</code> folder you can add any updates again from the Git Bash command line.
 
-<pre>
-C:\Devel\stellarium\stellarium> git pull
-</pre>
-
+`C:\Devel\stellarium\stellarium> git pull`
 
 ## Building with QtCreator
 
