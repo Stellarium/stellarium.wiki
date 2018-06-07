@@ -5,8 +5,8 @@ This is the instruction for building Windows 32/64-bit version of Stellarium usi
 ## Installation of development tools & libraries
 For building Stellarium from source code you need some required tools and libraries.
 
-### Microsoft Visual Studio 2013
-You need to download and install [VS Express 2013 for Desktop](https://www.microsoft.com/en-US/download/details.aspx?id=44914) (or "better" - e.g. Professional) from Microsoft website.
+### Microsoft Visual Studio 2017
+You need to download and install [VS 2017 Community](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15) (or "better" - e.g. Professional) from Microsoft website.
 
 ### Git
 
