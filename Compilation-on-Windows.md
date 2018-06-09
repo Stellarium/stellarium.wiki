@@ -58,11 +58,13 @@ When the source code has been loaded into your <code>C:\Devel\stellarium\stellar
 
 Qt5 comes with its own very elaborate IDE which depends on Microsoft's Visual Studio compiler. You must have some version of Visual Studio (the free version is enough), and use the fitting version of Qt5. 
 
-Inside QtCreator, you open the CMakeFile.txt inside stellarium's source directory. Default settings create a debug build with all useful plugins.
+Inside QtCreator, you open the CMakeFile.txt inside stellarium's source directory. Default settings create a debug build with all useful plugins. In the Projects tab (button in vertical left bar), you should at least configure Debug and Release builds.
 
-(TODO: Some special settings!)
+For unclear reasons, QtCreator may not create the configured directories, you have to create them yourself. (Note the message in the "general output" tab in the bottom, when settings have been written to some temp folder, you should create the build directories yourself.)
 
-Do not forget to load the [[Code Style File]]
+(TODO: Some further settings!)
+
+Do not forget to load the [[Code Style File]] in Extras/Settings/C++/Coding style. 
 
 ## Building with VS2017
 
