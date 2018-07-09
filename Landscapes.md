@@ -1,1 +1,0 @@
-There is an extensive set of Landscapes available for Stellarium at http://stellarium.org/en/landscapes.html.    The set is currently being transferred from the older wiki at http://stellarium.sourceforge.net/wiki/index.php/Landscapes, some landscapes may not be available yet, so please consult both sites.  
