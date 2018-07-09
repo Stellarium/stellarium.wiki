@@ -1,3 +1,1 @@
-There is an extensive set of Landscapes available for Stellarium.    The list currently resides on an older wiki at http://stellarium.sourceforge.net/wiki/index.php/Landscapes.   As you will see there, alas, the formatting is also damaged.
-
-An important part of the move to GitHub is thus to work out the formatting for Landscapes and to effect the transfer from the old wiki to this new wiki.  It would be a daunting task, so automated solutions would be preferred.
+There is an extensive set of Landscapes available for Stellarium at http://stellarium.org/en/landscapes.html.    The set is currently being transferred from the older wiki at http://stellarium.sourceforge.net/wiki/index.php/Landscapes, some landscapes may not be available yet, so please consult both sites.  
