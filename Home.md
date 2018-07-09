@@ -43,7 +43,7 @@ There you can
 
 ### Summer of Code
 
- * ESA Summer of Code in Space 2018?
+ * ESA Summer of Code in Space 2019?
 
 ### Specific things you can do
 
@@ -60,8 +60,8 @@ There you can
  * A nice external tutorial to set up ASCOM telescopes: http://www.lightvortexastronomy.com/tutorial-setting-up-an-equatorial-mount-on-ascom-with-eqmod-stellarium-and-cartes-du-ciel.html
 
 ### research and education
- * Research
- * Education Resources
+ * [[Research]]
+ * [[Education Resources]]
 
 ### Extensions & Extras files
 
