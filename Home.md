@@ -73,6 +73,6 @@ TODO: please remove obsolete stuff. It should be enough to say for the last vers
  * [[Landscapes]]
  * Textures: Please visit old wiki at http://stellarium.sourceforge.net/wiki/index.php/Textures. But TODO: THE FILES ARE MISSING!
  * Nebula images
- * [[Scripts]]
+ * Scripts: A nice collection of user-contributed scripts from the old wiki at http://stellarium.sourceforge.net/wiki/index.php/Scripts has been transferred to the new repository at http://stellarium.org/scripts.html.
  * Solar System Objects: Please use the Solar System Editor plugin to update orbital elements or minor planets and comets. The User Guide explains the data format if you want to write your own data.
  * Sky cultures: See how people across the world look at the heavens above. Old page: http://stellarium.sourceforge.net/wiki/index.php/Sky_cultures
