@@ -1,3 +1,3 @@
-In the older wiki, we had a nice collection of user-contributed scripts. Some links pointed to external sites which may no longer be available. Where/how can we host the files?
+In the older wiki, we had a nice collection of user-contributed scripts at http://stellarium.sourceforge.net/wiki/index.php/Scripts.
 
-For the time being, please visit  http://stellarium.sourceforge.net/wiki/index.php/Scripts  for the original files.
+We are transferring the scripts to the new repository at http://stellarium.org/scripts.html.
