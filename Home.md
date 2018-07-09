@@ -70,7 +70,10 @@ TODO: please remove obsolete stuff. It should be enough to say for the last vers
  * Plugins
  * Stars
  * Variable Stars
- * [[Landscapes]]
+ * Landscapes: There is an extensive set of Landscapes available for Stellarium 
+   at http://stellarium.org/en/landscapes.html.  The set is currently being transferred from the older wiki 
+   at http://stellarium.sourceforge.net/wiki/index.php/Landscapes. 
+   Some landscapes may not be available yet, so please consult both sites.  
  * Textures: Please visit old wiki at http://stellarium.sourceforge.net/wiki/index.php/Textures. But TODO: THE FILES ARE MISSING!
  * Nebula images
  * Scripts: A nice collection of user-contributed scripts from the old wiki at http://stellarium.sourceforge.net/wiki/index.php/Scripts has been transferred to the new repository at http://stellarium.org/scripts.html.
