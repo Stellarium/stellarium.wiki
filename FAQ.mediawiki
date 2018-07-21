@@ -166,6 +166,29 @@ Apart from addictively stealing your time observing Stellarium's sky rendition, 
 
 However, make sure to download Stellarium from stellarium.org, github.com, launchpad.net or sourceforge.net, and not some repackaged installation from freeware sites which may pack extra software or adware into their own installers or wrap our ready-made package into "safe downloader apps" (which usually add adware) or may change browser settings (change default browser, modify default search engine, ...) or other things you don't want and we cannot control.
 
+===OpenSSL problems in the Logfile, missing HiPS Surveys (Windows)===
+
+0.18: If you want to configure HiPS surveys and the solar system objects list is empty, the logfile may show errors around  
+
+  qt.network.ssl: QSslSocket: cannot resolve TLSv1_1_client_method
+  qt.network.ssl: QSslSocket: cannot resolve TLSv1_2_client_method
+  qt.network.ssl: QSslSocket: cannot resolve TLSv1_1_server_method
+  qt.network.ssl: QSslSocket: cannot resolve TLSv1_2_server_method
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CONF_CTX_new
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CONF_CTX_free
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CONF_CTX_set_ssl_ctx
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CONF_CTX_set_flags
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CONF_CTX_finish
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CONF_cmd
+  qt.network.ssl: QSslSocket: cannot resolve SSL_select_next_proto
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CTX_set_next_proto_select_cb
+  qt.network.ssl: QSslSocket: cannot resolve SSL_get0_next_proto_negotiated
+  qt.network.ssl: QSslSocket: cannot resolve SSL_set_alpn_protos
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CTX_set_alpn_select_cb
+  qt.network.ssl: QSslSocket: cannot resolve SSL_get0_alpn_selected
+
+You need to install OpenSSL libraries e.g. from https://slproweb.com/products/Win32OpenSSL.html or elsewhere. (This site is not related to Stellarium.) Install at least the 32bit Lite package.
+
 ===Stellarium running very slowly===
 On Windows this indicates your system is running in "Mesa Mode" and happens when hardware rendering is disabled because of missing drivers, or if you don't have hardware-accelerated graphics at all. If you have a 3D video card or at least modern processor with built-in capabilities, make sure that your OpenGL drivers are installed and up to date.
 
