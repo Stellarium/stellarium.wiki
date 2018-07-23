@@ -63,11 +63,6 @@ Now build using make (and make use of a few more cores your computer may have):
  make -j6
 </pre>
 
-If your pi is locking up because the compile is using up too much cpu, run the make command with nice before it so you can get control of your pi again. EG
-<pre>
- nice make -j6
-</pre>
-
 To run Stellarium from the source tree, change back to the root of the source tree, and call the binary like this:
 <pre>
  cd ../../stellarium
