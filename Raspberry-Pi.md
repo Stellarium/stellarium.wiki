@@ -10,8 +10,6 @@ For current Raspbian ("Stretch" as of early 2018), you must
 Alternatively, you can run Ubuntu Mate. After a trial install I updated to 16.04.3 which has Mesa 17.0.7, followed [[https://ubuntu-mate.community/t/tutorial-activate-opengl-driver-for-ubuntu-mate-16-04/7094]] to activate VC4, and tried Stellarium 0.16.1 from our ppa. You don't have to compile anything yourself!
 I found this preferable with Stretch 2018-0627 because Mesa would not configure for me.
 
-Otherwise, you may lose control of the pi due to the number of cores they suggest on that page.
-
 ## First Impressions, Limitations
 The new driver seems to work pretty well in many cases, but some hardware limitations persist.
 
@@ -71,3 +69,4 @@ If you are doing the compile on your Pi, follow the Linux instructions but use t
 <pre>
 nice make -j4
 </pre>
+Otherwise, you may lose control of the pi due to the number of cores they suggest on that page.
