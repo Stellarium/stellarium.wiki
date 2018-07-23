@@ -65,6 +65,11 @@ Until Raspbian gets its libdrm updated, we need to build it ourselves.
     sudo make install
 
 ## Notes for building stellarium
+
+You may want to install a swap file, oterwise you may run out of virtual memory when compiling
+[https://www.cyberciti.biz/faq/linux-add-a-swap-file-howto/](https://www.cyberciti.biz/faq/linux-add-a-swap-file-howto/)
+
+
 If you are doing the compile on your Pi, follow the Linux instructions but use the command
 <pre>
 nice make -j4
