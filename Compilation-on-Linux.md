@@ -16,6 +16,11 @@ Open a terminal and cd to the directory where you wish to build Stellarium.
 Let us assume <code>~/DEV/Stellarium</code> here.  
 
 #### Extract the tarball or ZIP containing the source code:
+You can find the source code from
+<pre>
+https://github.com/Stellarium/stellarium/releases
+</pre>
+
  Do this command in a terminal (if you prefer, you might use arK or some other graphical archive tool): 
 <pre>
   $ tar zxf stellarium-0.17.0.tar.gz
@@ -23,7 +28,7 @@ Let us assume <code>~/DEV/Stellarium</code> here.
 You should now have a directory <code>stellarium-0.17.0</code> with the source code in it.
 
 #### Clone project from github:
-
+If you want to build the developmental version, which may have bugs, you can download sources from github
 Execute this command:
  <pre>
 git clone https://github.com/Stellarium/stellarium.git
@@ -56,6 +61,11 @@ By default this will configure Stellarium to be installed in the <code>/usr/loca
 Now build using make (and make use of a few more cores your computer may have):
 <pre>
  make -j6
+</pre>
+
+If your pi is locking up because the compile is using up too much cpu, run the make command with nice before it so you can get control of your pi again. EG
+<pre>
+ nice make -j6
 </pre>
 
 To run Stellarium from the source tree, change back to the root of the source tree, and call the binary like this:
