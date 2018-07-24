@@ -105,6 +105,8 @@ There is no GUI option specifying your default window size in the menu, in case 
 ===Is there a User's Guide to Stellarium?===
 Yes. Find out everything you want to know about Stellarium, and the astronomic principles you see demonstrated in the program. Essential reading. It comes packed with the Windows installation file or as separate download from https://stellarium.org.
 
+On Windows, you can access it from your Start Menu, program group Stellarium. 
+
 ===I don't read documentation. Where is that config.ini file you are always pointing to?===
 The Guide, chapter 5, tells you.
 
