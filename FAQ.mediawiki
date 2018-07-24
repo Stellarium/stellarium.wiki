@@ -102,8 +102,13 @@ But it is also possible to compile the program yourself: detailed compilation in
 ===How do I change the default window size?===
 There is no GUI option specifying your default window size in the menu, in case you don't run fullscreen mode. Resize the window by dragging a lower corner (you must grab accurately!) and press "Save Settings" in the configuration window. Alternatively, you can open the config.ini file with a text editor, and find the screen_w and screen_h values. Set the numbers to the desired dimensions, save the file and restart Stellarium: enjoy the view!
 
-===Is there a user's guide to Stellarium?===
+===Is there a User's Guide to Stellarium?===
 Yes. Find out everything you want to know about Stellarium, and the astronomic principles you see demonstrated in the program. Essential reading. It comes packed with the Windows installation file or as separate download from https://stellarium.org.
+
+===I don't read documentation. Where is that config.ini file you are always pointing to?===
+The Guide, chapter 5, tells you.
+
+BTW, you should read the documentation.
 
 ==Customization==
 
