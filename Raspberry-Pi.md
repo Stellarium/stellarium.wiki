@@ -51,7 +51,8 @@ Until Raspbian gets its libdrm updated, we need to build it ourselves.
         libxdamage-dev libxext-dev libxfixes-dev \
         x11proto-dri2-dev x11proto-dri3-dev \
         x11proto-present-dev x11proto-gl-dev \
-        libexpat1-dev libudev-dev gettext
+        libexpat1-dev libudev-dev gettext \
+        libxrandr-dev
     
     git clone git://anongit.freedesktop.org/mesa/mesa
     cd mesa
