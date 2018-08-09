@@ -244,10 +244,12 @@ There may be a screen driver setting that allows setting 768 lines which are the
 
 Note that this only (un-)distorts the projected sky, not any GUI panels. These will still require their pixel sizes, which is often a bit more than 600 lines, but the program thinks it is running in 768 lines and the panels should now fit. Legibility of some labels may suffer a bit, though.
 
-===Color settings dialog hidden===
-On Windows and with some older models of NVidia GeForce (reported for 580M, 770), the color settings dialog in the gridline panel and ArchaeoLines plugin hides behind the full-screen window when Stellarium is running in Fullscreen and OpenGL mode. The color dialog works in ANGLE mode. On a GeForce GTX 960M we see no problem.
+===Some system dialogs (Colors, Screenshot Dir) hidden===
+On Windows and with some older models of NVidia GeForce (reported for 580M, 770), the color settings dialog in the gridline panel and ArchaeoLines plugin, and the file dialog for changing screenshot directory may hide behind the full-screen window when Stellarium is running in Fullscreen and OpenGL mode. The color dialog works in ANGLE mode. On a GeForce GTX 960M we see no problem.
 
-We interpret this as NVidia driver issue. If you are affected, run Stellarium in ANGLE mode or leave fullscreen mode before changing colors.
+A similar issue has been reported for an Intel HD4600 system with driver Build 10.18.10.3412. On another Intel HD4600 system with driver Build 20.19.15.4835, we cannot reproduce this issue.
+
+We interpret this as NVidia (or Intel, resp.) driver issue. If you are affected, run Stellarium in ANGLE mode or leave fullscreen mode before changing colors or directory. Pressing ESC should close the hidden system dialog, or press Alt-Tab to switch windows.
 
 ===Common problems with version 0.16/0.17/0.18===
 ====General graphics issues====
