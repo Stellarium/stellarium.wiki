@@ -267,6 +267,10 @@ One more detailed report has indicated that only trackpad interaction is slow wh
 
 
 ===Common problems with version 0.14/0.15===
+===="Get location from Network" fails====
+Since spring of 2018 the location service has changed in a way that unfortunately leads to a crash in the 0.15 series. Later versions are at least robust enough to record the problem in the logfile. Update to version 0.18 or later, or remember not to use this function.
+
+
 ====General graphics issues====
 Hardware requirements have not changed since V0.13 (see [[FAQ#Common_problems_with_version_0.13|Common problems with 0.13]]).
 
