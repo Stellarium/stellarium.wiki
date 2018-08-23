@@ -9,7 +9,7 @@ If you are new to Stellarium: we were hosted at Launchpad until December of 2017
 ### OpenSSL problems in the Logfile, missing HiPS Surveys, cannot download additional star catalogs (Windows)
 
 0.18 series: If you want to configure HiPS surveys and the solar system objects list is empty, the logfile may show errors around
-
+```
   qt.network.ssl: QSslSocket: cannot resolve TLSv1_1_client_method
   qt.network.ssl: QSslSocket: cannot resolve TLSv1_2_client_method
   qt.network.ssl: QSslSocket: cannot resolve TLSv1_1_server_method
@@ -26,7 +26,7 @@ If you are new to Stellarium: we were hosted at Launchpad until December of 2017
   qt.network.ssl: QSslSocket: cannot resolve SSL_set_alpn_protos
   qt.network.ssl: QSslSocket: cannot resolve SSL_CTX_set_alpn_select_cb
   qt.network.ssl: QSslSocket: cannot resolve SSL_get0_alpn_selected
-
+```
 You need to install OpenSSL libraries e.g. from https://slproweb.com/products/Win32OpenSSL.html or elsewhere. (This site is not related to Stellarium.) Install at least the 32bit Lite package of OpenSSL version 1.0.2, NOT 1.1.0. 
 
 ### Lunar eclipse 2018-01-31 crashes (V0.17.0)
