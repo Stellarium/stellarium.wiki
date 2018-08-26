@@ -29,6 +29,8 @@ If you are new to Stellarium: we were hosted at Launchpad until December of 2017
 ```
 You need to install OpenSSL libraries e.g. from https://slproweb.com/products/Win32OpenSSL.html or elsewhere. (This site is not related to Stellarium.) Install at least the 32bit Lite package of OpenSSL version 1.0.2, NOT 1.1.0. 
 
+Builds from 2018-08-26 and later have solved this by including the OpenSSL 1.0.2 library in the package.
+
 ### Lunar eclipse 2018-01-31 crashes (V0.17.0)
 Reported in #63, #66, #92, #93, #94, #95, #98. Solved after #63.
 
