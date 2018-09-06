@@ -1,4 +1,4 @@
-If you are new to Stellarium: we were hosted at Launchpad until December of 2017 (https://launchpad.net/stellarium). There you can find notes about common problems found with the latest versions of Stellarium. These include graphical problems with not-so-new computers or when you did not install current graphics card drivers.
+If you are new to Stellarium: we were hosted at Launchpad until December of 2017 (https://launchpad.net/stellarium). There you can find notes about common problems found with slightly earlier versions of Stellarium. These include graphical problems with not-so-new computers or when you did not install current graphics card drivers.
 
 * V0.16/0.17: https://answers.launchpad.net/stellarium/+faq/2910
 * V0.14/0.15: https://answers.launchpad.net/stellarium/+faq/2734
