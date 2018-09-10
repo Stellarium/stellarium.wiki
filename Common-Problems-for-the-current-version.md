@@ -29,6 +29,9 @@ Solved after #260; repeated #269, #270
   qt.network.ssl: QSslSocket: cannot resolve SSL_CTX_set_alpn_select_cb
   qt.network.ssl: QSslSocket: cannot resolve SSL_get0_alpn_selected
 ```
+
+Also, downloading more stars is not possible. After some timeout, nothing happens. 
+
 You need to install OpenSSL libraries e.g. from https://slproweb.com/products/Win32OpenSSL.html or elsewhere. (This site is not related to Stellarium.) Install at least the 32bit Lite package of OpenSSL version 1.0.2, NOT 1.1.0. 
 
 Builds from 2018-08-26 and later have solved this by including the OpenSSL 1.0.2 library in the package.
