@@ -419,7 +419,7 @@ The conventional BC/AD (or BCE/CE) scheme has no year 0 because at the time of i
 
 {| class="wikitable"  cellspacing="8" style="text-align:center"
 |-
-! Gregorian !! Common Era !! Astronomical
+! Julian !! Common Era !! Astronomical
 |-
 |2 AD || 2 CE  || 2
 |- 
