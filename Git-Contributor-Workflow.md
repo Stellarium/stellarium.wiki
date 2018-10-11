@@ -48,3 +48,15 @@ If your Pull Request was accepted and is merged into the main repository, you ca
 git branch -d myBranchName
 git push origin :myBranchName
 ```
+
+### Handling Pull Requests 
+
+(Note to ourselves)
+
+See the progit.pdf book, page 173 for setting up your GIT for proper testing before merge. Then 
+
+    git checkout pr/567
+
+No need to clone contributors' repos.
+
+ 
