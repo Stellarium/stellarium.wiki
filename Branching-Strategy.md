@@ -13,6 +13,15 @@ git push --set-upstream origin my-new-feature-branch
 
 # Try to keep a linear git history on master
  * merge commits to master should be avoided. Rebase your feature branches before pushing them to master
+ * some branches take long to develop. Rebase them occasionally to let them "grow out of the current master".
+```
+git checkout mybranch
+git --rebase master
+<fix issues>
+git push -f origin HEAD:mybranch
+```
+ This rebasing is OK on branches developed by single team members. Else beware of "changing history" too much. 
+
  * if you need to merge some fixes from a maintenance branch to master, it is better to cherry pick the patches instead of merging
 
 # Various tips and tricks
