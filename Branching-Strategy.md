@@ -16,7 +16,7 @@ git push --set-upstream origin my-new-feature-branch
  * some branches take long to develop. Rebase them occasionally to let them "grow out of the current master".
 ```
 git checkout mybranch
-git --rebase master
+git rebase master
 <fix issues>
 git push -f origin HEAD:mybranch
 ```
