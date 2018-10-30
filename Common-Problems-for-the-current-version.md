@@ -8,7 +8,7 @@ If you are new to Stellarium: we were hosted at Launchpad until December of 2017
 
 ### OpenSSL problems in the Logfile, missing HiPS Surveys, cannot download additional star catalogs (Windows)
 
-Solved after #260; repeated #269, #270
+Solved after #260; repeated #269, #270m #533
 
 0.18 series: If you want to configure HiPS surveys and the solar system objects list is empty, the logfile may show errors around
 ```
