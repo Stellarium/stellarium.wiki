@@ -40,6 +40,6 @@ Also, downloading more stars is not possible. After some timeout, nothing happen
 ### Lunar eclipse 2018-01-31 crashes (V0.17.0)
 Reported in #63, #66, #92, #93, #94, #95, #98. Solved after #63.
 
-In fact, any lunar eclipse crashes version 0.17.0 because in the move to Github a texture was lost. Please find latest beta version at http://stellarium.org
+In fact, any lunar eclipse crashes version 0.17.0 because in the move to Github a texture was lost. Please use any more recent version, or find the latest beta version at http://stellarium.org to see the most recent changes regarding Lunar eclipses.
 
 Yes it is true, this WAS a bug. Please do not report again. 
