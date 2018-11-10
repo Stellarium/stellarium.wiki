@@ -64,7 +64,7 @@ For unclear reasons, QtCreator may not create the configured directories, you ha
 
 (TODO: Some further settings!)
 
-Do not forget to load the [[Code Style File]] in Extras/Settings/C++/Coding style. 
+Do not forget to load the [Code Style File](http://stellarium.org/files/ide/stellarium-ide.xml) ([TAR.GZ](http://stellarium.org/files/ide/stellarium-ide.xml.tgz)) in Extras/Settings/C++/Coding style. 
 
 ## Building with VS2017
 
