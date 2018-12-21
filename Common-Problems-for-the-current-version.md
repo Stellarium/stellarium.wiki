@@ -43,3 +43,15 @@ Reported in #63, #66, #92, #93, #94, #95, #98. Solved after #63.
 In fact, any lunar eclipse crashes version 0.17.0 because in the move to Github a texture was lost. Please use any more recent version, or find the latest beta version at http://stellarium.org to see the most recent changes regarding Lunar eclipses.
 
 Yes it is true, this WAS a bug. Please do not report again. 
+
+### No Planets visible (Windows, ANGLE version only)
+
+https://github.com/Stellarium/stellarium/issues/273
+
+Version 0.18 has a problem with the latest version of ANGLE on Windows, so that planets are not rendered correctly. Use the following workaround:
+
+ - Install an older version, e.g. Stellarium 0.15.2, into a different folder. 
+
+ - From Stellarium 0.15.2, take libEGL.dll and libGLES2.dll and place them into the Stellarium program directory (overwrite the DLLs which had been installed). Now planets show up. :-)
+
+Version 0.18.3 and later should not have this problem.
