@@ -48,10 +48,10 @@ Yes it is true, this WAS a bug. Please do not report again.
 
 https://github.com/Stellarium/stellarium/issues/273
 
-Version 0.18 has a problem with the latest version of ANGLE on Windows, so that planets are not rendered correctly. Use the following workaround:
+Series 0.17 and 0.18 have a problem with the latest version of ANGLE on Windows, so that planets are not rendered correctly. Use the following workaround:
 
- - Install an older version, e.g. Stellarium 0.15.2, into a different folder. 
+ - Install an older version, e.g. Stellarium 0.15.2, into a different folder like C:\Program Files\Stellarium_0.15.2. 
 
- - From Stellarium 0.15.2, take libEGL.dll and libGLES2.dll and place them into the Stellarium program directory (overwrite the DLLs which had been installed). Now planets show up. :-)
+ - From the Stellarium 0.15.2 directory (C:\Program Files\Stellarium_0.15.2 in the example above), copy libEGL.dll and libGLES2.dll and place them into the Stellarium program directory (default C:\Program Files\Stellarium; overwrite the DLLs which had been installed). Now planets show up. :-) You can also uninstall the older version now.
 
 Version 0.18.3 and later should not have this problem.
