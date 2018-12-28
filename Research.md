@@ -32,3 +32,7 @@ We know about some shortcomings which we would very much like to move from here 
 - Aberration correction is not done yet. This positional shift in the order of a few arcseconds causes e.g. some minutes of time error when you investigate seasons beginnings.
 - Planet axes and rotation (apart from Earth) are modeled as constant. Most notably, the Moon shows parts of its back in antiquity.
 - Scenery3D only models a piece of landscape on a tangential plane. Earth curvature correction and adaptive meridian convergence correction would be required for models larger than a few km.
+
+Further reading: OLD WIKI PAGE at http://stellarium.sourceforge.net/wiki/index.php/Research
+
+TODO: Move content from there.
