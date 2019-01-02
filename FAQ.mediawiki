@@ -12,7 +12,7 @@ If you have any other questions about Stellarium, you can:
 ==General questions==
 
 ===What is Stellarium?===
-Stellarium is an open source desktop planetarium for Linux/Unix, Windows and MacOSX. It renders the skies in realtime using OpenGL, which means the skies will look exactly like what you see with your eyes, binoculars, or a small telescope. Stellarium is very simple to use, which is one of its biggest advantages: it can easily be used by beginners.
+Stellarium is an open source desktop planetarium for Linux/Unix, Windows and macOS. It renders the skies in realtime using OpenGL, which means the skies will look exactly like what you see with your eyes, binoculars, or a small telescope. Stellarium is very simple to use, which is one of its biggest advantages: it can easily be used by beginners.
 The Stellarium project was started by Fabien Chéreau during the summer of 2001 and uses Sourceforge intensively. Access the Sourceforge project page [http://sourceforge.net/projects/stellarium/ here].
 
 ===Is Stellarium free?===
@@ -36,7 +36,7 @@ What do you think we can do with such a report? Yes, NOTHING! We have to ask for
 Before reporting a crash, please read and understand FAQ "[[FAQ#Common_problems_with_version_0.13|Common Problems with Version 0.13]]", and update your graphics card drivers. If problems persist, continue.
 
 When reporting a crash, please list:
-* Platform and operating system: Windows (XP? Vista? 7? 8? 8.1? 10? 32bit? 64bit?), MacOSX (which?), Linux (which?)
+* Platform and operating system: Windows (XP? Vista? 7? 8? 8.1? 10? 32bit? 64bit?), macOS (which?), Linux (which?)
 * What kind of graphics card do you have? Driver version?
 * Which version of Stellarium causes problems: NAME OF THE DOWNLOADED FILE or "built from sources at revision <9645> with Qt <version>(5.3.2, 5.4, 5.5?), <tools> (specify which: MinGW, MSVC2010/2012?), CLang, cmake/gcc/...? ANGLE or OpenGL?)"
 * The LOGFILE. From your program menu, there should be a link to "Last Run Log". Copy&Paste its contents.  If logfile is empty (i.e., crash is really immediately, very early at start), please say so.
@@ -58,7 +58,7 @@ With these settings, the logfile will have the required details to identify many
 ==Installing Stellarium==
 
 ===What are Stellarium's system requirements?===
-A graphics card capable of rendering OpenGL 3.1. Stellarium is also fairly processor intensive, so you will get higher framerates with faster processors. Any reasonably recent computer should be able to run Stellarium. Furthermore your computer should be running a Linux, Windows or MacOSX operating system.
+A graphics card capable of rendering OpenGL 3.1. Stellarium is also fairly processor intensive, so you will get higher framerates with faster processors. Any reasonably recent computer should be able to run Stellarium. Furthermore your computer should be running a Linux, Windows or macOS operating system.
 
 System requirements for version 0.13.3:
 
@@ -77,7 +77,7 @@ System requirements for version 0.13.3:
 ===How do I install Stellarium?===
 For Windows users, run the downloaded file &quot;stellarium-0.18.0-win64.exe&quot; (or similar) and follow the instructions.
 For Linux users, the easiest is to find a pre-compiled package for your distribution.
-But it is also possible to compile the program yourself: detailed compilation instructions for Linux, Posix, Cygwin and MacOSX are available in the &quot;INSTALL&quot; file. Mac OSX users should download the dmg file, double click on it to open, the application is contained inside, drag the application to your Applications folder.
+But it is also possible to compile the program yourself: detailed compilation instructions for Linux, Posix, Cygwin and macOS are available in the &quot;INSTALL&quot; file. macOS users should download the dmg file, double click on it to open, the application is contained inside, drag the application to your Applications folder.
 
 ===How do I uninstall Stellarium?===
 * For Windows users, uninstall Stellarium using the &quot;Add or Remove Programs&quot; applet in the Windows control panel.
@@ -259,12 +259,10 @@ For old computers, we keep a branch of the last series based on Qt4 still alive.
 
 If you are new to Stellarium and are in doubt that something may not work as expected, please see [[FAQ#Common_problems_with_version_0.13|Common problems with 0.13]]) and [[FAQ#Common_problems_with_version_0.14/0.15|Common problems with 0.14/0.15]]).
 
-====Mac OS X problems====
+==== macOS problems====
 We received reports about slowdown of Mac systems compared to 0.15.0. We do however not have enough qualified reports to identify the problem or identify a group of affected systems (e.g. GPU hardware families).
 
 One more detailed report has indicated that only trackpad interaction is slow while mouse works as fast as it has worked previously. This helped to narrow the problem. It seems the problem has been largely improved in version 0.18.0.
-
-
 
 ===Common problems with version 0.14/0.15===
 ===="Get location from Network" fails====
@@ -342,9 +340,9 @@ Stellarium reports basic actions on standard output and standard error.  This ou
 ====Stellarium does not start on Mac OS X 10.4====
 Mac OS X 10.4 is no longer supported.
 
-The Stellarium 0.10.6 package available from the website is built for Mac OS X 10.5 and later. The last official Stellarium version that has a package for OS X 10.4 is Stellarium 0.10.5.
+The Stellarium 0.10.6 package available from the website is built for Mac OS X 10.5 and later. The last official Stellarium version that has a package for Mac OS X 10.4 is Stellarium 0.10.5.
 
-You can compile Stellarium for Mac OS X 10.4.x from source code yourself. Instructions are available in the [[Compilation_on_Macosx|Stellarium Wiki]]
+You can compile Stellarium for Mac OS X 10.4.x from source code yourself.
 
 ====Message on console, "locale::facet::_S_create_c_locale name not valid"====
 If stellarium does not start, and you see this message on the console:
@@ -394,14 +392,12 @@ Try starting Stellarium from a console with one of the following commands:
   stellarium --safe-mode
   stellarium --fix-text        (V0.15 and later only)
 
-On Mac OS X:
+On macOS:
 Try the same solution as with Linux, though it may turn out to be necessary to specify the full path to Stellarium's executable file (the application bundle, "stellarium.app").
-
 
 ==Other platforms==
 ===Stellarium for Blackberry Playbook===
 Stellarium developers are not affiliated with Stellarium (Astronomy StarMap) for Blackberry Playbook OS. Please ask your question for developers from Ontario Inc. - http://appworld.blackberry.com/webstore/vendor/36306/?lang=en
-
 
 ==Misc==
 
