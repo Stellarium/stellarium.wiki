@@ -6,8 +6,6 @@ The set of instructions was written for the 0.18.x and later releases and using 
 
 __Development versions of Stellarium are work in progress, and as such may produce an unstable program, may not work at all, or may not even compile.__
 
-If you're new to the command line, you might also find [[Compilation on Linux Newbie]] interesting.
-
 ## Prepare macOS to build Stellarium
 
 ### First step: Install Apple Developer Tools
