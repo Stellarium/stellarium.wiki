@@ -20,7 +20,7 @@ TODO: this is already part of the User Guide, need to add proper links once we h
  * [[Getting Stellarium's source code]]
  * [[Compilation on Linux|Compilation-on-Linux]]
  * [[Compilation on Windows|Compilation-on-Windows]]
- * [[Compilation on Mac OS X|Compilation-on-Mac-OS-X]]
+ * [[Compilation on macOS|Compilation-on-macOS]]
 
 ### coding
  * [Coding standard (off-wiki)](http://stellarium.org/doc/0.17/codingStyle.html)
