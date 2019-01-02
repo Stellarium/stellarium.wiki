@@ -44,7 +44,7 @@ In fact, any lunar eclipse crashes version 0.17.0 because in the move to Github 
 
 Yes it is true, this WAS a bug. Please do not report again. 
 
-### No Planets visible (Windows, ANGLE version only)
+### No Planets visible (V0.17, 0.18.[0-2], Windows, ANGLE version only)
 
 https://github.com/Stellarium/stellarium/issues/273
 
@@ -54,4 +54,14 @@ Series 0.17 and 0.18 have a problem with the latest version of ANGLE on Windows,
 
  - From the Stellarium 0.15.2 directory (C:\Program Files\Stellarium_0.15.2 in the example above), copy libEGL.dll and libGLES2.dll and place them into the Stellarium program directory (default C:\Program Files\Stellarium; overwrite the DLLs which had been installed). Now planets show up. :-) You can also uninstall the older version now.
 
-Version 0.18.3 and later should not have this problem.
+Version 0.18.3 and later do not have this problem.
+
+### Oculars plugin: Sensor size or ocular magnification scaling seems way off (V0.18.3)
+
+We have changed the GUI to become more interactive. Unfortunately this introduced the default activation of "Lens#0". 
+
+The easiest solution for now: ADD A 1-SCALING BARLOW LENS in the Oculars GUI:
+ - Open the Lenses tab
+ - Add a new lens: Name e.g. "None", scale factor 1.000
+ - Use the [+]/[-] buttons at the bottom of the GUI panel to put this lens on top of the list. (This makes the 1-lens the default.)
+
