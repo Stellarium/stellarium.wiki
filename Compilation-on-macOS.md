@@ -87,8 +87,8 @@ You should now have a directory `stellarium-0.18.0` with the source code in it. 
 We setup the build directory
 ```bash
 $ cd stellarium
-$ mkdir -p builds/macosx
-$ cd builds/macosx
+$ mkdir -p builds/macos
+$ cd builds/macos
 ```
 We run cmake ([[Configure|see other configuration build options here]]) ...
 ```bash
