@@ -1,6 +1,6 @@
 This document describes how to build Stellarium from sources on macOS. This process ought to improve over time.
 
-The set of instructions was written for the 0.18.x and later releases and using an Intel machine with macOS High Sierra (10.13.6 at the moment).
+The set of instructions was written for the 0.18.x and later releases and using an Intel machine with macOS High Sierra (10.13.x) or MacOS Mojave (10.14.4 at the moment).
 
 ## Warning
 
@@ -24,7 +24,7 @@ __Development versions of Stellarium are work in progress, and as such may produ
 
 #### Option 2: Using the distribution from the Qt Company
 
-1. Install the [latest stable version of Qt](https://www.qt.io/download-qt-installer) (5.12.0 at the moment), or use the [offline installer](http://download.qt.io/official_releases/qt/5.12/5.12.0/qt-opensource-mac-x64-5.12.0.dmg).
+1. Install the [latest stable version of Qt](https://www.qt.io/download-qt-installer) (5.12.2 at the moment), or use the [offline installer](http://download.qt.io/official_releases/qt/5.12/5.12.2/qt-opensource-mac-x64-5.12.2.dmg).
 1. Add Qt5 to your PATH environment variable, adding to your `.bash_profile` file the following line:
 
    `export PATH=~/Qt/5.12/clang_64/bin:$PATH`
@@ -78,9 +78,9 @@ Download the source code from [https://github.com/Stellarium/stellarium/releases
 
 Then launch this command in a terminal (don't forget to adapt the version number!):
 ```bash
-$ tar zxf stellarium-0.18.0.tar.gz
+$ tar zxf stellarium-0.19.0.tar.gz
 ```
-You should now have a directory `stellarium-0.18.0` with the source code in it. Change its name to `stellarium`.
+You should now have a directory `stellarium-0.19.0` with the source code in it. Change its name to `stellarium`.
 
 ### Time to compile Stellarium
 
