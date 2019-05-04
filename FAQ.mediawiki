@@ -13,7 +13,7 @@ If you have any other questions about Stellarium, you can:
 
 ===What is Stellarium?===
 Stellarium is an open source desktop planetarium for Linux/Unix, Windows and macOS. It renders the skies in realtime using OpenGL, which means the skies will look exactly like what you see with your eyes, binoculars, or a small telescope. Stellarium is very simple to use, which is one of its biggest advantages: it can easily be used by beginners.
-The Stellarium project was started by Fabien Chéreau during the summer of 2001 and uses Sourceforge intensively. Access the Sourceforge project page [http://sourceforge.net/projects/stellarium/ here].
+The Stellarium project was started by Fabien Chéreau during the summer of 2001 and used Sourceforge intensively. After long years at Launchpad Stellarium currently is hosted on Github. Access the Sourceforge project page [http://sourceforge.net/projects/stellarium/ here].
 
 ===Is Stellarium free?===
 Yes! Stellarium is open source software. Anyone has the right to download and use the software for free, to distribute it without modifying to other people, or modify the source code, all of this under the terms of the [http://www.gnu.org/copyleft/gpl.html GNU General Public License (GPL)].
@@ -164,6 +164,10 @@ Use a browser to navigate to this file with a URL with the scheme "file:///...".
 
 
 ==Common problems==
+
+===Seasons' Beginnings are wrong by a few minutes===
+
+Stellarium currently does not account for aberration of light. This causes a slight error in positions which is usually negligible, except when it comes to the exact times of seasons' beginnings. For the time being, please use some other tool to find out the exact minutes.
 
 ===Unsigned installer: Dangerous to Download? Malware?===
 
