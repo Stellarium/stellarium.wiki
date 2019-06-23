@@ -77,7 +77,16 @@ System requirements for version 0.13.3:
 ===How do I install Stellarium?===
 For Windows users, run the downloaded file &quot;stellarium-0.18.0-win64.exe&quot; (or similar) and follow the instructions.
 For Linux users, the easiest is to find a pre-compiled package for your distribution.
-But it is also possible to compile the program yourself: detailed compilation instructions for Linux, Posix, Cygwin and macOS are available in the &quot;INSTALL&quot; file. macOS users should download the dmg file, double click on it to open, the application is contained inside, drag the application to your Applications folder.
+
+For Ubuntu we provide a package repository with the latest stable releases. Open a terminal and type:
+
+ sudo add-apt-repository ppa:stellarium/stellarium-releases
+ sudo apt-get update
+ sudo apt-get install stellarium
+
+MacOSX users should download the dmg file, double click on it to open, the application is contained inside, drag the application to your Applications folder.
+
+But it is also possible to compile the program yourself. See instructions in this wiki. 
 
 ===How do I uninstall Stellarium?===
 * For Windows users, uninstall Stellarium using the &quot;Add or Remove Programs&quot; applet in the Windows control panel.
