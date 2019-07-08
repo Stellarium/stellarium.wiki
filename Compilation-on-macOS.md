@@ -114,15 +114,8 @@ $ rm -r Stellarium.app/
 Then build the macOS application:
 ```bash
 $ make install
-$ make mac_app
 ```
-You'll find now an application with the correct icon in the build directory. If the previous command throws errors, delete Stellarium.app and do it again prefixing the command with `sudo`.
-
-The `mac_app` target includes a python script that makes use of `otool` and `install_name_tool` to:
-
-- read the link dependencies of Stellarium.app/Contents/MacOS/stellarium,
-- copy those dependencies into the app (.frameworks and .dylibs),
-- recurse on those copied-in dependencies, stopping at a point where system libraries are called for.
+You'll find now an application `Stellarium.app` with the correct icon in the build directory.
 
 ### Create the DMG (Apple Disk Image)
 
