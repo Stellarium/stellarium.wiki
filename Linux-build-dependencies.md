@@ -3,25 +3,25 @@
 Stellarium needs a few things to be installed on your system before you can build it. 
 
  
- - [http://www.cmake.org/ CMake]  cmake 
+ - [CMake](http://www.cmake.org/)  cmake 
  Version 2.8.11 required for Stellarium 0.13.0 and above; Version 2.8.12 (3.1.3 better) required for Stellarium 0.13.3 and above.
- - [https://gcc.gnu.org/ GNU C Compiler] gcc
+ - [GNU C Compiler](https://gcc.gnu.org/) gcc
  Or compatible alternative (''clang'').
- - [https://gcc.gnu.org/ GNU C++ Compiler] g++
+ - [GNU C++ Compiler](https://gcc.gnu.org/) g++
  Or compatible alternative (''clang++'').
- - [https://www.opengl.org/ OpenGL] libgl1-mesa-dev
- - [http://www.zlib.net Zlib] zlib1g-dev 
+ - [OpenGL](https://www.opengl.org/) libgl1-mesa-dev
+ - [Zlib](http://www.zlib.net) zlib1g-dev 
  
- - [http://www.qt.io/ Qt] >= 5.4.0 Packages: 
+ - [Qt](http://www.qt.io/) >= 5.4.0 Packages: 
    * qtdeclarative5-dev, qtdeclarative5-dev-tools,  libqt5declarative5, qtquick1-5-dev, qtquick1-qml-plugins needed to build Stellarium prior version 0.15.0
    * qtscript5-dev, libqt5svg5-dev, qttools5-dev-tools, qttools5-dev, libqt5opengl5-dev, 
    * libqt5serialport5-dev (Needed when Telescope Control plugin and/or GPS support enabled; See notes below.)
    * GPS for Qt5: qtpositioning5-dev, libgps-dev (''Optional.''. Needed to build GPS support. )
    * Multimedia for Qt5: qtmultimedia5-dev, libqt5multimedia5-plugins (''Optional.''. Needed to build audio support. )
- - [https://www.gnu.org/software/gettext/ gettext] gettext (''Optional.'' Required for developers for extract of lines for translation. No required for users who want to test the application.)
- - [http://doxygen.org/ Doxygen] doxygen (''Optional''. If you want to build the API documentation you will need this.)
- - [http://www.graphviz.org/ Graphviz] graphviz (''Optional''. Required to build the API documentation and include fancy class diagrams.)
- - git to access the code repository
+ - [gettext](https://www.gnu.org/software/gettext/) gettext (''Optional.'' Required for developers for extract of lines for translation. No required for users who want to test the application.)
+ - [Doxygen](http://doxygen.org/) doxygen (''Optional''. If you want to build the API documentation you will need this.)
+ - [Graphviz](http://www.graphviz.org/) graphviz (''Optional''. Required to build the API documentation and include fancy class diagrams.)
+ - [Git](https://git-scm.com) git to access the code repository
 
 ### Linux users:
 If your distribution separates libraries into normal and development version, *make sure you also get the development ones* (e.g. in Debian/Ubuntu, the '''-dev''' packages).
@@ -56,14 +56,14 @@ The Qt development team provides binary installers.  If you want to build Qt you
 * When you want to build Stellarium, execute these commands to set up the environment so that the new Qt is used (for 64-bit package):
 <pre><nowiki>
  export QTDIR=/opt/Qt5/5.4/gcc_64
- export PATH=/opt/Qt5/5.4/gcc_64/bin:${PATH}
- export LD_LIBRARY_PATH=${QTPATH}/lib:${LD_LIBRARY_PATH}
+ export PATH=$QTDIR/bin:$PATH
+ export LD_LIBRARY_PATH=$QTDIR/lib:$LD_LIBRARY_PATH
 </nowiki></pre>
 * After installation, you should write a script which sets <code>LD_LIBRARY_PATH</code> and then calls Stellarium:
 <pre><nowiki>
  #!/bin/sh
  export QTDIR=/opt/Qt5/5.4/gcc_64
- export LD_LIBRARY_PATH=${QTPATH}/lib:${LD_LIBRARY_PATH}
+ export LD_LIBRARY_PATH=$QTDIR/lib:$LD_LIBRARY_PATH
  ./stellarium
 </nowiki></pre>
 
