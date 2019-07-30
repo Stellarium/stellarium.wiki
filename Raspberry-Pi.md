@@ -76,14 +76,18 @@ Until Raspbian gets its libdrm updated, we need to build it ourselves.
 You may want to install a swap file, otherwise you may run out of virtual memory when compiling
 [https://www.cyberciti.biz/faq/linux-add-a-swap-file-howto/](https://www.cyberciti.biz/faq/linux-add-a-swap-file-howto/)
 
+Then, make sure to install the build requirements (https://github.com/Stellarium/stellarium/wiki/Linux-build-dependencies) and follow the building instructions for Linux (https://github.com/Stellarium/stellarium/wiki/Compilation-on-Linux).
+
 If you are doing the compile on your Pi, follow the Linux instructions but use the command
 <pre>
 nice make -j4
 </pre>
-Otherwise, you may lose control of the pi due to the number of cores they suggest on that page.
-
-Then, make sure to install the build requirements (https://github.com/Stellarium/stellarium/wiki/Linux-build-dependencies) and follow the building instructions for Linux (https://github.com/Stellarium/stellarium/wiki/Compilation-on-Linux).
+Otherwise, you may lose control of the pi with all cores busy. Or run with 
+<pre>
+make -j3
+</pre>
+to keep one core free for other tasks.
 
 ## Raspberry Pi Model 4B
 
-We have no experience with the 2019 model yet. Find out yourself and fill your observations here!
+We have no experience with the latest (2019) model yet, or with the 2019 Raspbian Buster. Find out yourself and fill your observations here!
