@@ -3,13 +3,15 @@
 The Raspberry Pi is a very popular family of single-board computers for many kinds of programming experiments and hardware tinkering projects. A new open-source graphics driver has been created by Eric Anholt, which enables you to run Stellarium with hardware acceleration on the multi-core models 2 and 3. Don't expect a super computer, but you should get typically over 10 frames per seconds, which should be enough for many applications where you don't want to waste too much energy. (E.g. solar/battery powered observatory.) I get 18fps on a 1400x1050 screen with Satellites not shown. 
 
 For the current Raspbian ("Buster", 2019), just 
+ - activate the "OpenGL Driver" in <code>raspi-config</code>, Advanced options, Full KMS. 
  - install the [build requirements](https://github.com/Stellarium/stellarium/wiki/Linux-build-dependencies) and 
  - follow the [building instructions for Linux](https://github.com/Stellarium/stellarium/wiki/Compilation-on-Linux).
 
 For previous Raspbian ("Stretch" as of early 2018), you must 
-- activate the "Experimental OpenGL Driver" in <code>raspi-config</code>
-- build <code>libdrm</code> and <code>Mesa 17</code> from sources (see below)
-- build Stellarium from sources as described here
+ - activate the "Experimental OpenGL Driver" in <code>raspi-config</code>
+ - build <code>libdrm</code> and <code>Mesa 17</code> from sources (see below)
+ - install the [build requirements](https://github.com/Stellarium/stellarium/wiki/Linux-build-dependencies) and 
+ - follow the [building instructions for Linux](https://github.com/Stellarium/stellarium/wiki/Compilation-on-Linux).
 
 Alternatively, you can run Ubuntu Mate. On version 16.04.3 which has Mesa 17.0.7, I followed [[https://ubuntu-mate.community/t/tutorial-activate-opengl-driver-for-ubuntu-mate-16-04/7094]] to activate VC4, and tried Stellarium 0.16.1 from our ppa. You don't have to compile anything yourself!
 
