@@ -2,12 +2,16 @@
 
 The Raspberry Pi is a very popular family of single-board computers for many kinds of programming experiments and hardware tinkering projects. A new open-source graphics driver has been created by Eric Anholt, which enables you to run Stellarium with hardware acceleration on the multi-core models 2 and 3. Don't expect a super computer, but you should get typically over 10 frames per seconds, which should be enough for many applications where you don't want to waste too much energy. (E.g. solar/battery powered observatory.) I get 18fps on a 1400x1050 screen with Satellites not shown. 
 
-For current Raspbian ("Stretch" as of early 2018), you must 
+For the current Raspbian ("Buster", 2019), just 
+ - install the [build requirements](https://github.com/Stellarium/stellarium/wiki/Linux-build-dependencies) and 
+ - follow the [building instructions for Linux](https://github.com/Stellarium/stellarium/wiki/Compilation-on-Linux).
+
+For previous Raspbian ("Stretch" as of early 2018), you must 
 - activate the "Experimental OpenGL Driver" in <code>raspi-config</code>
 - build <code>libdrm</code> and <code>Mesa 17</code> from sources (see below)
 - build Stellarium from sources as described here
 
-Alternatively, you can run Ubuntu Mate. After a trial install I updated to 16.04.3 which has Mesa 17.0.7, followed [[https://ubuntu-mate.community/t/tutorial-activate-opengl-driver-for-ubuntu-mate-16-04/7094]] to activate VC4, and tried Stellarium 0.16.1 from our ppa. You don't have to compile anything yourself!
+Alternatively, you can run Ubuntu Mate. On version 16.04.3 which has Mesa 17.0.7, I followed [[https://ubuntu-mate.community/t/tutorial-activate-opengl-driver-for-ubuntu-mate-16-04/7094]] to activate VC4, and tried Stellarium 0.16.1 from our ppa. You don't have to compile anything yourself!
 
 I (AF) found this preferable with Stretch 2018-0627 because Mesa would not configure for me.
 
@@ -30,7 +34,7 @@ The new driver seems to work pretty well in many cases, but some hardware limita
 
 ## Building the external libraries
 
-The following instructions which are required for Raspbian have been taken from Eric Anholt's site ([[https://github.com/anholt/mesa/wiki/VC4-complete-Raspbian-upgrade]]) on February 24, 2018. Fortunately we don't need to build a new kernel!  
+The following instructions which are required for Raspbian "Stretch" have been taken from Eric Anholt's site ([[https://github.com/anholt/mesa/wiki/VC4-complete-Raspbian-upgrade]]) on February 24, 2018. Fortunately we don't need to build a new kernel!  
 
 
 ### libdrm
@@ -91,4 +95,4 @@ to keep one core free for other tasks.
 
 ## Raspberry Pi Model 4B
 
-We have no experience with the latest (2019) model yet, or with the 2019 Raspbian Buster. Find out yourself and fill your observations here!
+We have no experience with the latest (2019) model yet. Find out yourself and fill your observations here!
