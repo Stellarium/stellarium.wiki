@@ -49,7 +49,7 @@ make the build directory and change into it
 
 [[Configuring Build Options|Configure]] the build using ''cmake''. Let's assume you want to build only a fast "release" version.
 <pre>
- cmake -DCMAKE_BUILD_MODE=Release ../../stellarium
+ cmake -DCMAKE_BUILD_TYPE="Release" ../../stellarium
 </pre>
 (Of course, with the numbered source code directory, you would specify <code>../../stellarium-0.17.0</code>.
 
