@@ -9,11 +9,12 @@ For current Raspbian ("Stretch" as of early 2018), you must
 
 Alternatively, you can run Ubuntu Mate. After a trial install I updated to 16.04.3 which has Mesa 17.0.7, followed [[https://ubuntu-mate.community/t/tutorial-activate-opengl-driver-for-ubuntu-mate-16-04/7094]] to activate VC4, and tried Stellarium 0.16.1 from our ppa. You don't have to compile anything yourself!
 
-I found this preferable with Stretch 2018-0627 because Mesa would not configure for me.
+I (AF) found this preferable with Stretch 2018-0627 because Mesa would not configure for me.
 
 The following seemed to work on Pi3B+ model 
 http://www.raspberryconnect.com/gamessoftware/item/314-trying_out_opengl_on_raspberry_pi_3
 
+2019-08: Ubuntu Mate 18.04.2 LTS also works. However, the arm64 version seems not yet polished. Stellarium shows nice 8-14fps in 1680x1050 but frequently crashes. 
 
 
 ## First Impressions, Limitations
