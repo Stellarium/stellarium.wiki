@@ -23,7 +23,7 @@ Stellarium uses [CMake](http://cmake.org/) for configuration of the project and 
 
 After installing all required libraries and tools you should configure the build environment.
 
-Add <tt>C:\Qt\Qt5.11.0</tt> to PATH variable - you should add string <tt>C:\Qt\Qt5.11.0\msvc2017\;C:\Qt\Qt5.11.0\msvc2017\bin;C:\Qt\Qt5.11.0\msvc2017\lib;C:\Qt\Qt5.11.0\msvc2017\include</tt> for 32-bit or <tt>C:\Qt\Qt5.11.0\msvc2017_64\;C:\Qt\Qt5.11.0\msvc2017_64\bin;C:\Qt\Qt5.11.0\msvc2017_64\lib;C:\Qt\Qt5.11.0\msvc2017_64\include</tt> for 64-bit to PATH variable. 
+Add <tt>C:\Qt\Qt5.11.0</tt> to PATH variable - you should add string <tt>C:\Qt\Qt5.11.0\msvc2017\;C:\Qt\Qt5.11.0\msvc2017\bin</tt> for 32-bit or <tt>C:\Qt\Qt5.11.0\msvc2017_64\;C:\Qt\Qt5.11.0\msvc2017_64\bin</tt> for 64-bit to PATH variable. 
 
 **Note:** After changes to the <tt>PATH</tt> variable you should reboot the computer to apply those changes.
 
