@@ -22,9 +22,18 @@ git push -f origin HEAD:mybranch
 ```
  This rebasing is OK on branches developed by single team members. Else beware of "changing history" too much. 
 
+ * You may need to exit QtCreator before starting a rebase, else there may be directory permission conflicts.
  * if you need to merge some fixes from a maintenance branch to master, it is better to cherry pick the patches instead of merging
 
 # Various tips and tricks
+
+## I keep rebasing, and run into the same merge conflicts each time. 
+
+Use git's rerere feature:
+```
+git config --global rerere.enabled true
+```
+This will cache your merge resolution and can automatically apply it next time you rebase.
 
 ## Oops - forgot branching
 Sometimes it can happen that you start to add some changes in your master without making a branch first. "Just try out something". Then you are interrupted and should continue elsewhere. You can stash your work and unstash it into a new branch.
