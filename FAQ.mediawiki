@@ -29,7 +29,7 @@ Every few days we have a question along the lines of saying "I tried to install 
 
 What does such a message say to us?
 
-"I have some kind of computer, bought likely 1995-2017, consisting of some box with keyboard and screen, and some operating system that allows me to go online and download software. Some version of Stellarium does not work here."
+"I have some kind of computer, bought likely 1995-2019, consisting of some box with keyboard and screen, and some operating system that allows me to go online and download software. Some version of Stellarium does not work here."
 
 What do you think we can do with such a report? Yes, NOTHING! We have to ask for more information. This takes lots of our (spare) time and energy we could otherwise use for improving the software.
 
@@ -38,7 +38,7 @@ Before reporting a crash, please read and understand FAQ "[[FAQ#Common_problems_
 When reporting a crash, please list:
 * Platform and operating system: Windows (XP? Vista? 7? 8? 8.1? 10? 32bit? 64bit?), macOS (which?), Linux (which?)
 * What kind of graphics card do you have? Driver version?
-* Which version of Stellarium causes problems: NAME OF THE DOWNLOADED FILE or "built from sources at revision <9645> with Qt <version>(5.3.2, 5.4, 5.5?), <tools> (specify which: MinGW, MSVC2010/2012?), CLang, cmake/gcc/...? ANGLE or OpenGL?)"
+* Which version of Stellarium causes problems: NAME OF THE DOWNLOADED FILE or "built from sources at revision <9645> with Qt <version>(5.6, 5.9, 5.13?), <tools> (specify which: MinGW, MSVC2015/2017?), CLang, cmake/gcc/...? ANGLE or OpenGL?)"
 * The LOGFILE. From your program menu, there should be a link to "Last Run Log". Copy&Paste its contents.  If logfile is empty (i.e., crash is really immediately, very early at start), please say so.
 * If crash was not immediately at startup, actions that lead to it. (Keypress sequence, some scenario to reliably recreate the crash.)
 
@@ -60,22 +60,24 @@ With these settings, the logfile will have the required details to identify many
 ===What are Stellarium's system requirements?===
 A graphics card capable of rendering OpenGL 3.1. Stellarium is also fairly processor intensive, so you will get higher framerates with faster processors. Any reasonably recent computer should be able to run Stellarium. Furthermore your computer should be running a Linux, Windows or macOS operating system.
 
-System requirements for version 0.13.3:
+System requirements for version 0.19.2:
 
 '''Minimal'''
-* Linux/Unix; Windows 7 and above (still on XP? Try the "classic" version!); OS X 10.7.4 and above
+* Linux/Unix; Windows 7 and above (still on XP? Try the "0.19.0 classic" version!); OS X 10.12.0 and above
 * 3D graphics card which supports OpenGL 3.1
 * 512 MiB RAM
-* 250 MiB on disk
+* 400 MiB on disk
+* Keyboard and Mouse
 
 '''Recommended'''
-* Linux/Unix; Windows 7 and above; OS X 10.8.5 and above
+* Linux/Unix; Windows 7 and above; OS X 10.12.0 and above
 * 3D graphics card which supports OpenGL 3.3 and above
 * 1 GiB RAM or more
 * 1.5 GiB on disk
+* Keyboard and Mouse
 
 ===How do I install Stellarium?===
-For Windows users, run the downloaded file &quot;stellarium-0.18.0-win64.exe&quot; (or similar) and follow the instructions.
+For Windows users, run the downloaded file &quot;stellarium-0.19.2-win64.exe&quot; (or similar) and follow the instructions.
 For Linux users, the easiest is to find a pre-compiled package for your distribution.
 
 For Ubuntu we provide a package repository with the latest stable releases. Open a terminal and type:
