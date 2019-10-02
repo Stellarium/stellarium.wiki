@@ -90,12 +90,27 @@ But it is also possible to compile the program yourself. See instructions in thi
 
 ===How do I uninstall Stellarium?===
 * For Windows users, uninstall Stellarium using the &quot;Add or Remove Programs&quot; applet in the Windows control panel.
-* For Linux users, use your package manager if you installed a pre-compiled version.
-* If you compiled yourself you can uninstall by typing ''make uninstall'' in the compilation directory.
-* If you compiled yourself, ran make install as root afterwards, and removed the compilation directory
-** First redownload (if necessary) and extract '''the source of the version that is installed'''
-** To see what version you've installed run: ''stellarium --version''
-** Then run:  ''mkdir build; cd build; cmake ..; sudo make uninstall'' 
+* For Linux users, 
+** use your package manager if you installed a pre-compiled version.
+** If you compiled yourself you can uninstall by typing ''make uninstall'' in the compilation directory.
+** If you compiled yourself, ran make install as root afterwards, and removed the compilation directory:
+*** First redownload (if necessary) and extract '''the source of the version that is installed'''
+*** To see what version you've installed run: ''stellarium --version''
+*** Then run:  ''mkdir build; cd build; cmake ..; sudo make uninstall'' 
+
+===How do I correctly upgrade Stellarium?===
+
+Just installing a new version over an older version may leave some old files. While this is normally harmless, we do not recommend this practice. 
+
+* For Windows users, uninstall the old version of Stellarium using the &quot;Add or Remove Programs&quot; applet in the Windows control panel or the &quot;Uninstall&Uninstall; link in the Stellarium folder in your Start menu. Then install the fresh version. The installer program allows you to reset settings and delete plugin data or your own user-defined landscapes. Do not reset your settings or delete plugin data or your own landscapes if you want to use the same settings again. 
+
+* For Linux users, 
+** use your package manager if you installed a pre-compiled version. 
+** If you compiled yourself uninstall as described above, then install as above. 
+
+===Can I install several versions?===
+* Windows: Yes, just use different installation directory names. If versions are too far apart, you may need different config.ini or even plugin data folders, run these separate versions with the --user-dir option pointing to different user directories.
+* Linux: You will need to build from sources and configure different target directories. 
 
 ==Using Stellarium==
 
