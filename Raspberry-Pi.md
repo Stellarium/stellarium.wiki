@@ -97,4 +97,10 @@ to keep one core free for other tasks.
 
 ## Raspberry Pi Model 4B
 
-We have no experience with the latest (2019) model yet. Find out yourself and fill your observations here!
+2019-10-10: Stellarium works great out of the box. Install Raspbian, clone the GIT repo, install Linux build dependencies, and 
+
+    mkdir build; cd build
+    cmake -DCMAKE_BUILD_TYPE="Release" ../stellarium
+    make -j4 
+
+On a model with 4GB you don't need a larger swap file. Within 16 minutes, Stellarium was built, with about 17fps at FullHD resolution. Without satellites, 22fps. 
