@@ -1,4 +1,4 @@
-Ideas for the [SOCIS 2019](https://socis.esa.int) (ESA Summer of Code in Space).
+Ideas for the [SOCIS 2020](https://socis.esa.int) (ESA Summer of Code in Space).
 
 ## Common requirements
 
@@ -15,7 +15,7 @@ For each task that looks interesting to you:
 
 ## Ideas/projects
 ### D-Bus Interface
-**Brief explanation:** D-Bus is an interprocess communication protocol which can be used to interface several programs running on the same computer. There is an idea (Wishlist entry) to link the three most popular open-source programs to make optimal use of the best features of each program. D-Bus is usually found on modern Linux systems as regular system component, and can also be installed on MacOS X and Windows.
+**Brief explanation:** D-Bus is an interprocess communication protocol which can be used to interface several programs running on the same computer. There is an idea (https://github.com/Stellarium/stellarium/issues/88) to link the three most popular open-source programs to make optimal use of the best features of each program. D-Bus is usually found on modern Linux systems as regular system component, and can also be installed on MacOS X and Windows.
 
 Note that in one previous year's SOCIS initiated a Remote Control plugin which allows controlling Stellarium via an http interface. This required major changes in the internal communication between Stellarium's modules (how the modules' properties are propagated). The D-Bus communication can make use of much of this new infrastructure, and should use a similar syntax.
 
