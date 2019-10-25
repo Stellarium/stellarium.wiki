@@ -27,7 +27,7 @@ TODO: this is already part of the User Guide, need to add proper links once we h
  * Building and Developing Plugins
  * [[Pull requests guideline|Git-Contributor-Workflow]]
  * [[Branching strategy|Branching-Strategy]]
- * Release Schedule
+ * [[Release Schedule]]
 
 ### developers mailing list
 Follow what's going on by reading our [developers mailing list](https://groups.google.com/group/stellarium)
@@ -43,7 +43,7 @@ There you can
 
 ### Summer of Code
 
- * ESA Summer of Code in Space 2019?
+ * ESA [[Summer of Code in Space 2020]]?
 
 ### Specific things you can do
 
@@ -67,15 +67,11 @@ There you can
 
 TODO: please remove obsolete stuff. It should be enough to say for the last version only how to install the files, and list the available files with URL where to download them
 
- * Plugins
- * Stars
- * Variable Stars
  * Landscapes: There is an extensive set of Landscapes available for Stellarium 
    at http://stellarium.org/en/landscapes.html.  The set is currently being transferred from the older wiki 
    at http://stellarium.sourceforge.net/wiki/index.php/Landscapes. 
    Some landscapes may not be available yet, so please consult both sites.  
- * Textures: Please visit old wiki at http://stellarium.sourceforge.net/wiki/index.php/Textures. But TODO: THE FILES ARE MISSING!
- * Nebula images
+ * Nebula images: See Stellarium User Guide, chapter 8.
  * Scripts: A nice collection of user-contributed scripts from the old wiki at http://stellarium.sourceforge.net/wiki/index.php/Scripts has been transferred to the new repository at http://stellarium.org/scripts.html.
  * Solar System Objects: Please use the Solar System Editor plugin to update orbital elements or minor planets and comets. The User Guide explains the data format if you want to write your own data.
  * Sky cultures: See how people across the world look at the heavens above. Old page: http://stellarium.sourceforge.net/wiki/index.php/Sky_cultures
