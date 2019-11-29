@@ -151,7 +151,7 @@ Stellarium uses the Hipparcos catalog, which contains over 120000 stars. It is c
 http://sourceforge.net/project/showfiles.php?group_id=48857&package_id=233730 But it is far easier to just download these files from within the program.
 
 ===Is Stellarium available in my language?===
-Starting from version 0.8.0, Stellarium can be tailored to show your language. Settings are in the preferences window, or in the config.ini file.  It is possible that the translation isn't complete yet, so we would be grateful if the talented translators among the Stellarium users would contribute to the translations. Info about the process is on the [[Translation using gettext|translation page]].
+Stellarium can be tailored to show your language. Settings are in the preferences window, or in the config.ini file.  If you see missing or bad translations in your own language, you can [[Translation of Stellarium|contribute to the translations]].
 
 ===Adding a comet to Stellarium with the Solar System Editor plug-in===
 An explanation about how to enable the Solar System Editor plug-in in Stellarium 0.11 and later and add a comet, for example C/2010 X1 (Elenin):
