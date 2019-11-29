@@ -102,7 +102,7 @@ Workaround (2) Make sure to switch off mouse trails to avoid this problem.
 Update OpenGL drivers or run ANGLE mode with DirectX v9. To run Stellarium in ANGLE mode, press START, go into the Stellarium program folder, and start "Stellarium (ANGLE mode)"
 
 ===My local language isn't complete, or some terms are incorrect===
-Translations in Stellarium are a community effort, so it is possible that a local translator started the project, but never finished it, or didn't find help with some specific words.  You can help us here: https://www.transifex.com/stellarium/stellarium/dashboard/  Translation tips are on this page: [[Translation using gettext]] 
+Translations in Stellarium are a community effort, so it is possible that a local translator started the project, but never finished it, or didn't find help with some specific words.  You can help us here: https://www.transifex.com/stellarium/stellarium/dashboard/  Translation tips are on this page: [[Translation of Stellarium]] 
 
 ===High DPI screens===
 
