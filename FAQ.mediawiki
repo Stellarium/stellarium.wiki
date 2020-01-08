@@ -372,7 +372,7 @@ The conventional BC/AD (or BCE/CE) scheme has no year 0 because at the time of i
 |3 BC || 3 BCE || -2
 |-
 |}
-See also [http://sunearth.gsfc.nasa.gov/eclipse/SEhelp/dates.html this brief explanation on the NASA website].
+See also [https://en.wikipedia.org/wiki/Astronomical_year_numbering this brief explanation on Wikipedia] and an [https://web.archive.org/web/20130509055447/http://eclipse.gsfc.nasa.gov/SEhelp/dates.html old NASA article here].
 
 ===USA Eclipse 2017===
 In case you want to use Stellarium to create contact time or visibility predictions for your observation location for the Total Solar Eclipse on August 21, 2017, please note:
