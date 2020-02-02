@@ -43,7 +43,7 @@ There you can
 
 ### Summer of Code
 
- * ESA [[Summer of Code in Space 2020]]?
+ * ESA [[Summer of Code in Space 2020]] ?
 
 ### Specific things you can do
 
