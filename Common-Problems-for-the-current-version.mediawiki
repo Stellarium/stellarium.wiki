@@ -81,11 +81,13 @@ Constellation lines and artwork are not internationally standardized. Stellarium
 
 Some operating systems, web browsers or malware protection systems claim that downloading or installing Stellarium may be dangerous because the publisher is unknown, or the installer has not been signed with some security certificate.
 
-Apart from addictively stealing your time observing Stellarium's sky rendition, Stellarium is not dangerous and should not harm anything or anybody (but please read the GPL disclaimer about no guarantee or non-fitness for particular purpose etc.). The browser or install warning panel should offer some way to accept this warning and continue the download or installation if you are comfortable.
+Apart from addictively stealing your time observing Stellarium's sky rendition, Stellarium is not dangerous and should not harm anything or anybody (but please read the GPL disclaimer about no guarantee or non-fitness for particular purposes etc.). The browser or install warning panel should offer some way to accept this warning and continue the download or installation if you are comfortable.
 
 However, make sure to download Stellarium from stellarium.org, github.com, launchpad.net or sourceforge.net, and not some repackaged installation from freeware sites which may pack extra software or adware into their own installers or wrap our ready-made package into "safe downloader apps" (which usually add adware) or may change browser settings (change default browser, modify default search engine, ...) or other things you don't want and we cannot control.
 
 And DO NOT PURCHASE STELLARIUM FROM EBAY OR AMAZON. Whoever sells the desktop version is taking your money without contributing a single line of code to this project.
+
+Since February 15, 2020, the Windows beta installer is signed by a certificate from 'SignPath Foundation'. We hope this will soon be accepted by the SmartScreen security check. 
 
 ===Stellarium running very slowly===
 On Windows this indicates your system may be running in "Mesa Mode". This may happen when hardware rendering is disabled because of missing drivers, or if you don't have compatible hardware-accelerated graphics at all. Your PC may be too old (from 2008 or older, or some netbook with Atom CPU from 2010?) If you have a 3D video card or at least a modern processor (CPU) with built-in GPU capabilities, make sure that your OpenGL drivers are installed and up to date.
