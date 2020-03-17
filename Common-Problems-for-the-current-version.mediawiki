@@ -120,6 +120,21 @@ If you are lucky enough to have a High DPI screen (4k or similar), you may find 
  >
  >I tried this on my Hi DPI machine and it works great with Stellarium 14!
 
+===Mixing screens or projectors with high and normal resolutions===
+https://github.com/Stellarium/stellarium/issues/991
+
+Details on tricky HiDPI setups can be found at https://doc.qt.io/qt-5/highdpi.html
+
+Depending on your login shell or system, set environment variables. On Mac: 
+
+   echo 'export QT_SCREEN_SCALE_FACTORS="1.0;2.0"' >> ~/.zshenv
+
+On Linux, you more likely are using bash:
+
+   echo 'export QT_SCREEN_SCALE_FACTORS="1.5;1.0"' >> ~/.bashrc
+
+The numbers depend on actual screen resolutions and the OS's screen order.
+ 
 ===Netbook with only 1024x600 screen===
 https://github.com/Stellarium/stellarium/issues/127
 
