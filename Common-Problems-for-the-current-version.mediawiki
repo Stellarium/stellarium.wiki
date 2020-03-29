@@ -86,11 +86,15 @@ Some operating systems, web browsers or malware protection systems claim that do
 
 Apart from addictively stealing your time observing Stellarium's sky rendition, Stellarium is not dangerous and should not harm anything or anybody (but please read the GPL disclaimer about no guarantee or non-fitness for particular purposes etc.). The browser or install warning panel should offer some way to accept this warning and continue the download or installation if you are comfortable.
 
+Since February 15, 2020, the Windows beta installer, and since version 0.20.0, the Windows installers are signed by a certificate from 'SignPath Foundation'. We hope this will soon be accepted by the SmartScreen security check. 
+Currently, you need to allow them to run once to add Stellarium (with publisher: SignPath Foundation) into the system's white list. 
+
+Likewise, the Mac version has been signed. 
+
 However, make sure to download Stellarium from stellarium.org, github.com, launchpad.net or sourceforge.net, and not some repackaged installation from freeware sites which may pack extra software or adware into their own installers or wrap our ready-made package into "safe downloader apps" (which usually add adware) or may change browser settings (change default browser, modify default search engine, ...) or other things you don't want and we cannot control.
 
-And DO NOT PURCHASE STELLARIUM FROM EBAY OR AMAZON. Whoever sells the desktop version is taking your money without contributing a single line of code to this project.
+And DO NOT PURCHASE STELLARIUM OR ITS USER GUIDE FROM EBAY OR AMAZON. Whoever sells the desktop version or a printed copy of the User Guide is taking your money without contributing a single line of code to this project.
 
-Since February 15, 2020, the Windows beta installer is signed by a certificate from 'SignPath Foundation'. We hope this will soon be accepted by the SmartScreen security check. 
 
 ==Graphics issues on Windows==
 
