@@ -6,7 +6,8 @@ Problems with older versions are described here: https://github.com/Stellarium/s
 
 ===ANGLE mode broken in version 0.20.0 (Windows)===
 
-Some change in the underlying Qt framework seems to have broken our ANGLE mode in this version.  For a fallback, you can still run MESA mode. A new, working version should come soon.
+Some change in the underlying Qt framework seems to have broken our ANGLE mode in this version.  For a fallback, you can still run MESA mode. A new, working version should come soon. 
+UPDATE: Fixed in current beta!
 
 ===Pink sky in some Linux distributions===
 
