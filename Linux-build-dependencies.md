@@ -28,8 +28,8 @@ If your distribution separates libraries into normal and development version, *m
 
 Debian/Ubuntu users can install all these dependencies in one go by running this command in a terminal:
 <pre><nowiki>
- sudo apt-get install build-essential cmake zlib1g-dev libgl1-mesa-dev gcc g++ \
-      graphviz doxygen gettext git \
+ sudo apt-get install build-essential cmake zlib1g-dev libgl1-mesa-dev libdrm-dev gcc g++ \
+      graphviz doxygen gettext git qtbase5-dev \
       qtscript5-dev libqt5svg5-dev qttools5-dev-tools qttools5-dev \
       libqt5opengl5-dev qtmultimedia5-dev libqt5multimedia5-plugins \
       libqt5serialport5 libqt5serialport5-dev qtpositioning5-dev libgps-dev \
@@ -39,7 +39,7 @@ Debian/Ubuntu users can install all these dependencies in one go by running this
 On CentOS 7.4 (First attempt 2018/March! Unfinished yet. No libgps? -- sorry):
 <pre><nowiki>
 sudo yum install cmake gcc \
-     graphviz doxygen gettext git \
+     graphviz doxygen gettext git qtbase5-dev \
      qt5-qttools-devel.x86_64 qt5-qtscript-devel.x86_64 
      qt5-qtdeclarative-devel.x86_64 qt5-qtmultimedia-devel.x86_64 \
      qt5-qtserialport-devel.x86_64 qt5-qtlocation-devel.x86_64 
