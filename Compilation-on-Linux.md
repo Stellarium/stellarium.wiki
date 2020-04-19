@@ -28,7 +28,7 @@ https://github.com/Stellarium/stellarium/releases
 You should now have a directory <code>stellarium-0.17.0</code> with the source code in it.
 
 #### Clone project from github:
-If you want to build the developmental version, which may have bugs, you can download sources from github
+If you want to build the developmental version, which may have bugs, you can download sources from github.
 Execute this command:
  <pre>
 git clone https://github.com/Stellarium/stellarium.git
@@ -37,10 +37,10 @@ git clone https://github.com/Stellarium/stellarium.git
 This will create the directory <code>stellarium</code> which contains the source code.
 
 ### Build
-We prefer to build the program not inside the source directory, but you can adapt these instructions to build whereever you want. 
+We prefer to build the program not inside the source directory, but you can adapt these instructions to build wherever you want. 
 
 In a terminal, change into the <code>DEV/Stellarium</code> directory, 
-make the build directory and change into it
+make the build directory and change into it:
 <pre>
  cd ~/DEV/Stellarium/
  mkdir -p builds/unix
