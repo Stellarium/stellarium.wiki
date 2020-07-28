@@ -47,7 +47,7 @@ There you can
 
 ### Specific things you can do
 
- * Tips for editing the wiki
+ * See the Issues list. If you feel you can solve one, please do so and send us a pull request. Most welcome are "Good First Issues" and those that we have flagged "Help needed". 
 
 ## Advanced topics
 
@@ -55,8 +55,6 @@ There you can
  * Dome projection with a spherical mirror: http://paulbourke.net/dome/stellarium/
 
 ### telescope control
- * Control your telescope
- * Telescope control compatibility
  * A nice external tutorial to set up ASCOM telescopes: http://www.lightvortexastronomy.com/tutorial-setting-up-an-equatorial-mount-on-ascom-with-eqmod-stellarium-and-cartes-du-ciel.html
 
 ### research and education
@@ -72,6 +70,6 @@ TODO: please remove obsolete stuff. It should be enough to say for the last vers
    at http://stellarium.sourceforge.net/wiki/index.php/Landscapes. 
    Some landscapes may not be available yet, so please consult both sites.  
  * Nebula images: See Stellarium User Guide, chapter 8.
- * Scripts: A nice collection of user-contributed scripts from the old wiki at http://stellarium.sourceforge.net/wiki/index.php/Scripts has been transferred to the new repository at http://stellarium.org/scripts.html.
+ * Scripts: A nice collection of user-contributed scripts can be found at http://stellarium.org/scripts.html.
  * Solar System Objects: Please use the Solar System Editor plugin to update orbital elements or minor planets and comets. The User Guide explains the data format if you want to write your own data.
  * Sky cultures: See how people across the world look at the heavens above. Old page: http://stellarium.sourceforge.net/wiki/index.php/Sky_cultures
