@@ -3,7 +3,7 @@
 Welcome to the Stellarium wiki, a knowledge website about Stellarium, the free planetarium for your computer. 
 
 ## Work In Progress
-The stellarium wiki is in migration from our old [mediawiki server](http://stellarium.sourceforge.net/wiki/index.php) to this new github wiki. Please help us migrate content here, but keep in mind that most of the old content needs to be updated before migrating.
+The stellarium wiki is in migration from our old [mediawiki server](http://stellarium.sourceforge.net/wiki/index.php) to this new github wiki. We are slowly migrating content here, but keep in mind that most of the old content needs to be updated before migrating.
 
 ## Getting started
 
