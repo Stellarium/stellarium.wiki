@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to the Stellarium wiki, a knowledge website about Stellarium, the free planetarium for your computer. The wiki allows Stellarium users to collectively build the knowledge base about Stellarium, so if you have something to add, please edit the page.
+Welcome to the Stellarium wiki, a knowledge website about Stellarium, the free planetarium for your computer. 
 
 ## Work In Progress
 The stellarium wiki is in migration from our old [mediawiki server](http://stellarium.sourceforge.net/wiki/index.php) to this new github wiki. Please help us migrate content here, but keep in mind that most of the old content needs to be updated before migrating.
