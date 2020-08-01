@@ -1,4 +1,4 @@
-Ideas for the [SOCIS 2020](https://socis.esa.int) (ESA Summer of Code in Space).
+Ideas for the [SOCIS 2021](https://socis.esa.int) (ESA Summer of Code in Space).
 
 ## Common requirements
 
