@@ -4,18 +4,15 @@ The Raspberry Pi is a very popular family of single-board computers for many kin
 
 For the current Raspbian ("Buster", 2019), just 
  - activate the "OpenGL Driver" in <code>raspi-config</code>, Advanced options, Full KMS. 
- - install the [build requirements](https://github.com/Stellarium/stellarium/wiki/Linux-build-dependencies) and 
- - follow the [building instructions for Linux](https://github.com/Stellarium/stellarium/wiki/Compilation-on-Linux).
+ - follow the building instructions for Linux.
 
 For previous Raspbian ("Stretch" as of early 2018), you must 
  - activate the "Experimental OpenGL Driver" in <code>raspi-config</code>
  - build <code>libdrm</code> and <code>Mesa 17</code> from sources (see below)
- - install the [build requirements](https://github.com/Stellarium/stellarium/wiki/Linux-build-dependencies) and 
- - follow the [building instructions for Linux](https://github.com/Stellarium/stellarium/wiki/Compilation-on-Linux).
+ - install the build requirements and 
+ - follow the building instructions for Linux.
 
 Alternatively, you can run Ubuntu Mate. On version 16.04.3 which has Mesa 17.0.7, I followed [[https://ubuntu-mate.community/t/tutorial-activate-opengl-driver-for-ubuntu-mate-16-04/7094]] to activate VC4, and tried Stellarium 0.16.1 from our ppa. You don't have to compile anything yourself!
-
-I (AF) found this preferable with Stretch 2018-0627 because Mesa would not configure for me.
 
 The following seemed to work on Pi3B+ model 
 http://www.raspberryconnect.com/gamessoftware/item/314-trying_out_opengl_on_raspberry_pi_3
