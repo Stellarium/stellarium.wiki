@@ -17,10 +17,7 @@ TODO: this is already part of the User Guide, need to add proper links once we h
 ## Developers
 
 ### compiling
- * [[Getting Stellarium's source code]]
- * [[Compilation on Linux|Compilation-on-Linux]]
- * [[Compilation on Windows|Compilation-on-Windows]]
- * [[Compilation on macOS|Compilation-on-macOS]]
+ * See BUILDING.md in the code repository
 
 ### coding
  * [Coding standard (off-wiki)](http://stellarium.org/doc/head/codingStyle.html)
@@ -71,5 +68,5 @@ TODO: please remove obsolete stuff. It should be enough to say for the last vers
    Some landscapes may not be available yet, so please consult both sites.  
  * Nebula images: See Stellarium User Guide, chapter 8.
  * Scripts: A nice collection of user-contributed scripts can be found at http://stellarium.org/scripts.html.
- * Solar System Objects: Please use the Solar System Editor plugin to update orbital elements or minor planets and comets. The User Guide explains the data format if you want to write your own data.
- * Sky cultures: See how people across the world look at the heavens above. Old page: http://stellarium.sourceforge.net/wiki/index.php/Sky_cultures
+ * Solar System Objects: Please use the Solar System Editor plugin to add, update or remove orbital elements or minor planets and comets. The User Guide explains the data format if you want to write your own data.
+ * Sky cultures: See how people across the world look at the heavens above. See Stellarium User Guide, chapter 9. Old page: http://stellarium.sourceforge.net/wiki/index.php/Sky_cultures
