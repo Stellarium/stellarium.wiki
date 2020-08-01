@@ -105,8 +105,8 @@ You can download up-to-date drivers for:
 ===Mouse cursor invisible===
 This is a known long-time defect for the default OpenGL mode on Windows when you have Mouse Trails enabled or another reason to use a "software cursor", like f.lux screen color temperature modifier. There are 2 workarounds:
 
-(1) Use ANGLE mode when you need mouse trails or f.lux.
-(2) Make sure to switch off mouse trails to avoid this problem.
+1) Use ANGLE mode when you need mouse trails or f.lux.
+2) Make sure to switch off mouse trails to avoid this problem.
 
 ===Menu invisible (Windows)===
 Update OpenGL drivers or run ANGLE mode with DirectX v9. To run Stellarium in ANGLE mode, press START, go into the Stellarium program folder, and start "Stellarium (ANGLE mode)"
@@ -118,7 +118,7 @@ A similar issue has been reported for an Intel HD4600 system with driver Build 1
 
 We interpret this as NVidia (or Intel, resp.) driver issue. If you are affected, run Stellarium in ANGLE mode or leave fullscreen mode before changing colors or directory. Pressing ESC should close the hidden system dialog, or press Alt-Tab to switch windows.
 
-===Forcing graphics mode===
+===Forcing graphics mode (Windows)===
 Usually, Qt will decide what the best graphics mode is for you. If that fails, you may see one of the problems listed below. You can force particular modes by calling the respective links from the Start menu, or permanently by setting environment variables (choose one of the options between the | marks).
 
 * QT_OPENGL=desktop|angle|software
@@ -175,7 +175,3 @@ There may be a screen driver setting that allows setting 768 lines which are the
  core.setViewportStretch(600/768);
 
 Note that this only (un-)distorts the projected sky, not any GUI panels. These will still require their pixel sizes, which is often a bit more than 600 lines, but the program thinks it is running in 768 lines and the panels should now fit. Legibility of some labels may suffer a bit, though.
-
-
-
-
