@@ -17,7 +17,7 @@ TODO: this is already part of the User Guide, need to add proper links once we h
 ## Developers
 
 ### compiling
- * See BUILDING.md in the code repository
+ * See [BUILDING.md](https://github.com/Stellarium/stellarium/blob/master/BUILDING.md) in the code repository
 
 ### coding
  * [Coding standard (off-wiki)](http://stellarium.org/doc/head/codingStyle.html)
