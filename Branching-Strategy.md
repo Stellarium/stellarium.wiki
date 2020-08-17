@@ -42,7 +42,7 @@ Sometimes it can happen that you start to add some changes in your master withou
 git stash
 git stash branch my_little_changes_which_need_more_thoughts
 ```
-This also switches to the new branch. To continue in the master branch (just to compile it cleanly), `git checkout master` again. You will also see the new branch listed via `git branch`.
+This also switches to the new branch. To continue in the master branch (just to compile it cleanly), commit these changes and `git checkout master` again. You will also see the new branch listed via `git branch`.
 
 ## I am coming from the older BZR repository. What are critical differences?
 
