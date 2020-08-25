@@ -36,6 +36,8 @@ git rebase master
 ```
 If you get conflicts, you will see lines with ">>>>" added to those files. Resolve those conflicts manually, add them and finish the rebase. Check with `git status` and/or `gitk` if the merge went well and the history now contains your changes.
 
+After rebasing and before pushing, you need to re-test your branch because other contributions might have introduced new issues.
+
 If all went well, push your changes to your remote fork.
 ```
 git push origin myBranchName
