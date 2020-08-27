@@ -19,6 +19,12 @@ Solution: https://sourceforge.net/p/stellarium/discussion/278769/thread/910ce2ec
 The latest Intel(R) Graphics Driver: 27.20.100.8425 solves the problem.
 The only warnings: it is beta driver.
 
+Further notes: 
+* Win10 1909 and 2004, Intel HD 4600 with Driver 20.19.15.5126 (2020-01-21) OK
+* Win10 2004, Intel HD 4600 with Driver announced in the installer as 15.40.46.64.5144 (2020-05-15), which suddenly identifies as 20.19.15.5144 during installation: OK
+
+Do any of these Intel driver version numbers make sense? 
+
 
 ===ANGLE mode broken in version 0.20.0 (Windows)===
 
