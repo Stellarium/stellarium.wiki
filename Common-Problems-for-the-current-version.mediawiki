@@ -8,9 +8,9 @@ Problems with older versions are described here: https://github.com/Stellarium/s
 
 Some users report severe problems running OpenGL mode with with Intel graphics, starting in May 2020. 
 
-https://github.com/Stellarium/stellarium/issues/1114
-https://github.com/Stellarium/stellarium/issues/1124
-https://github.com/Stellarium/stellarium/issues/1129
+* https://github.com/Stellarium/stellarium/issues/1114
+* https://github.com/Stellarium/stellarium/issues/1124
+* https://github.com/Stellarium/stellarium/issues/1129
 
 ANGLE mode works well. 
 
