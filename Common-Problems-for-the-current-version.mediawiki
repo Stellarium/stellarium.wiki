@@ -29,7 +29,7 @@ UPDATE: Fixed in later versions.
 
 On some Linux systems with some NVidia GPUs the daylight sky appears pink. Using the proprietary binary driver from NVidia seems to solve this issue.
 
-===Crash Stellarium on Linux Mint when when opening or saving files===
+===Crash Stellarium on Linux Mint when opening or saving files===
 
 Linux Mint has weird behavior of visual style settings for Qt applications. To resolve font issues and avoid crashes Stellarium when you want to save of open file please open terminal and run:
 ```
