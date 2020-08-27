@@ -29,6 +29,19 @@ UPDATE: Fixed in later versions.
 
 On some Linux systems with some NVidia GPUs the daylight sky appears pink. Using the proprietary binary driver from NVidia seems to solve this issue.
 
+===Crash Stellarium on Linux Mint when when opening or saving files===
+
+Linux Mint has weird behavior of visual style settings for Qt applications. To resolve font issues and avoid crashes Stellarium when you want to save of open file please open terminal and run:
+```
+echo "export QT_QPA_PLATFORMTHEME=gtk3" >> ~/.profile
+```
+
+If you want to see Mint's GTK3+ style for file dialogs then you need to install an additional package (run in terminal):
+```
+apt install qt5-gtk-platformtheme
+```
+Please do logout/login operation after changes or reboot the operating system to apply them.
+
 ===OpenSSL problems in the Logfile, missing HiPS Surveys, cannot download additional star catalogs (Windows)===
 
 Solved after #260; repeated #269, #270, #533
