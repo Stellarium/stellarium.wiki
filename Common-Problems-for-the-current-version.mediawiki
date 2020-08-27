@@ -29,9 +29,9 @@ UPDATE: Fixed in later versions.
 
 On some Linux systems with some NVidia GPUs the daylight sky appears pink. Using the proprietary binary driver from NVidia seems to solve this issue.
 
-===Crash Stellarium on Linux Mint when opening or saving files===
+===Crash of Stellarium on Linux Mint when opening or saving files===
 
-Linux Mint has weird behavior of visual style settings for Qt applications. To resolve font issues and avoid crashes Stellarium when you want to save of open file please open terminal and run:
+Linux Mint has weird behavior regarding visual style settings for Qt applications. To resolve font issues and avoid crashes of Stellarium when you want to save of open files please open a terminal and run:
 ```
 echo "export QT_QPA_PLATFORMTHEME=gtk3" >> ~/.profile
 ```
@@ -40,7 +40,7 @@ If you want to see Mint's GTK3+ style for file dialogs then you need to install 
 ```
 apt install qt5-gtk-platformtheme
 ```
-Please do logout/login operation after changes or reboot the operating system to apply them.
+Please do logout/login operation after these changes or reboot the operating system to apply them.
 
 ===OpenSSL problems in the Logfile, missing HiPS Surveys, cannot download additional star catalogs (Windows)===
 
@@ -85,7 +85,7 @@ Stellarium currently does not account for aberration of light. This causes a sli
 Constellation lines and artwork are not internationally standardized. Stellarium has its own default version of the line art which is close, but not necessarily identical to that found in other popular sources. This is not an error. Some particular versions are available in the sky cultures settings. 
 
 ===My local language isn't complete, or some terms are incorrect===
-Translations in Stellarium are a community effort, so it is possible that a local translator started the project, but never finished it, or didn't find help with some specific words.  You can help us here: https://www.transifex.com/stellarium/stellarium/dashboard/  Translation tips are on this page: [[Translation of Stellarium]] 
+Translations in Stellarium are a community effort, so it is possible that a local translator started the project, but never finished it, or didn't find some specific words.  You can help us here: https://www.transifex.com/stellarium/stellarium/dashboard/  Translation tips are on this page: [[Translation of Stellarium]] 
 
 ===Unsigned installer: Dangerous to Download? Malware?===
 
