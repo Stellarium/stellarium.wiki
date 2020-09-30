@@ -177,7 +177,7 @@ On Linux, you more likely are using bash:
    echo 'export QT_SCREEN_SCALE_FACTORS="1.5;1.0"' >> ~/.bashrc
 
 The numbers depend on actual screen resolutions and the OS's screen order.
- 
+
 ===Netbook with only 1024x600 screen===
 https://github.com/Stellarium/stellarium/issues/127
 
@@ -195,10 +195,17 @@ There may be a screen driver setting that allows setting 768 lines which are the
 
 Note that this only (un-)distorts the projected sky, not any GUI panels. These will still require their pixel sizes, which is often a bit more than 600 lines, but the program thinks it is running in 768 lines and the panels should now fit. Legibility of some labels may suffer a bit, though.
 
+===X11 tricks on a small screen===
+
+On Linux, sometimes you can even still use an 800×600 screen by scaling the desktop e.g. to 1200×900:
+    xrandr --output HDMI-1 --scale 1.5x1.5
+To reset after running Stellarium, run
+    xrandr --output HDMI-1 --scale 1x1
+
 ===Windows GUI scaling===
 https://github.com/Stellarium/stellarium/issues/1301
 
-Users's preferences vary widely in the zoo of screen sizes and operating systems out there. 
+Users' preferences vary widely in the zoo of screen sizes and operating systems out there. 
 
 Since version 0.20.3 Stellarium's start menu group contains a link to start the program 200% scaled. This is OK for 4k screens if your screen scaling settings are otherwise at 100%. If you use screen scaling from the Windows system settings, Stellarium should adhere to these settings, and may appear too large if used on a 1920x1080 screen. 
 
