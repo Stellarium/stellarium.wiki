@@ -194,3 +194,21 @@ There may be a screen driver setting that allows setting 768 lines which are the
  core.setViewportStretch(600/768);
 
 Note that this only (un-)distorts the projected sky, not any GUI panels. These will still require their pixel sizes, which is often a bit more than 600 lines, but the program thinks it is running in 768 lines and the panels should now fit. Legibility of some labels may suffer a bit, though.
+
+===Windows GUI scaling===
+https://github.com/Stellarium/stellarium/issues/1301
+
+Users's preferences vary widely in the zoo of screen sizes and operating systems out there. 
+
+Since version 0.20.3 Stellarium's start menu group contains a link to start the program 200% scaled. This is OK for 4k screens if your screen scaling settings are otherwise at 100%. If you use screen scaling from the Windows system settings, Stellarium should adhere to these settings, and may appear too large if used on a 1920x1080 screen. 
+
+If you really need global scaling and get into trouble, you may try the following:
+
+In your start menu, you find a program group "Stellarium". Inside, there is a link "Stellarium (scale 200%)". Right-click this link, say "More-->Open location" (or similar).
+
+Make a copy of this link, name it e.g. "Stellarium (75%)". Then right-click: "Properties". See the command line:
+    "C:\Program Files\Stellarium\stellarium.exe" --scale-gui 2.0 -platform windows:altgr
+Edit this to read:
+    "C:\Program Files\Stellarium\stellarium.exe" --scale-gui 0.75 -platform windows:altgr
+
+Then launch this new link and see if scaling appears OK now.
