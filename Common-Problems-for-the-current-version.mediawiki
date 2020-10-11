@@ -4,6 +4,13 @@ Problems with older versions are described here: https://github.com/Stellarium/s
 
 ==Recent issues==
 
+===Cannot build, out of memory while building with Qt5.15===
+The lconvert translation tool in Qt5.15 and Qt5.15.1 shows abnormal behaviour and uses several gigabytes of memory while translating a file with about 15.000 strings (2.5MB) While 64-bit computers with enough memory (~16GB+extra virtual memory?) still can build it (https://github.com/Stellarium/stellarium/issues/1131) 32-bit builds even fail (https://github.com/Stellarium/stellarium/issues/1291).
+
+A preliminary workaround is limiting translation processes to 1 or 2 threads (make -j2 -- a shame in time of multi-core CPUs!), or simply staying at earlier versions of Qt.
+
+This is unfortunately out of our hands, but will hopefully be fixed at https://bugreports.qt.io/browse/QTBUG-87010.
+
 ===OpenGL problems with Intel Graphics===
 
 Some users report severe problems running OpenGL mode with with Intel graphics, starting in May 2020. 
