@@ -4,6 +4,14 @@ Problems with older versions are described here: https://github.com/Stellarium/s
 
 ==Recent issues==
 
+===The webcam activates when I start Stellarium===
+
+(October 15, 2020) https://sourceforge.net/p/stellarium/discussion/278769/thread/0f92fa33df
+
+The latest GeForce drivers include an update to the GeForce Experience software and in the Settings the "IN-GAME OVERLAY" is enabled by default. When Stellarium launches, activating the GPU appears to trigger GeForce Experience to think it's a game and activates the In-Game Overlay which uses the webcam.
+
+Disabling the In-Game Overlay fixes the issue.
+
 ===Cannot build, out of memory while building with Qt5.15===
 The lconvert translation tool in Qt5.15 and Qt5.15.1 shows abnormal behaviour and uses several gigabytes of memory while translating a file with about 15.000 strings (2.5MB) While 64-bit computers with enough memory (~16GB+extra virtual memory?) still can build it (https://github.com/Stellarium/stellarium/issues/1131) 32-bit builds even fail (https://github.com/Stellarium/stellarium/issues/1291).
 
