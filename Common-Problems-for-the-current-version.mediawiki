@@ -17,7 +17,7 @@ The lconvert translation tool in Qt5.15 and Qt5.15.1 shows abnormal behaviour an
 
 A preliminary workaround is limiting translation processes to 1 or 2 threads (make -j2 -- a shame in time of multi-core CPUs!), or simply staying at earlier versions of Qt.
 
-This is unfortunately out of our hands, but will hopefully be fixed at https://bugreports.qt.io/browse/QTBUG-87010.
+This is unfortunately out of our hands, but was fixed at https://bugreports.qt.io/browse/QTBUG-87010. We expect no such problems with Qt5.15.2.
 
 ===OpenGL problems with Intel Graphics===
 
