@@ -101,6 +101,10 @@ Also, downloading more stars is not possible. After some timeout, nothing happen
 
 We have received a hint (many thanks!) that we had implemented a sign error from one of our source papers. Until version 0.20.2 this causes a slight error in positions which is usually negligible, except when it comes to the exact times of seasons' beginnings. The fix brought us to within seconds of "official" sources. 
 
+===When I raise the altitude of my location, why does the landscape not move down?===
+
+The landscape image is configured to a particular location. The image does not reveal the distance to features in the landscape or along the horizon, and therefore we cannot simulate what happens if you ride a balloon. To configure a high-altitude location, just do a proper panorama as described in the User Guide, chapter 7.
+
 ===Constellation Lines do not match those in my atlas===
 
 Constellation lines and artwork are not internationally standardized. Stellarium has its own default version of the line art which is close, but not necessarily identical to that found in other popular sources. This is not an error. Some particular versions are available in the sky cultures settings. 
