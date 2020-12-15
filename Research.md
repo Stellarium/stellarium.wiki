@@ -29,7 +29,7 @@ Please see the Guide, Appendix F, for important notes and possible pitfalls to a
 We know about some shortcomings which we would very much like to move from here to the "solved" list above: 
 
 - Proper motion of stars does not take radial velocity into account. Also, binary stars seem to fly apart because the individual stars' proper motions are extrapolated without taking into account their orbit around a common center of gravity. Therefore, a handful of bright stars like Toliman, Sirius, Arcturus or Vega seem to have a wrong position in the remote past (or future). A new star catalog (also updated with Gaia data) and new procedures should resolve this.
-- Aberration correction is not done yet, causing a positional mismatch for the planets in the order of a few arcseconds.
+- Aberration correction is not done yet, causing a positional mismatch for the stars in the order of a few arcseconds. Planet positions are corrected by light time, this should solve the problem here. Seasons' beginnings seem to be correct as of V0.20.3.
 - Planet axes and rotation (apart from Earth) are modeled as constant. Most notably, the Moon shows parts of its back in antiquity.
 - Scenery3D only models a piece of landscape on a tangential plane. Earth curvature correction and adaptive meridian convergence correction would be required for models larger than a few km.
 
