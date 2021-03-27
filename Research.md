@@ -19,8 +19,10 @@ The situation is in the process of change, and some milestones can be seen:
 - V0.14 uses an advanced model for precession and nutation. 
 - V0.15 and later can use the NASA/JPL DE430/431 solutions with planetary positions for years -13,000 to +17,000. 
 - V0.16.1 allows time-triggered visibility changes in 3D sceneries. 
+- V0.20.3 seasons' beginnings on par with "official" sources
+- V0.21.0 Accurate planet axes (IAU WGCCRE models), e.g. Lunar rotation/Libration data, central meridians of the planets, albedo-corrected magnitudes for Mars, ... 
 
-We are pretty confident that Stellarium's accuracy is largely comparable to other good software, but have not done decisive critical testing. If you are able to help, feel invited to contact us.
+We are pretty confident that Stellarium's accuracy is largely comparable to other good software, but have not done weeks of decisive critical testing. If you are able to help, feel invited to contact us.
 
 Please see the Guide, Appendix F, for important notes and possible pitfalls to avoid in your historical research. 
 
@@ -29,10 +31,12 @@ Please see the Guide, Appendix F, for important notes and possible pitfalls to a
 We know about some shortcomings which we would very much like to move from here to the "solved" list above: 
 
 - Proper motion of stars does not take radial velocity into account. Also, binary stars seem to fly apart because the individual stars' proper motions are extrapolated without taking into account their orbit around a common center of gravity. Therefore, a handful of bright stars like Toliman, Sirius, Arcturus or Vega seem to have a wrong position in the remote past (or future). A new star catalog (also updated with Gaia data) and new procedures should resolve this.
-- Aberration correction is not done yet, causing a positional mismatch for the stars in the order of a few arcseconds. Planet positions are corrected by light time, this should solve the problem here. Seasons' beginnings seem to be correct as of V0.20.3.
-- Planet axes and rotation (apart from Earth) are modeled as constant. Most notably, the Moon shows parts of its back in antiquity.
+- Aberration correction is not done yet, causing a positional mismatch for the stars in the order of a few arcseconds. 
 - Scenery3D only models a piece of landscape on a tangential plane. Earth curvature correction and adaptive meridian convergence correction would be required for models larger than a few km.
 
-Further reading: OLD WIKI PAGE at http://stellarium.sourceforge.net/wiki/index.php/Research
+### Further reading: 
+
+- OLD WIKI PAGE at http://stellarium.sourceforge.net/wiki/index.php/Research
+- Reference paper: Journal of Skyscape Archaeology 2021, https://doi.org/10.1558/jsa.17822
 
 TODO: Move content from there.
