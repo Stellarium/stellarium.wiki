@@ -26,6 +26,7 @@ Some users report severe problems running OpenGL mode with with Intel graphics, 
 * https://github.com/Stellarium/stellarium/issues/1114
 * https://github.com/Stellarium/stellarium/issues/1124
 * https://github.com/Stellarium/stellarium/issues/1129
+* https://github.com/Stellarium/stellarium/issues/1712
 
 ANGLE mode works well. 
 
