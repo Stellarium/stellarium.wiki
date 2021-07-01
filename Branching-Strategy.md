@@ -10,8 +10,6 @@ git commit
 git push --set-upstream origin my-new-feature-branch
 ```
 
-* Maintenance branches, named after the stable release series e.g. "0.15". They are used to maintain older series of Stellarium, mostly to fix bugs
-
 # Try to keep a linear git history on master
  * merge commits to master should be avoided. Rebase your feature branches before pushing them to master
  * some branches take long to develop. Rebase them occasionally to let them "grow out of the current master".
