@@ -112,6 +112,14 @@ Also, downloading more stars is not possible. After some timeout, nothing happen
 
 
 ==Common Questions==
+===Asteroid positions inaccurate===
+
+The orbital elements for asteroids (minor planets) and comets are valid for some limited time only. If you are interested in observing them, you should regularly (2-4x/year) use the Solar System Editor plugin to update to the latest orbital elements.
+
+===Comet missing===
+
+Orbital elements for newly discovered comets need to be added with the Solar System Editor plugin, and elements for existing comets may need frequent updates: Stellarium does not simulate orbital changes caused by gravitational perturbations by the planets or nongravitational effects like outgassing.
+
 ===Seasons' Beginnings are wrong by a few minutes===
 
 We have received a hint (many thanks!) that we had implemented a sign error from one of our source papers. Until version 0.20.2 this causes a slight error in positions which is usually negligible, except when it comes to the exact times of seasons' beginnings. The fix brought us to within seconds of "official" sources. 
