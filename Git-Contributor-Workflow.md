@@ -68,12 +68,21 @@ Note: if you need to submit several unrelated changes, you have to start from th
 
 (Note to ourselves)
 
-See the [progit.pdf book](https://git-scm.com/book/en/v2), Ed v2 (2017), page 173? for setting up your Git repository for proper testing before merge. Then
+For proper testing pull requests before merge you may change the setting up your Git repository to use simple command, similar:
 
 ```
 git checkout pr/567
 ```
 
+To get this behavior please open file `.git/config` in the Git repository and edit the section `[remote  "origin"]`. For Stellarium developers it should be:
+```
+[remote "origin"]
+	url = git@github.com:Stellarium/stellarium.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+	fetch = +refs/pull/*/head:refs/remotes/origin/pr/*
+```
+
 There is no need to clone contributors' repos; essence is to ingest the PR branches.
 
+See the page 173 in ["Pro Git" book](https://git-scm.com/book/en/v2) for details.
  
