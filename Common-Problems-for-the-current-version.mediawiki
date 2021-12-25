@@ -65,6 +65,11 @@ sudo strip --remove-section=.note.ABI-tag /usr/lib/x86_64-linux-gnu/libQt5Core.s
 
 On some Linux systems with some NVidia GPUs the daylight sky appears pink. Using the proprietary binary driver from NVidia seems to solve this issue.
 
+===Cannot see some system GUI dialogs on Ubuntu MATE 20.04LTS===
+The color selection and path selection dialogs may not initialize properly on Ubuntu MATE. To resolve, please open a terminal and run:
+```
+echo "export QT_QPA_PLATFORMTHEME=xcb" >> ~/.profile
+```
 ===Crash of Stellarium on Linux Mint when opening or saving files===
 
 Linux Mint has weird behavior regarding visual style settings for Qt applications. To resolve font issues and avoid crashes of Stellarium when you want to save of open files please open a terminal and run:
