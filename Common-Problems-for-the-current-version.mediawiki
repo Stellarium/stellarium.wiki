@@ -20,7 +20,15 @@ A preliminary workaround is limiting translation processes to 1 or 2 threads (ma
 This is unfortunately out of our hands, but was fixed at https://bugreports.qt.io/browse/QTBUG-87010. We expect no such problems with Qt5.15.2.
 
 ===OpenGL problems with Intel Graphics===
+====Linux====
+* https://github.com/Stellarium/stellarium/issues/2127
+* https://github.com/Stellarium/stellarium/issues/2077
 
+A workaround was described in #2127: Disable Intel GPU for now. Launch Stellarium with 
+```
+LIBGL_ALWAYS_SOFTWARE=1 stellarium
+```
+====Windows 10====
 Some users report severe problems running OpenGL mode with with Intel graphics, starting in May 2020. 
 
 * https://github.com/Stellarium/stellarium/issues/1114
