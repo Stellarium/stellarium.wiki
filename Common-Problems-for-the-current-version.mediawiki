@@ -28,6 +28,11 @@ A workaround was described in #2127: Disable Intel GPU for now. Launch Stellariu
 ```
 LIBGL_ALWAYS_SOFTWARE=1 stellarium
 ```
+
+Another hint from the same thread: If you have a secondary nVidia GPU in the laptop, i.e. PRIME, you can also work around the issue by running it using that. E.g. on Manjaro I can do:
+```
+prime-run stellarium
+```
 ====Windows 10====
 Some users report severe problems running OpenGL mode with with Intel graphics, starting in May 2020. 
 
