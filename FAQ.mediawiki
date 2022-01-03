@@ -190,9 +190,61 @@ Use a browser to navigate to this file with a URL with the scheme "file:///...".
 
 
 ==Common problems with Older Versions==
+
+===Seasons' Beginnings are wrong by a few minutes (Versions 0.20.2 and older)===
+
+We have received a hint (many thanks!) that we had implemented a sign error from one of our source papers. Until version 0.20.2 this causes a slight error in positions which is usually negligible, except when it comes to the exact times of seasons' beginnings. The fix brought us to within seconds of "official" sources. 
+
+===Unsigned installer: Dangerous to Download? Malware? (Before V0.20)===
+
+Some operating systems, web browsers or malware protection systems claim that downloading or installing Stellarium may be dangerous because the publisher is unknown, or the installer has not been signed with some security certificate.
+
+Apart from addictively stealing your time observing Stellarium's sky rendition, Stellarium is not dangerous and should not harm anything or anybody (but please read the GPL disclaimer about no guarantee or non-fitness for particular purposes etc.). The browser or install warning panel should offer some way to accept this warning and continue the download or installation if you are comfortable.
+
+Since February 15, 2020, the Windows beta installer, and since version 0.20.0, the Windows installers are signed by a certificate from 'SignPath Foundation'. We hope this will soon be accepted by the SmartScreen security check. 
+Currently, you need to allow them to run once to add Stellarium (with publisher: SignPath Foundation) into the system's white list. 
+
+Likewise, the Mac version has been signed. 
+
+However, make sure to download Stellarium from stellarium.org, github.com, launchpad.net or sourceforge.net, and not some repackaged installation from freeware sites which may pack extra software or adware into their own installers or wrap our ready-made package into "safe downloader apps" (which usually add adware) or may change browser settings (change default browser, modify default search engine, ...) or other things you don't want and we cannot control.
+
+And DO NOT PURCHASE STELLARIUM OR ITS USER GUIDE FROM EBAY OR AMAZON. Whoever sells the desktop version or a printed copy of the User Guide is taking your money without contributing a single line of code to this project.
+
+
 ===Version 0.16/0.17/0.18===
 * V0.16/0.17: https://answers.launchpad.net/stellarium/+faq/2910
 
+====OpenSSL problems in the Logfile, missing HiPS Surveys, cannot download additional star catalogs (Windows)====
+
+Solved after #260; repeated #269, #270, #533
+
+0.18 series: If you want to configure HiPS surveys and the solar system objects list is empty, the logfile may show errors around
+```
+  qt.network.ssl: QSslSocket: cannot resolve TLSv1_1_client_method
+  qt.network.ssl: QSslSocket: cannot resolve TLSv1_2_client_method
+  qt.network.ssl: QSslSocket: cannot resolve TLSv1_1_server_method
+  qt.network.ssl: QSslSocket: cannot resolve TLSv1_2_server_method
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CONF_CTX_new
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CONF_CTX_free
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CONF_CTX_set_ssl_ctx
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CONF_CTX_set_flags
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CONF_CTX_finish
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CONF_cmd
+  qt.network.ssl: QSslSocket: cannot resolve SSL_select_next_proto
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CTX_set_next_proto_select_cb
+  qt.network.ssl: QSslSocket: cannot resolve SSL_get0_next_proto_negotiated
+  qt.network.ssl: QSslSocket: cannot resolve SSL_set_alpn_protos
+  qt.network.ssl: QSslSocket: cannot resolve SSL_CTX_set_alpn_select_cb
+  qt.network.ssl: QSslSocket: cannot resolve SSL_get0_alpn_selected
+```
+
+Also, downloading more stars is not possible. After some timeout, nothing happens. 
+
+2 solutions:
+
+* You need to install OpenSSL libraries e.g. from https://slproweb.com/products/Win32OpenSSL.html or elsewhere. (This site is not related to Stellarium.) Install at least the 32bit Lite package of OpenSSL version 1.0.2, NOT 1.1.0. Then compile Stellarium yourself.
+
+* Builds from 2018-08-26 and later have solved this by including the OpenSSL 1.0.2 library in the package.
 
 ====Lunar eclipse 2018-01-31 crashes (V0.17.0)====
 Reported in #63, #66, #92, #93, #94, #95, #98. Solved after #63.
@@ -228,8 +280,6 @@ Hardware requirements have not changed since V0.13 (see [[FAQ#Common_problems_wi
 
 For old computers, we keep a branch of the last series based on Qt4 still alive. Please use version 0.12.9. It included a few backports for important new features, but please note that this old version does not receive much focus.
 
-If you are new to Stellarium and are in doubt that something may not work as expected, please see [[FAQ#Common_problems_with_version_0.13|Common problems with 0.13]]) and [[FAQ#Common_problems_with_version_0.14/0.15|Common problems with 0.14/0.15]]).
-
 ==== macOS problems====
 We received reports about slowdown of Mac systems compared to 0.15.0. We do however not have enough qualified reports to identify the problem or identify a group of affected systems (e.g. GPU hardware families).
 
@@ -241,6 +291,7 @@ One more detailed report has indicated that only trackpad interaction is slow wh
 ===="Get location from Network" fails====
 Since spring of 2018 the location service has changed in a way that unfortunately leads to a crash in the 0.15 series. Later versions are at least robust enough to record the problem in the logfile. Update to version 0.18 or later, or remember not to use this function.
 
+2021: It appears that in some regions of this planet the functionality is inhibited by governmental network authorities.
 
 ====General graphics issues====
 Hardware requirements have not changed since V0.13 (see [[FAQ#Common_problems_with_version_0.13|Common problems with 0.13]]).
@@ -420,7 +471,7 @@ Every couple of weeks we receive a request by somebody expressing what he would 
 
 Some wishes cleary reflect the wish of a single user for one particular research question or application. Others may be nice extensions geared towards more users. Others contradict Stellarium's prime use as pretty simulation of the real terrestrial night sky.
 
-Apparently some of you misunderstand the way this free and open-source software is being developed. This is no company, and the few volunteer developers so far mostly work in their spare time on Stellarium. (Donations go into supporting infrastructure, web hosting etc.) Therefore we have no fear of "losing customers" or "losing market share" when some feature is not being included the way you would like to have it. If you prefer Program X, please use it. If program Y is better suited for some job than Stellarium currently is, it is only sane to use Program Y instead of waiting for Stellarium to add all features of Program Y. The fastest way to get some feature into Stellarium, especially particular hardware support for expensive telescopes, is to implement it yourself. 
+Apparently some of you misunderstand the way this free and open-source software is being developed. This is no company, and the few volunteer developers so far mostly work in their spare time on Stellarium. (Donations go into supporting infrastructure, web hosting etc.) Therefore we have no fear of "losing customers" or "losing market share" when some feature is not being included the way you would like to have it. If you prefer Program X, please use it. If program Y is better suited for some job than Stellarium currently is, it is only sane to use Program Y instead of waiting for *somebody* to add all features of Program Y to Stellarium. The fastest way to get some feature into Stellarium, especially particular hardware support for expensive telescopes, is to implement it yourself. 
 
 Understand the license:
   This program is distributed in the hope that it will be useful,
