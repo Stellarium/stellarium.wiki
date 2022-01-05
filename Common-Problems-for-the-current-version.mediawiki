@@ -33,6 +33,8 @@ Another hint from the same thread: If you have a secondary nVidia GPU in the lap
 ```
 prime-run stellarium
 ```
+
+Or you can build the Mesa library with a patch, as described in #2077.
 ====Windows 10====
 Some users report severe problems running OpenGL mode with with Intel graphics, starting in May 2020. 
 
