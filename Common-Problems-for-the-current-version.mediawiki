@@ -108,6 +108,10 @@ The orbital elements for asteroids (minor planets) and comets are valid for some
 
 Orbital elements for newly discovered comets need to be added with the Solar System Editor plugin, and elements for existing comets may need frequent updates: Stellarium does not simulate orbital changes caused by gravitational perturbations by the planets or nongravitational effects like outgassing.
 
+===I have the latest multicore/gaming computer. Still, the program runs slowly.===
+
+If you have loaded thousands of solar system objects (Minor Bodies: asteroids, comets, ...), the simulation engine will appear to run slowly. Also the AstroCalc dialog may appear unresponsive at times. Try to only load the objects you really need. Use the SolarSystemEditor plugin to review and clean out your ssystem_minor.ini file. 
+
 ===When I raise the altitude of my location, why does the landscape not move down?===
 
 The landscape image is configured to a particular location. The image does not reveal the distance to features in the landscape or along the horizon, and therefore we cannot simulate what happens if you ride a balloon. To configure a high-altitude location, just do a proper panorama as described in the User Guide, chapter 7.
