@@ -4,6 +4,17 @@ Problems with older versions are described here: https://github.com/Stellarium/s
 
 ==Recent issues==
 
+===ANGLE mode switch ignored (Windows, 0.22)===
+https://github.com/Stellarium/stellarium/issues/2471
+
+On some installations of 0.22.[01] the links that should call the program in ANGLE mode are ignored, and the (probably problematic) OpenGL mode is used. The logfile can be checked. Calling with ANGLE would show something like
+
+```
+OpenGL supported version:  "OpenGL ES 2.0 (ANGLE 2.1.99f075dade7c)"
+```
+
+If your hardware requires ANGLE, please set the necessary environment variables as described in the User Guide, section 6.2.2. 
+
 ===The webcam activates when I start Stellarium===
 
 (October 15, 2020) https://sourceforge.net/p/stellarium/discussion/278769/thread/0f92fa33df
