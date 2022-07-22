@@ -86,3 +86,6 @@ There is no need to clone contributors' repos; essence is to ingest the PR branc
 
 See the page 173 in ["Pro Git" book](https://git-scm.com/book/en/v2) for details.
  
+
+## Debugging
+Use the debugger in QtCreator if necessary. If symbols are listed as "inaccessible", check to switch off "Python dumper" in (Tools > Options > Debugger > CDB Tab > Use Python dumper). See [Qt forum](https://forum.qt.io/topic/92938/qt-creator-debugging-the-values-of-all-composite-type-variables-in-locals-and-expressions-are-not-accessible/8)
