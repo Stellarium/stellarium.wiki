@@ -9,6 +9,7 @@ For Raspberry OS ("bullseye", 2021), you must
 
 For the previous Raspbian ("Buster", 2019), just 
  - activate the "OpenGL Driver" in <code>raspi-config</code>, Advanced options, Full KMS. 
+ - Add drm headers: <code>sudo apt install libdrm-dev</code>
  - follow the building instructions for Linux.
 
 For previous Raspbian ("Stretch" as of early 2018), you must 
@@ -24,6 +25,8 @@ http://www.raspberryconnect.com/gamessoftware/item/314-trying_out_opengl_on_rasp
 2019-08: Ubuntu Mate 18.04.2 LTS also works. However, the arm64 version seems not yet polished. Stellarium shows nice 8-14fps in 1680x1050 but frequently crashes. 
 
 2021-11: Ubuntu Mate 20.04 LTS on RPi3B+ installed, but never really made it to the desktop.  
+
+2022-07: Ubuntu Mate 22.04 LTS on RPi4 (4GB) installed. Compiles with Qt6 and runs. (Follow Linux instructions.)
 
 
 ## First Impressions, Limitations
@@ -69,7 +72,7 @@ On an aarch64 build, we found (#940) you need to convince MESA to run without is
 
 
 
-## Building the external libraries (for Raspbian "Stretch" only!)
+## Building the external libraries (for the obsolete Raspbian "Stretch" only!)
 
 The following instructions which are required for Raspbian "Stretch" have been taken from Eric Anholt's site ([[https://github.com/anholt/mesa/wiki/VC4-complete-Raspbian-upgrade]]) on February 24, 2018. Fortunately we don't need to build a new kernel!  
 
