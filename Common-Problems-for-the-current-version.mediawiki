@@ -67,12 +67,6 @@ Further notes:
 
 Do any of these Intel driver version numbers make sense? 
 
-
-===ANGLE mode broken in version 0.20.0 (Windows)===
-
-Some change in the underlying Qt framework seems to have broken our ANGLE mode in this version.  For a fallback of the fallback, you can still run 0.20.0 in MESA mode.  
-UPDATE: Fixed in later versions.
-
 ===Qt5 library not found on WSL Ubuntu 20.04 LTS===
 
 Running Stellarium (with some X11 server like Xming) on Windows Subsystem for Linux with Ubuntu 20.04 LTS may show an error like:
