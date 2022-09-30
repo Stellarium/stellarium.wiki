@@ -58,26 +58,27 @@ With these settings, the logfile will have the required details to identify many
 ==Installing Stellarium==
 
 ===What are Stellarium's system requirements?===
-A graphics card capable of rendering OpenGL 3.1. Stellarium is also fairly processor intensive, so you will get higher framerates with faster processors. Any reasonably recent computer should be able to run Stellarium. Furthermore your computer should be running a Linux, Windows or macOS operating system.
+A graphics card capable of rendering OpenGL 2.1. Stellarium is also fairly processor intensive, so you will get higher framerates with faster processors. Any reasonably recent computer should be able to run Stellarium. Furthermore your computer should be running a Linux, Windows or macOS operating system.
 
-System requirements for version 0.19.2:
+System requirements for version 1.0:
 
 '''Minimal'''
 * Linux/Unix; Windows 7 and above (still on XP? Try the "0.19.0 classic" version!); OS X 10.12.0 and above
-* 3D graphics card which supports OpenGL 3.1
+* 3D graphics card which supports OpenGL 2.1
 * 512 MiB RAM
-* 400 MiB on disk
+* 600 MiB on disk
 * Keyboard and Mouse
 
 '''Recommended'''
-* Linux/Unix; Windows 7 and above; OS X 10.12.0 and above
+* 64-bit operating system
+* Linux/Unix; Windows 10 and later; macOS 11.0 "Big Sur" and later
 * 3D graphics card which supports OpenGL 3.3 and above
 * 1 GiB RAM or more
 * 1.5 GiB on disk
 * Keyboard and Mouse
 
 ===How do I install Stellarium?===
-For Windows users, run the downloaded file &quot;stellarium-0.19.2-win64.exe&quot; (or similar) and follow the instructions.
+For Windows and Mac users, download an installer package from https://stellarium.org and follow the instructions.
 For Linux users, the easiest is to find a pre-compiled package for your distribution.
 
 For Ubuntu we provide a package repository with the latest stable releases. Open a terminal and type:
@@ -86,9 +87,9 @@ For Ubuntu we provide a package repository with the latest stable releases. Open
  sudo apt-get update
  sudo apt-get install stellarium
 
-MacOSX users should download the dmg file, double click on it to open, the application is contained inside, drag the application to your Applications folder.
+MacOS users should download the dmg file, double click on it to open, the application is contained inside, drag the application to your Applications folder.
 
-But it is also possible to compile the program yourself. See instructions in this wiki. 
+But it is also possible to compile the program yourself. See instructions in BUILDING.md in the source code repository. 
 
 ===How do I uninstall Stellarium?===
 * For Windows users, uninstall Stellarium using the &quot;Add or Remove Programs&quot; applet in the Windows control panel.
@@ -124,6 +125,7 @@ Just installing a new version over an older version may leave some old files. Wh
 *Zooming on nebulas or planets is very interesting...
 *J slows down or reverses speed, L increases time speed, and K makes time return to normal speed.
 *Press the F1 key for help.
+*Read the Stellarium User Guide
 
 ===How do I change the default window size?===
 There is no GUI option specifying your default window size in the menu, in case you don't run fullscreen mode. Resize the window by dragging a lower corner (you must grab accurately!) and press "Save Settings" in the configuration window. Alternatively, you can open the config.ini file with a text editor, and find the screen_w and screen_h values. Set the numbers to the desired dimensions, save the file and restart Stellarium: enjoy the view!
@@ -136,7 +138,7 @@ On Windows, you can access it from your Start Menu, program group Stellarium.
 ===I don't read documentation. Where is that config.ini file you are always pointing to?===
 The Guide, chapter 5, tells you.
 
-BTW, you should read the documentation.
+BTW, you should read the documentation. It was written for you.
 
 ==Customization==
 
@@ -173,7 +175,7 @@ An explanation about how to enable the Solar System Editor plug-in in Stellarium
 4.1. If you are using 0.10.6, copy this URL to the "URL" box: 
   http://www.minorplanetcenter.net/iau/Ephemerides/Comets/Soft00Cmt.txt
 
-4.2. If you are using 0.11.0, just select "MPC's list of observable comets" from the bookmarks list.
+4.2. If you are using 0.11.0 or later, just select "MPC's list of observable comets" from the bookmarks list.
 
 5. Click the "Get orbital elements" button and wait for the file to be downloaded.
 
@@ -205,7 +207,7 @@ If you want to use screenshots for publications, videos, presentations etc., thi
 The README file in the program folder contains all known credits, references and special licenses for images and data.
 
 ==="There is no year 0", or "BC dates are a year out"===
-Stellarium 0.9.1 and later uses [http://en.wikipedia.org/wiki/Astronomical_year_numbering astronomical year numbering]. 
+Stellarium 0.9.1 and later uses [https://en.wikipedia.org/wiki/Astronomical_year_numbering astronomical year numbering]. 
 
 The conventional BC/AD (or BCE/CE) scheme has no year 0 because at the time of its creation, historians and chronologists were widely ignorant of the concept of the number zero, thus the year before 1 AD is 1 BC.  This makes arithmetic awkward, and for this reason astronomers often use a different scheme, referring to AD dates as a positive integer, and re-designating 1 BC/BCE as the year 0.  Thus:
 
@@ -226,16 +228,7 @@ The conventional BC/AD (or BCE/CE) scheme has no year 0 because at the time of i
 |}
 See also [https://en.wikipedia.org/wiki/Astronomical_year_numbering this brief explanation on Wikipedia] and an [https://web.archive.org/web/20130509055447/http://eclipse.gsfc.nasa.gov/SEhelp/dates.html old NASA article here].
 
-===USA Eclipse 2017===
-In case you want to use Stellarium to create contact time or visibility predictions for your observation location for the Total Solar Eclipse on August 21, 2017, please note:
 
-Stellarium was never planned to be a highly accurate eclipse predictor. Over the last few years Stellarium has become more accurate, but is still not perfect. Two slight inaccuracies in computation in versions prior to 0.16 quite strongly affected eclipse accuracy, in the order of 1 minute. In 0.16.0, we hope to have solved these two, and a few tests have shown only a few seconds of contact time difference between Stellarium and predictions found on websites dedicated to the eclipse of 2017.
-
-For all you die-hard XP users: this version (only the "classic" flavour) still even works on XP. Make sure to update graphics drivers though. A Geforce 9600 crashed with 335 drivers, but works with 340 drivers.
-
-Therefore we think Stellarium is now a pretty good tool also for illustrating TSE2017-08-21, but if you need utmost accuracy for contact times or durations, e.g. to pre-program camera timers, please get predictions from such dedicated websites as https://eclipse2017.nasa.gov/sites/default/files/interactive_map/index.html
-
-In any case, take care and protect your eyes from direct sunlight, and else, "Clear Skies" for your observations!
 
 ===Why don't you implement...===
 Every couple of weeks we receive a request by somebody expressing what he would like to have or like to see in Stellarium. Usually along the lines of "Program X has this feature, why not Stellarium?" or "It cannot be so difficult to have that feature" (giving very vague hints of things totally untrivial to solve properly).
