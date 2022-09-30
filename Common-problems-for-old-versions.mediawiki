@@ -1,5 +1,23 @@
 This is a collection of issues for obsolete versions of Stellarium. WE keep them here for historical purposes.
 
+===What are Stellarium's system requirements?===
+A graphics card capable of rendering OpenGL 3.1. Stellarium is also fairly processor intensive, so you will get higher framerates with faster processors. Any reasonably recent computer should be able to run Stellarium. Furthermore your computer should be running a Linux, Windows or macOS operating system.
+
+System requirements for version 0.19.2:
+
+'''Minimal'''
+* Linux/Unix; Windows 7 and above (still on XP? Try the "0.19.0 classic" version!); OS X 10.12.0 and above
+* 3D graphics card which supports OpenGL 3.1
+* 512 MiB RAM
+* 600 MiB on disk
+* Keyboard and Mouse
+
+'''Recommended'''
+* Linux/Unix; Windows 7 and above; OS X 10.12.0 and above
+* 3D graphics card which supports OpenGL 3.3 and above
+* 1 GiB RAM or more
+* 1.5 GiB on disk
+* Keyboard and Mouse
 
 ===ANGLE mode broken in version 0.20.0 (Windows)===
 
@@ -99,6 +117,17 @@ For old computers, we keep a branch of the last series based on Qt4 still alive.
 We received reports about slowdown of Mac systems compared to 0.15.0. We do however not have enough qualified reports to identify the problem or identify a group of affected systems (e.g. GPU hardware families).
 
 One more detailed report has indicated that only trackpad interaction is slow while mouse works as fast as it has worked previously. This helped to narrow the problem. It seems the problem has been largely improved in version 0.18.0.
+
+===USA Eclipse 2017===
+In case you want to use Stellarium to create contact time or visibility predictions for your observation location for the Total Solar Eclipse on August 21, 2017, please note:
+
+Stellarium was never planned to be a highly accurate eclipse predictor. Over the last few years Stellarium has become more accurate, but is still not perfect. Two slight inaccuracies in computation in versions prior to 0.16 quite strongly affected eclipse accuracy, in the order of 1 minute. In 0.16.0, we hope to have solved these two, and a few tests have shown only a few seconds of contact time difference between Stellarium and predictions found on websites dedicated to the eclipse of 2017.
+
+For all you die-hard XP users: this version (only the "classic" flavour) still even works on XP. Make sure to update graphics drivers though. A Geforce 9600 crashed with 335 drivers, but works with 340 drivers.
+
+Therefore we think Stellarium is now a pretty good tool also for illustrating TSE2017-08-21, but if you need utmost accuracy for contact times or durations, e.g. to pre-program camera timers, please get predictions from such dedicated websites as https://eclipse2017.nasa.gov/sites/default/files/interactive_map/index.html
+
+In any case, take care and protect your eyes from direct sunlight, and else, "Clear Skies" for your observations!
 
 ===Version 0.14/0.15===
 * V0.14/0.15: https://answers.launchpad.net/stellarium/+faq/2734
