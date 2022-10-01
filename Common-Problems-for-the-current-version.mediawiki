@@ -10,6 +10,14 @@ The advanced skylight model requires reasonably modern hardware. If you are runn
 
 On such computers you will not see the new skylight model. Performance will be better if you run version 0.22.3 which still provides ANGLE mode. 
 
+===Crash while calling OnlineQueries (Ubuntu 22.04)===
+
+Follow https://github.com/Stellarium/stellarium/issues/2548: The Qt6 configuration in Ubuntu seems to miss an important directory entry. While we cannot solve it, sysadmins may set a symbolic link:
+```
+sudo ln -s /usr/share /share
+```
+
+
 ==Recent pre-1.0 Issues==
 
 Try to update to overcome all of the following:
