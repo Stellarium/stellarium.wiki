@@ -1,4 +1,107 @@
-This is a collection of issues for obsolete versions of Stellarium. WE keep them here for historical purposes.
+This is a collection of issues for older and obsolete versions of Stellarium, pre-1.0. We keep them here for historical purposes.
+
+
+
+===ANGLE mode switch ignored (Windows, 0.22)===
+https://github.com/Stellarium/stellarium/issues/2471
+
+On some installations of 0.22.[01] the links that should call the program in ANGLE mode are ignored, and the (probably problematic) OpenGL mode is used. The logfile can be checked. Calling with ANGLE would show something like
+
+```
+OpenGL supported version:  "OpenGL ES 2.0 (ANGLE 2.1.99f075dade7c)"
+```
+
+If your hardware requires ANGLE, please set the necessary environment variables as described in the User Guide, section 6.2.2. 
+
+===The webcam activates when I start Stellarium===
+
+(October 15, 2020) https://sourceforge.net/p/stellarium/discussion/278769/thread/0f92fa33df
+
+The latest GeForce drivers include an update to the GeForce Experience software and in the Settings the "IN-GAME OVERLAY" is enabled by default. When Stellarium launches, activating the GPU appears to trigger GeForce Experience to think it's a game and activates the In-Game Overlay which uses the webcam.
+
+Disabling the In-Game Overlay fixes the issue.
+
+===Cannot build, out of memory while building with Qt5.15===
+The lconvert translation tool in Qt5.15 and Qt5.15.1 shows abnormal behaviour and uses several gigabytes of memory while translating a file with about 15.000 strings (2.5MB) While 64-bit computers with enough memory (~16GB+extra virtual memory?) still can build it (https://github.com/Stellarium/stellarium/issues/1131) 32-bit builds even fail (https://github.com/Stellarium/stellarium/issues/1291).
+
+A preliminary workaround is limiting translation processes to 1 or 2 threads (make -j2 -- a shame in time of multi-core CPUs!), or simply staying at earlier versions of Qt.
+
+This is unfortunately out of our hands, but was fixed at https://bugreports.qt.io/browse/QTBUG-87010. We expect no such problems with Qt5.15.2.
+
+===OpenGL problems with Intel Graphics===
+====Linux====
+* https://github.com/Stellarium/stellarium/issues/2127
+* https://github.com/Stellarium/stellarium/issues/2077
+
+A workaround was described in #2127: Disable Intel GPU for now. Launch Stellarium with 
+```
+LIBGL_ALWAYS_SOFTWARE=1 stellarium
+```
+
+Another hint from the same thread: If you have a secondary nVidia GPU in the laptop, i.e. PRIME, you can also work around the issue by running it using that. E.g. on Manjaro I can do:
+```
+prime-run stellarium
+```
+
+Or you can build the Mesa library with a patch, as described in #2077.
+====Windows 10====
+Some users report severe problems running OpenGL mode with with Intel graphics, starting in May 2020. 
+
+* https://github.com/Stellarium/stellarium/issues/1114
+* https://github.com/Stellarium/stellarium/issues/1124
+* https://github.com/Stellarium/stellarium/issues/1129
+* https://github.com/Stellarium/stellarium/issues/1712
+
+ANGLE mode works well. 
+
+Solution: https://sourceforge.net/p/stellarium/discussion/278769/thread/910ce2ec54
+
+The latest Intel(R) Graphics Driver: 27.20.100.8425 solves the problem.
+The only warnings: it is beta driver.
+
+Further notes: 
+* Win10 1909 and 2004, Intel HD 4600 with Driver 20.19.15.5126 (2020-01-21) OK
+* Win10 2004, Intel HD 4600 with Driver announced in the installer as 15.40.46.64.5144 (2020-05-15), which suddenly identifies as 20.19.15.5144 during installation: OK
+
+Do any of these Intel driver version numbers make sense? 
+
+===Qt5 library not found on WSL Ubuntu 20.04 LTS===
+
+Running Stellarium (with some X11 server like Xming) on Windows Subsystem for Linux with Ubuntu 20.04 LTS may show an error like:
+
+```
+stellarium: error while loading shared libraries: libQt5Core.so.5: cannot open shared object file: No such file or directory
+```
+
+The library exists however. Solution from https://stackoverflow.com/questions/63627955/cant-load-shared-library-libqt5core-so-5
+
+```
+sudo strip --remove-section=.note.ABI-tag /usr/lib/x86_64-linux-gnu/libQt5Core.so.5
+```
+
+===Pink sky in some Linux distributions===
+
+On some Linux systems with some NVidia GPUs the daylight sky appears pink. Using the proprietary binary driver from NVidia seems to solve this issue.
+
+===Cannot see some system GUI dialogs on Ubuntu MATE 20.04LTS===
+The color selection and path selection dialogs may not initialize properly on Ubuntu MATE. To resolve, please open a terminal and run:
+```
+echo "export QT_QPA_PLATFORMTHEME=xcb" >> ~/.profile
+```
+===Crash of Stellarium on Linux Mint when opening or saving files===
+
+Linux Mint has weird behavior regarding visual style settings for Qt applications. To resolve font issues and avoid crashes of Stellarium when you want to save of open files please open a terminal and run:
+```
+echo "export QT_QPA_PLATFORMTHEME=gtk3" >> ~/.profile
+```
+
+If you want to see Mint's GTK3+ style for file dialogs then you need to install an additional package (run in terminal):
+```
+apt install qt5-gtk-platformtheme
+```
+Please do logout/login operation after these changes or reboot the operating system to apply them.
+
+
 
 ===What are Stellarium's system requirements?===
 A graphics card capable of rendering OpenGL 3.1. Stellarium is also fairly processor intensive, so you will get higher framerates with faster processors. Any reasonably recent computer should be able to run Stellarium. Furthermore your computer should be running a Linux, Windows or macOS operating system.
