@@ -1,8 +1,18 @@
-If you are new to Stellarium: we were hosted at Launchpad until December of 2017 (https://launchpad.net/stellarium). There you can find notes about common problems found with slightly earlier versions of Stellarium. These include graphical problems with not-so-new computers or when you did not install current graphics card drivers.
+If you are new to Stellarium: we were hosted at Launchpad until December of 2017 (https://launchpad.net/stellarium). There you can find notes about common problems found with earlier versions of Stellarium. These include graphical problems with not-so-new computers or when you did not install current graphics card drivers.
 
-Problems with older versions are described here: https://github.com/Stellarium/stellarium/wiki/FAQ/#common-problems-with-older-versions
+Problems with even older versions are described here: https://github.com/Stellarium/stellarium/wiki/FAQ/#common-problems-with-older-versions
 
-==Recent issues==
+
+==Version 1.0==
+
+===ShowMySky problems===
+The advanced skylight model requires reasonably modern hardware. If you are running e.g. Windows 10 on an Intel Pentium P6100 without dedicated graphics card, graphics mode of version 1.0 (Qt6-based 1.22.3) will only be Mesa, which means all graphics is computed on the main processor. Further, Mesa may deliver Open GL3.0 support only. See the log file view in the Help panel! The ShowMySky (Bruneton) model requires OpenGL 3.3 support. 
+
+On such computers you will not see the new skylight model. Performance will be better if you run version 0.22.3 which still provides ANGLE mode. 
+
+==Recent pre-1.0 Issues==
+
+Try to update to overcome all of the following:
 
 ===ANGLE mode switch ignored (Windows, 0.22)===
 https://github.com/Stellarium/stellarium/issues/2471
