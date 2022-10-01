@@ -6,9 +6,14 @@ Problems with even older versions are described here: https://github.com/Stellar
 ==Version 1.0==
 
 ===ShowMySky problems===
+
+====Windows====
 The advanced skylight model requires reasonably modern hardware. If you are running e.g. Windows 10 on an Intel Pentium P6100 without dedicated graphics card, graphics mode of version 1.0 (Qt6-based 1.22.3) will only be Mesa, which means all graphics is computed on the main processor. Further, Mesa may deliver Open GL3.0 support only. See the log file view in the Help panel! The ShowMySky (Bruneton) model requires OpenGL 3.3 support. 
 
 On such computers you will not see the new skylight model. Performance will be better if you run version 0.22.3 which still provides ANGLE mode. 
+
+====Linux====
+Our ppa archive for Ubuntu currently does not include ShowMySky. We hope to include it in the next version. If you need it now, you must build Stellarium yourself. 
 
 ===Crash while calling OnlineQueries (Ubuntu 22.04)===
 
