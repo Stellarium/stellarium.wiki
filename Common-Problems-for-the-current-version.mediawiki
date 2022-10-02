@@ -9,7 +9,7 @@ Problems with even older versions are described here: https://github.com/Stellar
 The program options --angle-mode and --mesa-mode which are available as launch options in the Stellarium program group no longer work. If you need them, you must set environment variables as described in the User Guide, section 6.2.2. 
 
 ===Black Window (Windows/Intel)===
-Some Intel GPUs don't play well with Qt6 and just show a black window at program start. Use Qt5-based Stellarium 0.22.3 instead (https://github.com/Stellarium/stellarium/issues/2711)
+Some Intel GPUs don't play well with Qt6.3 which we have used for this release, and just show a black window at program start. Use Qt5-based Stellarium 0.22.3 instead (https://github.com/Stellarium/stellarium/issues/2711). It will be fixed in V1.1. 
 
 ===ShowMySky problems===
 
