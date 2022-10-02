@@ -6,7 +6,7 @@ Problems with even older versions are described here: https://github.com/Stellar
 ==Version 1.0==
 
 ===Black Window (Windows/Intel)===
-#2711: Some Intel GPUs don't play well with Qt6 and just show a black window at program start. Use Qt5-based Stellarium 0.22.3 instead.
+Some Intel GPUs don't play well with Qt6 and just show a black window at program start. Use Qt5-based Stellarium 0.22.3 instead (https://github.com/Stellarium/stellarium/issues/2711)
 
 ===ShowMySky problems===
 
