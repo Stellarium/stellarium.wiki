@@ -1,4 +1,4 @@
-Ideas for the [SOCIS 2021](https://socis.esa.int) (ESA Summer of Code in Space).
+Ideas for the [SOCIS 2023](https://socis.esa.int) (ESA Summer of Code in Space) or other externally sponsored programmes.
 
 ## Common requirements
 
@@ -25,4 +25,14 @@ Note that in one previous year's SOCIS initiated a Remote Control plugin which a
 
 **Contact**
 * IRC channel: #stellarium on Freenode
+* Mailing list: stellarium@googlegroups.com (See https://groups.google.com/forum/#!forum/stellarium for details)
+
+### Point Cloud Renderer
+The Scenery3D plugin is capable of rendering a geolocated OBJ model. Some 3D data (esp. from laser scanning) come in form of point clouds. It would be desirable to have another foreground 3D rendering option which can display some widely available open 3D point cloud format. Optimally, this should extend the Scenery3D and combine solid OBJ with point clouds. 
+
+**Knowledge Prerequisite:** C++, Qt, and some experience with Stellarium.
+
+**Mentor:** [Georg Zotti](https://github.com/gzotti) 
+
+**Contact**
 * Mailing list: stellarium@googlegroups.com (See https://groups.google.com/forum/#!forum/stellarium for details)
