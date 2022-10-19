@@ -202,7 +202,9 @@ Stellarium developers are not affiliated with Stellarium (Astronomy StarMap) for
 ===Can I use Stellarium screenshots in my book/website/calendar etc?===
 Probably.  
 
-If you want to use screenshots for publications, videos, presentations etc., this is fine in principle for non-profit productions if credit is given. However, some of the images and textures used by Stellarium are copyright by others, and may require separate attribution or copyright/use clarification with the original authors. There was a lengthy [http://sourceforge.net/p/stellarium/discussion/278769/thread/a8246348 discussion].
+If you want to use screenshots for publications, videos, presentations etc., this is fine in principle for non-profit productions if credit is given. However, some of the images and textures used by Stellarium, and especially the skyculture data, are copyright by others, and may require separate attribution or copyright/use clarification with the original authors. There was a lengthy [http://sourceforge.net/p/stellarium/discussion/278769/thread/a8246348 discussion].
+
+If you want to use a skyculture which is only under CC NC-ND license, it is your responsibility to seek written approval by the respective authors. Please respect this fair use principle. 
 
 The README file in the program folder contains all known credits, references and special licenses for images and data.
 
