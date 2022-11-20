@@ -29,16 +29,16 @@ Every few days we have a question along the lines of saying "I tried to install 
 
 What does such a message say to us?
 
-"I have some kind of computer, bought likely 1995-2019, consisting of some box with keyboard and screen, and some operating system that allows me to go online and download software. Some version of Stellarium does not work here."
+"I have some kind of computer, bought likely 2003-2022, consisting of some box with keyboard and screen, and some operating system that allows me to go online and download software. Some version of Stellarium does not work here."
 
 What do you think we can do with such a report? Yes, NOTHING! We have to ask for more information. This takes lots of our (spare) time and energy we could otherwise use for improving the software.
 
 Before reporting a crash, please read and understand FAQ "[[FAQ#Common_problems_with_version_0.13|Common Problems with Version 0.13]]", and update your graphics card drivers. If problems persist, continue.
 
 When reporting a crash, please list:
-* Platform and operating system: Windows (XP? Vista? 7? 8? 8.1? 10? 32bit? 64bit?), macOS (which?), Linux (which?)
+* Platform and operating system: Windows (7? 8? 8.1? 10? 11? 32bit? 64bit?), macOS (which?), Linux (which?)
 * What kind of graphics card do you have? Driver version?
-* Which version of Stellarium causes problems: NAME OF THE DOWNLOADED FILE or "built from sources at revision <9645> with Qt <version>(5.6, 5.9, 5.13?), <tools> (specify which: MinGW, MSVC2015/2017?), CLang, cmake/gcc/...? ANGLE or OpenGL?)"
+* Which version of Stellarium causes problems: NAME OF THE DOWNLOADED FILE or "built from sources at revision <9645> with Qt <version>(5.6, 5.9, 5.13, 6.2, 6.4?), <tools> (specify which: MinGW, MSVC2017/2019?), CLang, cmake/gcc/...? ANGLE or OpenGL?)"
 * The LOGFILE. From your program menu, there should be a link to "Last Run Log". Copy&Paste its contents.  If logfile is empty (i.e., crash is really immediately, very early at start), please say so.
 * If crash was not immediately at startup, actions that lead to it. (Keypress sequence, some scenario to reliably recreate the crash.)
 
