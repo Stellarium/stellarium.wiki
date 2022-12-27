@@ -3,7 +3,7 @@ If you are new to Stellarium: we were hosted at Launchpad until December of 2017
 Problems with even older versions are described here: https://github.com/Stellarium/stellarium/wiki/FAQ/#common-problems-with-older-versions
 
 
-==Version 1.0 and later==
+==Version 1.1 and later==
 
 ===Problems with TelescopeControl Plugin===
 
@@ -13,6 +13,7 @@ We have no hardware to test or fix your issues. To diagnose and fix, we need one
 
 It seems the Qt5-based builds work without issues. For now, please use those if you are affected. 
 
+==Version 1.0==
 ===ANGLE and Mesa modes (Windows)===
 The program options --angle-mode and --mesa-mode which are available as launch options in the Stellarium program group no longer work. If you need them, you must set environment variables as described in the User Guide, section 6.2.2. 
 
