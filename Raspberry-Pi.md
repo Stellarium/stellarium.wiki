@@ -2,7 +2,13 @@
 
 The Raspberry Pi is a very popular family of single-board computers for many kinds of programming experiments and hardware tinkering projects. A new open-source graphics driver has been created by Eric Anholt, which enables you to run Stellarium with hardware acceleration on the multi-core models 2 and 3. Don't expect a super computer, but you should get typically over 10 frames per seconds, which should be enough for many applications where you don't want to waste too much energy. (E.g. solar/battery powered observatory.) I get 18fps on a 1400x1050 screen with Satellites not shown. 
 
-**NOTE** https://github.com/Stellarium/stellarium/issues/550 indicates problems with texture memory which are out of our hands. You could attempt to reduce the size of the DSO (nebula) textures. Also, DSS and HiPS surveys are likely to fail for the same reasons.  
+**NOTE** https://github.com/Stellarium/stellarium/issues/550 indicates problems with texture memory on the model 3B(+) which are out of our hands. You could attempt to reduce the size of the DSO (nebula) textures. Also, DSS and HiPS surveys are likely to fail for the same reasons.  
+***UPDATE*** In version 23.1 there is a new option which you should add to your `config.ini`: 
+
+    [astro]
+    nebula_texture_decimation = 8
+
+A factor of 8 (or even 16) will make the DSO pictures more diffuse, but helps to conserve memory. DSS and HiPS are not affected and will still not work well, so just disable their buttons. 
 
 For Raspberry OS ("bullseye", 2021), you must
  - activate the "OpenGL Driver" in <code>raspi-config</code>, Advanced options, Full KMS. 
