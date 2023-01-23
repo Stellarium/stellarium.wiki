@@ -4,7 +4,7 @@
  1. Use `git status` often to check what branch you are on and see if you have any uncommitted changes.
 
 ## Preparing your fork
-Assuming you already have created your own [fork](https://help.github.com/articles/fork-a-repo/#fork-an-example-repository) and [cloned](https://help.github.com/articles/fork-a-repo/#step-2-create-a-local-clone-of-your-fork) it to your computer. Also, that you have configured the original Stellarium repository to `upstream` (see [Step 3](https://help.github.com/articles/fork-a-repo/#step-3-configure-git-to-sync-your-fork-with-the-original-spoon-knife-repository)):
+Assuming you already have created your own [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo#forking-a-repository) and [cloned](https://docs.github.com/en/get-started/quickstart/fork-a-repo#cloning-your-forked-repository) it to your computer. Also, that you have configured the original Stellarium repository to `upstream` (see [Step 3](https://docs.github.com/en/get-started/quickstart/fork-a-repo#configuring-git-to-sync-your-fork-with-the-upstream-repository)):
 
 ```
 git remote add upstream https://github.com/Stellarium/stellarium.git
