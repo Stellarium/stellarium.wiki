@@ -9,6 +9,10 @@ Problems with even older versions are described here: https://github.com/Stellar
 
 To run the new skylight model we need graphics cards with OpenGL 3.3 Core Profile. Some older models are not quite sufficient. Windows users can avoid the new skylight model by running Qt5-based builds, probable even in ANGLE mode. On Linux, you may be lucky by disabling your "desktop compositor". KWin allows this to be done automatically per-application using the "Configure Special Application Settings..." menu. However there are too many system variants to be able to provide detailed instructions. We can only hint that sometimes "disable compositor" is also called "disable desktop effects".
 
+===Screen flicker===
+
+Some users reported short screen blackouts (#3046). Try passing --single-buffer option to Stellarium (either from command line, or by editing its shortcut).
+
 ===Problems with TelescopeControl Plugin===
 
 We have a handful of reports indicating issues with the TelescopeControl plugin on Windows. Version 1.0 had a problem that prevented new connections. This is fixed, but 1.1 and 1.2 still show communication problems, COM port failures etc., or crashes when interacting with or switching between other programs. 
