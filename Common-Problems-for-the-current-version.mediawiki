@@ -19,7 +19,7 @@ We have a handful of reports indicating issues with the TelescopeControl plugin 
 
 We have no hardware to test or fix your issues. To diagnose and fix, we need one affected telescope user who is able to build the program him/herself and spend a few hours with diagnosing and fixing. This can be done also on bad nights. Reward possible! 
 
-It seems the Qt5-based builds work without issues. For now, please use those if you are affected. 
+It seems the Qt5-based builds work without issues. For now, please use those if you are affected. You find all builds here: https://github.com/Stellarium/stellarium/releases
 
 ==Version 1.0==
 ===ANGLE and Mesa modes (Windows)===
