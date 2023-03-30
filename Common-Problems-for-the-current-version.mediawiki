@@ -13,6 +13,14 @@ To run the new skylight model we need graphics cards with OpenGL 3.3 Core Profil
 
 Some users reported short screen blackouts (#3046). Try passing --single-buffer option to Stellarium (either from command line, or by editing its shortcut).
 
+===Problems with the Oculars Plugin===
+
+We have received reports that the arrow buttons in the top-right on-screen menu are missing, inhibiting switching between instruments. A while ago we introduced scalable arrow buttons. For whatever reason the setting may get lost and replaced by zero. Edit your modules/Oculars/oculars.ini and in the [General] section, add a line 
+```
+arrow_scale=150   
+```
+(Use a value in the range 100...250 for different sizes.) 
+
 ===Problems with TelescopeControl Plugin===
 
 We have a handful of reports indicating issues with the TelescopeControl plugin on Windows. Version 1.0 had a problem that prevented new connections. This is fixed, but 1.1 and 1.2 still show communication problems, COM port failures etc., or crashes when interacting with or switching between other programs. 
