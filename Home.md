@@ -40,7 +40,7 @@ There you can
 
 ### Summer of Code
 
- * ESA [[Summer of Code in Space 2021]] ?
+ * ESA [[Summer of Code in Space 2023]] ?
 
 ### Specific things you can do
 
@@ -53,6 +53,17 @@ There you can
 
 ### telescope control
  * A nice external tutorial to set up ASCOM telescopes: http://www.lightvortexastronomy.com/tutorial-setting-up-an-equatorial-mount-on-ascom-with-eqmod-stellarium-and-cartes-du-ciel.html
+
+### Stellarium on a boat ([#1913](https://github.com/Stellarium/stellarium/issues/1913))
+
+https://github.com/bareboat-necessities/lysmarine_gen/blob/master/install-scripts/8-apps/files/stellarium-augmented.sh
+
+And config:
+
+https://github.com/bareboat-necessities/lysmarine_gen/blob/master/install-scripts/8-apps/files/stellarium-config.ini
+
+Note that Azimuth 0 in Stellarium remote control API is South
+
 
 ### research and education
  * [[Research]]
