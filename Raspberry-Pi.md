@@ -38,8 +38,11 @@ http://www.raspberryconnect.com/gamessoftware/item/314-trying_out_opengl_on_rasp
 
 
 ## First Impressions, Limitations
-The new driver seems to work pretty well in many cases, but some hardware limitations persist (observed in ~2018)
+The new driver seems to work pretty well in many cases, but some hardware limitations persist (observed in ~2018-23)
 
+* The limited memory on Raspberry Pi 3 is the worst problem, causing most of the following. To be still useful, edit config.ini: add an entry 
+`astro/nebula_texture_decimation=8` to reduce DSO texture memory requirements.
+* On Raspberry Pi 3, color selection by pressing the color swatches in the GUI causes a crash. We don't know why, please find out and send a patch!
 * You cannot show your own landscapes or 3D sceneries with any textures larger than 2048x2048 pixels. Also the built-in "Sterngarten" scenery will not work. 
 * The Scenery3D plugin should be used with Perspective Projection only. All other projections require too much texture memory. 
 * It seems that some bug prevents OBJ planets from being rendered. Keep this option disabled!
