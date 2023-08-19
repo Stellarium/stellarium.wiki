@@ -2,6 +2,10 @@ If you are new to Stellarium: we were hosted at Launchpad until December of 2017
 
 Problems with even older versions are described here: https://github.com/Stellarium/stellarium/wiki/FAQ/#common-problems-with-older-versions
 
+==Version 23.2==
+
+===High CPU load===
+The automatic fps reduction in idle state does not work correctly in this version. If that is of concern to you (high CPU load, fans sounding ready for liftoff, your trusty 2010 2-core PC blocked for other programs, ...), please install a recent beta.
 
 ==Version 1.1 and later==
 
@@ -11,7 +15,7 @@ To run the new skylight model we need graphics cards with OpenGL 3.3 Core Profil
 
 ===Screen flicker===
 
-Some users reported short screen blackouts (#3046). Try passing --single-buffer option to Stellarium (either from command line, or by editing its shortcut).
+Some users reported short screen blackouts (#3046). Try passing --single-buffer option to Stellarium (either from command line, or by editing its shortcut, or via environment variable -- see User Guide for details).
 
 ===Problems with the Oculars Plugin===
 
@@ -23,11 +27,11 @@ arrow_scale=150
 
 ===Problems with TelescopeControl Plugin===
 
-We have a handful of reports indicating issues with the TelescopeControl plugin on Windows. Version 1.0 had a problem that prevented new connections. This is fixed, but 1.1 and 1.2 still show communication problems, COM port failures etc., or crashes when interacting with or switching between other programs. 
+We have a handful of reports indicating issues with the TelescopeControl plugin on Windows. Version 1.0 had a problem that prevented new connections. This is fixed, but 1.1, 1.2, 23.1, 23.2 still show communication problems, COM port failures etc., or crashes when interacting with or switching between other programs. 
 
 We have no hardware to test or fix your issues. To diagnose and fix, we need one affected telescope user who is able to build the program him/herself and spend a few hours with diagnosing and fixing. This can be done also on bad nights. Reward possible! 
 
-It seems the Qt5-based builds work without issues. For now, please use those if you are affected. You find all builds here: https://github.com/Stellarium/stellarium/releases
+It seems the Qt5-based builds work without issues. For now, please use those if you are affected. There is no need to revert to outdated versions. You find all builds here: https://github.com/Stellarium/stellarium/releases
 
 ==Version 1.0==
 ===ANGLE and Mesa modes (Windows)===
