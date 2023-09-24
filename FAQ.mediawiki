@@ -35,11 +35,14 @@ What do you think we can do with such a report? Yes, NOTHING! We have to ask for
 
 Before reporting a crash, please read and understand FAQ "[[FAQ#Common_problems_with_version_0.13|Common Problems with Version 0.13]]", and update your graphics card drivers. If problems persist, continue.
 
-When reporting a crash, please list:
+When reporting a crash, please 
+* Use English! Use Google Translate if you are not confident outside your native language. But we will likely have to do the same with your language, and _you_ want our attention. Then, list:
 * Platform and operating system: Windows (7? 8? 8.1? 10? 11? 32bit? 64bit?), macOS (which?), Linux (which?)
 * What kind of graphics card do you have? Driver version?
 * Which version of Stellarium causes problems: NAME OF THE DOWNLOADED FILE or "built from sources at revision <9645> with Qt <version> (5.9, 5.12, 5.15, 6.2, 6.4?), with <tools> (specify which: MinGW, MSVC2017/2019?), CLang, cmake/gcc/...? ANGLE or OpenGL?)"
-* The LOGFILE. From your program menu, there should be a link to "Last Run Log". Copy&Paste its contents.  If logfile is empty (i.e., crash is really immediately, very early at start), please say so.
+* The LOGFILE. Not an event or crash log with cryptic memory adresses from the operating system - Stellarium's own logfile! From your program menu, there should be a link to "Last Run Log". Copy&Paste its contents, at least the final lines.  If logfile is empty (i.e., crash is really immediately, very early at start), please say so.
+* Is the problem related to Stellarium itself, or are you interacting with other programs, driving a telescope, ...
+* When driving a telescope, which type of telescope mount and connection are you using? 
 * If crash was not immediately at startup, actions that lead to it. (Keypress sequence, some scenario to reliably recreate the crash.)
 
 Please don't expect further help if sending very incomplete reports. Thanks for your understanding.
