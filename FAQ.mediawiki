@@ -138,7 +138,7 @@ Yes. Find out everything you want to know about Stellarium, and the astronomic p
 
 On Windows, you can access it from your Start Menu, program group Stellarium. 
 
-===I don't read documentation. Where is that config.ini file you are always pointing to?===
+===I don't read documentation. Where is that config.ini file or logfile you are always pointing to?===
 The Guide, chapter 5, tells you.
 
 BTW, you should read the documentation. It was written for you.
