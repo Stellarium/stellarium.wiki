@@ -1,6 +1,6 @@
 # Stellarium on Raspberry Pi
 
-The Raspberry Pi is a very popular family of single-board computers for many kinds of programming experiments and hardware tinkering projects. A new open-source graphics driver has been created by Eric Anholt, which enables you to run Stellarium with hardware acceleration on the multi-core models 2 and 3. Don't expect a super computer, but you should get typically over 10 frames per seconds, which should be enough for many applications where you don't want to waste too much energy. (E.g. solar/battery powered observatory.) I get 18fps on a 1400x1050 screen with Satellites not shown. 
+The Raspberry Pi is a very popular family of single-board computers for many kinds of programming experiments and hardware tinkering projects. Don't expect a super computer, but you should get typically over 10 frames per seconds, which should be enough for many applications where you don't want to waste too much energy. (E.g. solar/battery powered observatory.) I get 18fps on a 1400x1050 screen with Satellites not shown. 
 
 **NOTE** [Issue #550](https://github.com/Stellarium/stellarium/issues/550) indicates problems with texture memory on the model 3B(+) which are out of our hands. You could attempt to reduce the size of the DSO (nebula) textures. Also, DSS and HiPS surveys are likely to fail for the same reasons.  
 
