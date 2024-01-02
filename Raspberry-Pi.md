@@ -70,6 +70,6 @@ On an aarch64 build, we found (#940) you need to convince MESA to run without is
 `MESA_GL_VERSION_OVERRIDE=3.0 MESA_GLSL_VERSION_OVERRIDE=130 stellarium`
 
 2024-01-02:
-On an aarch64 build, we found (#3569) you need to convince MESA to run without issues Qt6- and Qt5-based Stellarium:
+On an aarch64 build, we found (#3569) you need to convince MESA to run without issues Qt6- and Qt5-based Stellarium in X11-session:
 
 `MESA_GLES_VERSION_OVERRIDE=2.0 MESA_GLSL_VERSION_OVERRIDE=130 stellarium`
