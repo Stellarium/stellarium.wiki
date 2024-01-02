@@ -15,15 +15,10 @@ For Raspberry OS ("bookworm", 2024), you must
  - activate the "X11 backend" in <code>raspi-config</code>, Advanced options, Wayland, X11. 
  - follow the building instructions for Linux. You will not have QtWebEngineView, but the rest should work. 
 
-For Raspberry OS ("bullseye", 2021), you must
+For the previous Raspberry OS ("bullseye", 2021), you must
  - activate the "OpenGL Driver" in <code>raspi-config</code>, Advanced options, Full KMS. 
  - activate "Glamor" in <code>raspi-config</code>, Advanced options. 
  - follow the building instructions for Linux. You will not have QtWebEngineView, but the rest should work. 
-
-For the previous Raspbian ("Buster", 2019), just 
- - activate the "OpenGL Driver" in <code>raspi-config</code>, Advanced options, Full KMS. 
- - Add drm headers: <code>sudo apt install libdrm-dev</code>
- - follow the building instructions for Linux.
 
 2021-11: Ubuntu Mate 20.04 LTS on RPi3B+ installed, but never really made it to the desktop.  
 
