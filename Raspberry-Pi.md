@@ -2,7 +2,8 @@
 
 The Raspberry Pi is a very popular family of single-board computers for many kinds of programming experiments and hardware tinkering projects. A new open-source graphics driver has been created by Eric Anholt, which enables you to run Stellarium with hardware acceleration on the multi-core models 2 and 3. Don't expect a super computer, but you should get typically over 10 frames per seconds, which should be enough for many applications where you don't want to waste too much energy. (E.g. solar/battery powered observatory.) I get 18fps on a 1400x1050 screen with Satellites not shown. 
 
-**NOTE** https://github.com/Stellarium/stellarium/issues/550 indicates problems with texture memory on the model 3B(+) which are out of our hands. You could attempt to reduce the size of the DSO (nebula) textures. Also, DSS and HiPS surveys are likely to fail for the same reasons.  
+**NOTE** [Issue #550](https://github.com/Stellarium/stellarium/issues/550) indicates problems with texture memory on the model 3B(+) which are out of our hands. You could attempt to reduce the size of the DSO (nebula) textures. Also, DSS and HiPS surveys are likely to fail for the same reasons.  
+
 ***UPDATE*** In version 23.1 there is a new option which you should add to your `config.ini`: 
 
     [astro]
@@ -20,22 +21,9 @@ For the previous Raspbian ("Buster", 2019), just
  - Add drm headers: <code>sudo apt install libdrm-dev</code>
  - follow the building instructions for Linux.
 
-For previous Raspbian ("Stretch" as of early 2018), you must 
- - activate the "Experimental OpenGL Driver" in <code>raspi-config</code>
- - build <code>libdrm</code> and <code>Mesa 17</code> from sources (see below)
- - follow the building instructions for Linux.
-
-Alternatively, you can run Ubuntu Mate. On version 16.04.3 which has Mesa 17.0.7, I followed [[https://ubuntu-mate.community/t/tutorial-activate-opengl-driver-for-ubuntu-mate-16-04/7094]] to activate VC4, and tried Stellarium 0.16.1 from our ppa. You don't have to compile anything yourself!
-
-The following seemed to work on Pi3B+ model (2019)
-http://www.raspberryconnect.com/gamessoftware/item/314-trying_out_opengl_on_raspberry_pi_3
-
-2019-08: Ubuntu Mate 18.04.2 LTS also works. However, the arm64 version seems not yet polished. Stellarium shows nice 8-14fps in 1680x1050 but frequently crashes. 
-
 2021-11: Ubuntu Mate 20.04 LTS on RPi3B+ installed, but never really made it to the desktop.  
 
 2022-07: Ubuntu Mate 22.04 LTS on RPi4 (4GB) installed. Compiles with Qt6 and runs. (Follow Linux instructions.)
-
 
 ## First Impressions, Limitations
 The new driver seems to work pretty well in many cases, but some hardware limitations persist (observed in ~2018-23)
@@ -85,48 +73,3 @@ On an aarch64 build, we found (#940) you need to convince MESA to run without is
 On an aarch64 build, we found (#3569) you need to convince MESA to run without issues Qt6- and Qt5-based Stellarium:
 
 `MESA_GLES_VERSION_OVERRIDE=2.0 MESA_GLSL_VERSION_OVERRIDE=130 stellarium`
-
-## Building the external libraries (for the obsolete Raspbian "Stretch" only!)
-
-The following instructions which are required for Raspbian "Stretch" have been taken from Eric Anholt's site ([[https://github.com/anholt/mesa/wiki/VC4-complete-Raspbian-upgrade]]) on February 24, 2018. Fortunately we don't need to build a new kernel!  
-
-
-### libdrm
-
-Until Raspbian gets its libdrm updated, we need to build it ourselves.
-
-    sudo apt-get install \
-        xutils-dev libpthread-stubs0-dev \
-        automake autoconf libtool git
-    git clone git://anongit.freedesktop.org/mesa/drm
-    cd drm
-    ./autogen.sh \
-        --prefix=/usr \
-        --libdir=/usr/lib/arm-linux-gnueabihf
-    make
-    sudo make install
-
-### Mesa
-    sudo apt-get install \
-        flex bison python-mako \
-        libxcb-dri3-dev libxcb-dri2-0-dev \
-        libxcb-glx0-dev libx11-xcb-dev \
-        libxcb-present-dev libxcb-sync-dev \
-        libxshmfence-dev \
-        libxdamage-dev libxext-dev libxfixes-dev \
-        x11proto-dri2-dev x11proto-dri3-dev \
-        x11proto-present-dev x11proto-gl-dev \
-        libexpat1-dev libudev-dev gettext \
-        libxrandr-dev
-    
-    git clone git://anongit.freedesktop.org/mesa/mesa
-    cd mesa
-    ./autogen.sh \
-        --prefix=/usr \
-        --libdir=/usr/lib/arm-linux-gnueabihf \
-        --with-gallium-drivers=vc4 \
-        --with-dri-drivers= \
-        --with-egl-platforms=x11,drm
-    make
-    sudo make install
-
