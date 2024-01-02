@@ -11,6 +11,10 @@ The Raspberry Pi is a very popular family of single-board computers for many kin
 
 A factor of 8 (or even 16) will make the DSO pictures more diffuse, but helps to conserve memory. DSS and HiPS are not affected and will still not work well, so just disable their buttons. 
 
+For Raspberry OS ("bookworm", 2024), you must
+ - activate the "X11 backend" in <code>raspi-config</code>, Advanced options, Wayland, X11. 
+ - follow the building instructions for Linux. You will not have QtWebEngineView, but the rest should work. 
+
 For Raspberry OS ("bullseye", 2021), you must
  - activate the "OpenGL Driver" in <code>raspi-config</code>, Advanced options, Full KMS. 
  - activate "Glamor" in <code>raspi-config</code>, Advanced options. 
