@@ -85,7 +85,14 @@ To get this behavior please open file `.git/config` in the Git repository and ed
 There is no need to clone contributors' repos; essence is to ingest the PR branches.
 
 See the page 173 in ["Pro Git" book](https://git-scm.com/book/en/v2) for details.
- 
+
+### Handling Commit Messages
+
+(Note to ourselves)
+
+We're configured GitHub actions to handling some special keys (keywords) in commit messages to activate a specific doings:
+* `[publish]` is used to activated a process of building a downloadable installer package for Windows (a full and patch packages) on the [AppVeyor](https://ci.appveyor.com/project/alex-w/stellarium) (installers can be download in artifacts section) and downloadable `AppImage` packages for linux via [GH actions](https://github.com/Stellarium/stellarium/actions/workflows/appimage.yml).
+* `[ci skip]` (or `[skip ci]`) is used to skipping a process of building source code and running unit tests (all commits from _Transifex_ user are skipped by CI instances too).
 
 ## Debugging
 Use the debugger in QtCreator if necessary. If symbols are listed as "inaccessible", check to switch off "Python dumper" in (Tools > Options > Debugger > CDB Tab > Use Python dumper). See [Qt forum](https://forum.qt.io/topic/92938/qt-creator-debugging-the-values-of-all-composite-type-variables-in-locals-and-expressions-are-not-accessible/8)
