@@ -15,7 +15,7 @@ To run the new skylight model we need graphics cards with OpenGL 3.3 Core Profil
 
 ===Screen flicker===
 
-Some users reported short screen blackouts (#3046). Try passing --single-buffer option to Stellarium (either from command line, or by editing its shortcut, or via environment variable -- see User Guide for details).
+Some users reported short screen blackouts (#3046). Try passing --single-buffer option to Stellarium (either from command line, or by editing its shortcut (see https://www.digitalcitizen.life/shortcut-arguments-parameters-windows/), or via environment variable -- see User Guide for details).
 
 ===Problems with the Oculars Plugin===
 
