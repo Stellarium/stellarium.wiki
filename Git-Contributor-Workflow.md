@@ -90,9 +90,10 @@ See the page 173 in ["Pro Git" book](https://git-scm.com/book/en/v2) for details
 
 (Note to ourselves)
 
-We're configured GitHub actions to handling some special keys (keywords) in commit messages to activate a specific doings:
-* `[publish]` is used to activated a process of building a downloadable installer package for Windows (a full and patch packages) on the [AppVeyor](https://ci.appveyor.com/project/alex-w/stellarium) (installers can be download in artifacts section) and downloadable `AppImage` packages for linux via [GH actions](https://github.com/Stellarium/stellarium/actions/workflows/appimage.yml).
+We're configured GitHub actions to handling some special keys (keywords) in commit messages to activate specific doings:
+* `[publish]` is used to activating a process of building a downloadable installer package for Windows (a full and patch packages) on the [AppVeyor](https://ci.appveyor.com/project/alex-w/stellarium) (installers can be download in artifacts section) and downloadable `AppImage` packages for linux via [GH actions](https://github.com/Stellarium/stellarium/actions/workflows/appimage.yml).
 * `[ci skip]` (or `[skip ci]`) is used to skipping a process of building source code and running unit tests (all commits from _Transifex_ user are skipped by CI instances too).
+* `[qt5]` is used to activating a process of building and running unit tests in Qt5-based instances of linux, macOS and xBSD systems
 
 ## Debugging
 Use the debugger in QtCreator if necessary. If symbols are listed as "inaccessible", check to switch off "Python dumper" in (Tools > Options > Debugger > CDB Tab > Use Python dumper). See [Qt forum](https://forum.qt.io/topic/92938/qt-creator-debugging-the-values-of-all-composite-type-variables-in-locals-and-expressions-are-not-accessible/8)
