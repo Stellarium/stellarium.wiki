@@ -29,7 +29,7 @@ Every few days we have a question along the lines of saying "I tried to install 
 
 What does such a message say to us?
 
-"I have some kind of computer, bought likely 2003-2022, consisting of some box with keyboard and screen, and some operating system that allows me to go online and download software. Some version of Stellarium does not work here."
+"I have some kind of computer, bought likely 2006-2024, consisting of some box with keyboard and screen, and some operating system that allows me to go online and download software. Some version of Stellarium does not work here."
 
 What do you think we can do with such a report? Yes, NOTHING! We have to ask for more information. This takes lots of our (spare) time and energy we could otherwise use for improving the software.
 
