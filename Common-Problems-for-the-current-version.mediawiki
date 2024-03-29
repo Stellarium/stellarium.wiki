@@ -2,6 +2,10 @@ If you are new to Stellarium: we were hosted at Launchpad until December of 2017
 
 Problems with even older versions are described here: https://github.com/Stellarium/stellarium/wiki/FAQ/#common-problems-with-older-versions
 
+==Version 24.1==
+===Some OBJ files don't load===
+The Scenery3D plugin (and also 3D asteroids) does not load some OBJ files, esp. the built-in Sterngarten scene. The solution will be available in the next beta.
+
 ==Version 23.2==
 
 ===High CPU load===
