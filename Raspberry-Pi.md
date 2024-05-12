@@ -72,3 +72,8 @@ On an aarch64 build, we found (#940) you need to convince MESA to run without is
 On an aarch64 build, we found (#3569) you need to convince MESA to run without issues Qt6- and Qt5-based Stellarium in X11-session:
 
 `MESA_GLES_VERSION_OVERRIDE=2.0 MESA_GLSL_VERSION_OVERRIDE=130 stellarium`
+
+2024-05-12:
+On Ubuntu 24.4 arm64, install raspi-config and activate wayland. Then install Stellarium from ppa:stellarium/daily, and call with:
+`QT_QPA_PLATFORM=xcb ./stellarium --opengl-compat`. You may set the environment variable permanently and configure another, `STEL_OPTS=--opengl-compat`, for a permanent setting.
+
