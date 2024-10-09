@@ -54,26 +54,22 @@ make -j3
 to keep one core free for other tasks.
 
 ## Raspberry Pi Model 4B
-
-2019-10-10: Stellarium works great out of the box. Install Raspbian, clone the GIT repo, install Linux build dependencies, and 
+* **2019-10-10**: Stellarium works great out of the box. Install Raspbian, clone the GIT repo, install Linux build dependencies, and 
 
     mkdir build; cd build
     cmake -DCMAKE_BUILD_TYPE="Release" ../stellarium
     nice make -j4 
 
-On a model with 4GB you don't need a larger swap file. Within 16 minutes, Stellarium was built, with about 17fps at FullHD resolution. Without satellites, 22fps. 
+  On a model with 4GB you don't need a larger swap file. Within 16 minutes, Stellarium was built, with about 17fps at FullHD resolution. Without satellites, 22fps. 
 
-2020-01-29:
-On an aarch64 build, we found (#940) you need to convince MESA to run without issues:
+* **2020-01-29**: On an aarch64 build, we found (#940) you need to convince MESA to run without issues:
 
-`MESA_GL_VERSION_OVERRIDE=3.0 MESA_GLSL_VERSION_OVERRIDE=130 stellarium`
+  `MESA_GL_VERSION_OVERRIDE=3.0 MESA_GLSL_VERSION_OVERRIDE=130 stellarium`
 
-2024-01-02:
-On an aarch64 build, we found (#3569) you need to convince MESA to run without issues Qt6- and Qt5-based Stellarium in X11-session:
+* **2024-01-02**: On an aarch64 build, we found (#3569) you need to convince MESA to run without issues Qt6- and Qt5-based Stellarium in X11-session:
 
-`MESA_GLES_VERSION_OVERRIDE=2.0 MESA_GLSL_VERSION_OVERRIDE=130 stellarium`
+  `MESA_GLES_VERSION_OVERRIDE=2.0 MESA_GLSL_VERSION_OVERRIDE=130 stellarium`
 
-2024-05-12:
-On Ubuntu 24.4 arm64, install raspi-config and activate wayland. Then install Stellarium from ppa:stellarium/daily, and call with:
+* **2024-05-12**: On Ubuntu 24.04 arm64, install `raspi-config` and activate wayland. Then install Stellarium from [ppa:stellarium/daily](https://code.launchpad.net/~stellarium/+archive/ubuntu/daily), and call with:
 `QT_QPA_PLATFORM=xcb ./stellarium --opengl-compat`. You may set the environment variable permanently and configure another, `STEL_OPTS=--opengl-compat`, for a permanent setting.
 
