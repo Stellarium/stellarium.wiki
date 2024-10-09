@@ -64,11 +64,11 @@ to keep one core free for other tasks.
 
    On a model with 4GB you don't need a larger swap file. Within 16 minutes, Stellarium was built, with about 17fps at FullHD resolution. Without satellites, 22fps. 
 
-* **2020-01-29**: On an aarch64 build, we found (#940) you need to convince MESA to run without issues:
+* **2020-01-29**: On an aarch64 build, we found ([#940](https://github.com/Stellarium/stellarium/issues/940)) you need to convince MESA to run without issues:
 
   `MESA_GL_VERSION_OVERRIDE=3.0 MESA_GLSL_VERSION_OVERRIDE=130 stellarium`
 
-* **2024-01-02**: On an aarch64 build, we found (#3569) you need to convince MESA to run without issues Qt6- and Qt5-based Stellarium in X11-session:
+* **2024-01-02**: On an aarch64 build, we found ([#3569](https://github.com/Stellarium/stellarium/issues/3569)) you need to convince MESA to run without issues Qt6- and Qt5-based Stellarium in X11-session:
 
   `MESA_GLES_VERSION_OVERRIDE=2.0 MESA_GLSL_VERSION_OVERRIDE=130 stellarium`
 
