@@ -56,11 +56,13 @@ to keep one core free for other tasks.
 ## Raspberry Pi Model 4B
 * **2019-10-10**: Stellarium works great out of the box. Install Raspbian, clone the GIT repo, install Linux build dependencies, and 
 
-    mkdir build; cd build
-    cmake -DCMAKE_BUILD_TYPE="Release" ../stellarium
-    nice make -j4 
+```
+   mkdir build; cd build
+   cmake -DCMAKE_BUILD_TYPE="Release" ../stellarium
+   nice make -j4 
+```
 
-  On a model with 4GB you don't need a larger swap file. Within 16 minutes, Stellarium was built, with about 17fps at FullHD resolution. Without satellites, 22fps. 
+   On a model with 4GB you don't need a larger swap file. Within 16 minutes, Stellarium was built, with about 17fps at FullHD resolution. Without satellites, 22fps. 
 
 * **2020-01-29**: On an aarch64 build, we found (#940) you need to convince MESA to run without issues:
 
