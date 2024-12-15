@@ -23,8 +23,10 @@ On recent Ubuntu or other systems running wayland you may experience this:
 Solutions:
 *  either define QT_QPA_PLATFORM=xcb
 *  or launch with "stellarium -platform xcb"
+* or (worked on Ubuntu 20.10), uninstall libegl-amber0 and libglx-amber0
 
 (https://github.com/Stellarium/stellarium/issues/3967)
+
 
 ===Graphics performance===
 
