@@ -20,6 +20,8 @@ On recent Ubuntu or other systems running wayland you may experience this:
  Cannot launch : libEGL warning: did not find extension DRI_IMAGE_DRIVER version 1
 ```
 
+Other users have reported weird issues with fractional scaling (like 150%) on HiDPI screens. 
+
 Solutions:
 *  either define QT_QPA_PLATFORM=xcb
 *  or launch with "stellarium -platform xcb"
