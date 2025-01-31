@@ -127,7 +127,7 @@ You can download up-to-date drivers for:
 ===Mouse cursor invisible (Windows)===
 This is a known long-time defect for the default OpenGL mode on Windows when you have Mouse Trails enabled or another reason to use a "software cursor", like f.lux screen color temperature modifier. There are 2 workarounds:
 
-1) Use ANGLE mode when you need mouse trails or f.lux.
+1) Use ANGLE mode (Qt5-based Stellarium) when you need mouse trails or f.lux.
 2) Make sure to switch off mouse trails to avoid this problem.
 
 ===Menu invisible (Windows)===
