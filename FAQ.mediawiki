@@ -39,7 +39,7 @@ When reporting a crash, please
 * Use English! Use Google Translate if you are not confident outside your native language. But we will likely have to do the same with your language, and _you_ want our attention. Then, list:
 * Platform and operating system: Windows (7? 8? 8.1? 10? 11? 32bit? 64bit?), macOS (which?), Linux (which?)
 * What kind of graphics card do you have? Driver version?
-* Which version of Stellarium causes problems: NAME OF THE DOWNLOADED FILE or "built from sources at revision <9645> with Qt <version> (5.9, 5.12, 5.15, 6.2, 6.4?), with <tools> (specify which: MinGW, MSVC2017/2019?), CLang, cmake/gcc/...? ANGLE or OpenGL?)"
+* Which version of Stellarium causes problems: NAME OF THE DOWNLOADED FILE or "built from sources at revision <9645> with Qt <version> (5.12, 5.15, 6.2, 6.5, 6.8.2?), with <tools> (specify which: MinGW, MSVC2017/2019/2022?), CLang, cmake/gcc/...? ANGLE or OpenGL?)"
 * The LOGFILE. Not an event or crash log with cryptic memory adresses from the operating system - Stellarium's own logfile! From your program menu, there should be a link to "Last Run Log". Copy&Paste its contents, at least the final lines.  If logfile is empty (i.e., crash is really immediately, very early at start), please say so.
 * Is the problem related to Stellarium itself, or are you interacting with other programs, driving a telescope, ...
 * When driving a telescope, which type of telescope mount and connection are you using? 
@@ -66,7 +66,7 @@ A graphics card capable of rendering OpenGL 2.1. Stellarium is also fairly proce
 System requirements for version 1.0:
 
 '''Minimal'''
-* Linux/Unix; Windows 7 and above (still on XP? Try the "0.19.0 classic" version!); OS X 10.12.0 and above
+* Linux/Unix (including some SBCs like Raspberry Pi 3B usable in some cases); Windows 7 and above (still on XP? Try the "0.19.0 classic" version!); OS X 10.12.0 and above
 * 3D graphics card which supports OpenGL 2.1
 * 512 MiB RAM
 * 600 MiB on disk
