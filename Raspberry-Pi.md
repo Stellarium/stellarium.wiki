@@ -11,6 +11,11 @@ The Raspberry Pi is a very popular family of single-board computers for many kin
 
 A factor of 8 (or even 16) will make the DSO pictures more diffuse, but helps to conserve memory. DSS and HiPS are not affected and will still not work well, so just disable their buttons. 
 
+25.3 and later: The new texture for the sun is far too large for a Raspberry Pi 3B. Before running, 
+
+    cd ~/GIT/stellarium/textures
+    mogrify sun.webp -resize 2048x
+
 For Raspberry OS ("bookworm", 2024), you must
  - activate the "X11 backend" in <code>raspi-config</code>, Advanced options, Wayland, X11. 
  - follow the building instructions for Linux. You will not have QtWebEngineView, but the rest should work. 
