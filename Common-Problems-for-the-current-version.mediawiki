@@ -38,6 +38,10 @@ To run the new skylight model we need graphics cards with OpenGL 3.3 Core Profil
 
 Some users reported short screen blackouts (#3046). Try passing --single-buffer option to Stellarium (either from command line, or by editing its shortcut (see https://www.digitalcitizen.life/shortcut-arguments-parameters-windows/), or via environment variable -- see User Guide for details).
 
+===Intel N100 Mini PC (Windows 11) ===
+
+This has reportedly (V25.4, both Qt5/Qt6 versions) problems with Fullscreen Mode (#4755). Running in (full-size) windowed mode seems to work better.
+
 ===Problems with the Oculars Plugin===
 
 We have received reports that the arrow buttons in the top-right on-screen menu are missing, inhibiting switching between instruments. A while ago we introduced scalable arrow buttons. For whatever reason the setting may get lost and replaced by zero. Edit your modules/Oculars/oculars.ini and in the [General] section, add a line 
