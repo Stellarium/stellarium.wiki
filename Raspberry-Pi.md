@@ -1,6 +1,22 @@
 # Stellarium on Raspberry Pi
 
-The Raspberry Pi is a very popular family of single-board computers for many kinds of programming experiments and hardware tinkering projects. Don't expect a super computer, but you should get typically over 10 frames per seconds, which should be enough for many applications where you don't want to waste too much energy. (E.g. solar/battery powered observatory.) I get 18fps on a 1400x1050 screen with Satellites not shown. 
+The Raspberry Pi is a very popular family of single-board computers for many kinds of programming experiments and hardware tinkering projects. Don't expect a super computer, but you should get typically over 10 frames per seconds, which should be enough for many applications where you don't want to waste too much energy. (E.g. solar/battery powered observatory.) I get 18fps on a Pi4 with 1400x1050 screen with Satellites not shown. 
+
+
+
+
+## First Impressions, Limitations
+The new graphics driver seems to work pretty well in many cases, but some hardware limitations persist (observed in ~2018-23)
+
+* The limited memory on Raspberry Pi 3 is the worst problem, causing most of the following. To be still useful, edit config.ini: add an entry 
+`astro/nebula_texture_decimation=8` to reduce DSO texture memory requirements.
+* On Raspberry Pi 3, color selection by pressing the color swatches in the GUI causes a crash. We don't know why, please find out and send a patch!
+* You cannot show your own landscapes or 3D sceneries with any textures larger than 2048x2048 pixels. Also the built-in "Sterngarten" scenery will not work. 
+* The Scenery3D plugin should be used with Perspective Projection only. All other projections require too much texture memory. 
+* It seems that some bug prevents OBJ planets from being rendered. Keep this option disabled!
+* If you want higher framerate, consider disabling the Satellites plugin, or at least think about reducing number of satellites to the ones you are critically interested in. Also, don't load too many minor bodies.  
+* The DSS layer seems to work for short periods, then the X server fails. It may have to do with limitations of texture memory. You can try to press Ctrl-Alt-Backspace to restart it, but sometimes you will have to reboot if the graphics failed.
+
 
 **NOTE** [Issue #550](https://github.com/Stellarium/stellarium/issues/550) indicates problems with texture memory on the model 3B(+) which are out of our hands. You could attempt to reduce the size of the DSO (nebula) textures. Also, DSS and HiPS surveys are likely to fail for the same reasons.  
 
@@ -29,17 +45,10 @@ For the previous Raspberry OS ("bullseye", 2021), you must
 
 2022-07: Ubuntu Mate 22.04 LTS on RPi4 (4GB) installed. Compiles with Qt6 and runs. (Follow Linux instructions.)
 
-## First Impressions, Limitations
-The new driver seems to work pretty well in many cases, but some hardware limitations persist (observed in ~2018-23)
 
-* The limited memory on Raspberry Pi 3 is the worst problem, causing most of the following. To be still useful, edit config.ini: add an entry 
-`astro/nebula_texture_decimation=8` to reduce DSO texture memory requirements.
-* On Raspberry Pi 3, color selection by pressing the color swatches in the GUI causes a crash. We don't know why, please find out and send a patch!
-* You cannot show your own landscapes or 3D sceneries with any textures larger than 2048x2048 pixels. Also the built-in "Sterngarten" scenery will not work. 
-* The Scenery3D plugin should be used with Perspective Projection only. All other projections require too much texture memory. 
-* It seems that some bug prevents OBJ planets from being rendered. Keep this option disabled!
-* If you want higher framerate, consider disabling the Satellites plugin, or at least think about reducing number of satellites to the ones you are critically interested in. Also, don't load too many minor bodies.  
-* The DSS layer seems to work for short periods, then the X server fails. It may have to do with limitations of texture memory. You can try to press Ctrl-Alt-Backspace to restart it, but sometimes you will have to reboot if the graphics failed.
+**NOTE** As of 2026-04 the Raspberry Pi 3 seems to finally be overloaded by Stellarium and easily crashes. We can no longer invest effort maintaining it but would like to read your success stories.  
+
+
 
 ***
 
@@ -59,7 +68,7 @@ make -j3
 to keep one core free for other tasks.
 
 ## Raspberry Pi Model 4B
-* **2019-10-10**: Stellarium works great out of the box. Install Raspbian, clone the GIT repo, install Linux build dependencies, and 
+* **2019-10-10**: Stellarium works great out of the box. Install Raspbian (later: Raspberry Pi OS), clone the GIT repo, install Linux build dependencies, and 
 
 ```
    mkdir build; cd build
