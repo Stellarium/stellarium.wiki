@@ -13,14 +13,14 @@ The automatic fps reduction in idle state does not work correctly in this versio
 
 ==Version 1.1 and later==
 
-===Wayland problems===
+===Graphics problems on Linux (Wayland related)===
 
-On recent Ubuntu or other systems running wayland you may experience this:
+On recent Ubuntu or other systems running Wayland you may experience this:
 ```
  Cannot launch : libEGL warning: did not find extension DRI_IMAGE_DRIVER version 1
 ```
 
-Other users have reported weird issues with fractional scaling (like 150%) on HiDPI screens. 
+Other users have reported weird issues with fractional scaling (like 150%) on HiDPI screens. And yet other problems occur around failing screen blanking.
 
 Solutions:
 *  either define QT_QPA_PLATFORM=xcb
@@ -28,6 +28,7 @@ Solutions:
 * or (worked on Ubuntu 20.10), uninstall libegl-amber0 and libglx-amber0
 
 (https://github.com/Stellarium/stellarium/issues/3967)
+(https://github.com/Stellarium/stellarium/issues/5059)
 
 
 ===Graphics performance===
