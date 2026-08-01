@@ -86,6 +86,25 @@ There is no need to clone contributors' repos; essence is to ingest the PR branc
 
 See the page 173 in ["Pro Git" book](https://git-scm.com/book/en/v2) for details.
 
+### Adding a remote repo
+
+Some developers create forks and make extended experiments. To get access to those, and keep that repo available for later:
+
+```
+git remote add <name> https://github.com/<some_user>/stellarium.git
+git fetch <name>
+# Finally checkout the branch
+git checkout <branch_name>
+```
+You can `git pull` or `git fetch` like with your own branches.
+
+To just fetch the branch once:
+```
+git fetch https://github.com/<some_user>/stellarium.git <branch_name>:<branch_name>
+git checkout <branch_name>
+```
+
+
 ### Handling Commit Messages
 
 (Note to ourselves)
