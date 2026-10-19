@@ -13,6 +13,12 @@ The automatic fps reduction in idle state does not work correctly in this versio
 
 ==Version 1.1 and later==
 
+===Possible memory leak on NVidia Quadro systems on Windows===
+
+Reports: #4705, #5118
+
+We have reports of slowly increasing memory consumption. Both affected systems use high-end NVidia cards which we don't have to test. A workaround is using the Qt5-based build and its ANGLE mode. If you find the actual cause and why it apparently affects some high-end cards only when using OpenGL, we are happy to hear your working solution. 
+
 ===Graphics problems on Linux (Wayland related)===
 
 On recent Ubuntu or other systems running Wayland you may experience this:
