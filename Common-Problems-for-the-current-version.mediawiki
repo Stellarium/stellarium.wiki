@@ -4,12 +4,23 @@ Problems with even older versions are described here: https://github.com/Stellar
 
 ==Version 24.1==
 ===Some OBJ files don't load===
-The Scenery3D plugin (and also 3D asteroids) does not load some OBJ files, esp. the built-in Sterngarten scene. The solution will be available in the next beta.
+The Scenery3D plugin (and also 3D asteroids) does not load some OBJ files, esp. the built-in Sterngarten scene. Use a later version.
+
+==Version 23.3==
+
+===Extreme slowdown with Mesa===
+Report: #3785
+
+On a virtual machine with Mesa 21.3, anisotropic filtering seems to be broken. A workaround is disabling it.  In config.ini, set
+```
+[video]
+anisotropic_filtering = 0
+```
 
 ==Version 23.2==
 
 ===High CPU load===
-The automatic fps reduction in idle state does not work correctly in this version. If that is of concern to you (high CPU load, fans sounding ready for liftoff, your trusty 2010 2-core PC blocked for other programs, ...), please install a recent beta.
+The automatic fps reduction in idle state does not work correctly in this version. Use a later version.
 
 ==Version 1.1 and later==
 
