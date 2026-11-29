@@ -17,6 +17,8 @@ On a virtual machine with Mesa 21.3, anisotropic filtering seems to be broken. A
 anisotropic_filtering = 0
 ```
 
+It reportedly still fails with Mesa 24.3.3, but works again with Mesa 26.0.7.
+
 ==Version 23.2==
 
 ===High CPU load===
