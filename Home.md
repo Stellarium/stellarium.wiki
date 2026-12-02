@@ -20,7 +20,7 @@ TODO: this is already part of the User Guide, need to add proper links once we h
  * See [BUILDING.md](https://github.com/Stellarium/stellarium/blob/master/BUILDING.md) in the code repository
 
 ### coding
- * [Coding standard (off-wiki)](http://stellarium.org/doc/head/codingStyle.html)
+ * [Coding standard (off-wiki)](https://stellarium.org/doc/head/codingStyle.html)
  * Building and Developing Plugins
  * [[Pull requests guideline|Git-Contributor-Workflow]]
  * [[Branching strategy|Branching-Strategy]]
@@ -49,7 +49,7 @@ There you can
 ## Advanced topics
 
 ### Stellarium in Planetariums
- * Dome projection with a spherical mirror: http://paulbourke.net/dome/stellarium/
+ * Dome projection with a spherical mirror: https://paulbourke.net/dome/stellarium/
 
 ### telescope control
  * A nice external tutorial to set up ASCOM telescopes: http://www.lightvortexastronomy.com/tutorial-setting-up-an-equatorial-mount-on-ascom-with-eqmod-stellarium-and-cartes-du-ciel.html
@@ -74,10 +74,10 @@ Note that Azimuth 0 in Stellarium remote control API is South
 TODO: please remove obsolete stuff. It should be enough to say for the last version only how to install the files, and list the available files with URL where to download them
 
  * Landscapes: There is an extensive set of Landscapes available for Stellarium 
-   at http://stellarium.org/en/landscapes.html.  The set is currently being transferred from the older wiki 
-   at http://stellarium.sourceforge.net/wiki/index.php/Landscapes. 
+   at https://stellarium.org/en/landscapes.html.  The set is currently being transferred from the older wiki 
+   at https://stellarium.sourceforge.net/wiki/index.php/Landscapes. 
    Some landscapes may not be available yet, so please consult both sites.  
  * Nebula images: See Stellarium User Guide, chapter 8.
  * Scripts: A nice collection of user-contributed scripts can be found at http://stellarium.org/scripts.html.
  * Solar System Objects: Please use the Solar System Editor plugin to add, update or remove orbital elements or minor planets and comets. The User Guide explains the data format if you want to write your own data.
- * Sky cultures: See how people across the world look at the heavens above. See Stellarium User Guide, chapter 9. Old page: http://stellarium.sourceforge.net/wiki/index.php/Sky_cultures
+ * Sky cultures: See how people across the world look at the heavens above. See Stellarium User Guide, chapter 9. Old page: https://stellarium.sourceforge.net/wiki/index.php/Sky_cultures
