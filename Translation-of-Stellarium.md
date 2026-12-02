@@ -30,4 +30,4 @@ From version 0.8.0, Stellarium fully supports translation into other languages. 
 If you have any questions, such as the proper context or meaning of a string, feel free to ask it at the [Stellarium mailing list (forum)](https://groups.google.com/forum/#!forum/stellarium) at Stellarium's project page. 
 
 ## Further reading
-[Transifex documentation](https://docs.transifex.com/)
+[Transifex documentation](https://help.transifex.com/)
