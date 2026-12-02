@@ -32,7 +32,7 @@ Follow what's going on by reading our [developers mailing list](https://groups.g
 ## Help us
 
 ### Translation
-We are using Transifex: https://www.transifex.com/stellarium/stellarium/dashboard/
+We are using Transifex: https://app.transifex.com/stellarium/stellarium/dashboard/
 
 There you can 
  * Translate Stellarium in your language
