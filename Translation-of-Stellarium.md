@@ -2,7 +2,7 @@ If you speak a non-English language, please consider contributing to the develop
 
 ## How to
 From version 0.8.0, Stellarium fully supports translation into other languages. There are two methods to do translations:
-1. Using the [Transifex website](https://www.transifex.com/stellarium/stellarium/). **This is the recommended and preferred method**.
+1. Using the [Transifex website](https://app.transifex.com/stellarium/stellarium/). **This is the recommended and preferred method**.
    1. Register for a Transifex account and/or log in.
    2. Translations are split into follow groups: 
       - _stellarium_ (for the main program text), 
@@ -30,4 +30,4 @@ From version 0.8.0, Stellarium fully supports translation into other languages. 
 If you have any questions, such as the proper context or meaning of a string, feel free to ask it at the [Stellarium mailing list (forum)](https://groups.google.com/forum/#!forum/stellarium) at Stellarium's project page. 
 
 ## Further reading
-[Transifex documentation](http://docs.transifex.com/)
+[Transifex documentation](https://docs.transifex.com/)
